@@ -1,0 +1,9 @@
+# Visas
+
+Vu lêS articles 90 et 93 de la Constitution;
+Vu l' Accord Constitutitf de la Banque Interaméricaine de Dé ~opj1efüént signé à Washington le 8 Avril 1959;
+'7u ~ Déèret dti 28 Août 1959 de l'Assemblée Nationale inctionnabt l' Accord Constitutif de la Banque Intéraméri- .lne de Développement;
+\ru 1e Décret de la Chambre Législative; en date du 11 Septembre 1'1, suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, t 34, 48; 70, 71, 72, 93 (d9rnier alinéa), 95, 112, 113, 122 (2ème allia), 125 (2ème alinéa), 150, 151, 155, 193 et 198 de la Constitution accordant Pleins Pouvoirs au Chef du Pouvoir Ex,écutif, pour Lui !nnettre de prendre jusqu'au deuxième Lundi d'Av:r:il 1972, par lcrets ayant force de Lois, toutes les mesures qu'Il jugera nécessais à la Sauvegarde de l'intégrité du territoire National et de la Sou- !l"aineté de l'Etat, à la consolidation de l'ordre et de la paix, au aintien de la stabilité politique, économique et financière de la Nam, à l'approfondissement du bien-être des·populations rurales et urünes, à la défense des intérêts généraux de la République: Considérant qu'il y a lieu, pour renforcer la capacité de L}ancement de la Banque Interaméricaine de ·Développeènt, en vue de la mettre en mesure d'accélérer le développeent économique et social des Etats Membres, de modifier ~rtaines dispositions de l'Accorcl Constitutif de ladite Bante en vue de l'admission éventuelle à cette institution de ~s développés qui ne sont pas membres de !'Organisation '5 Etats Américains;
+Considérant qu'il convient de modifier en conséquence \ccord Constitutif de la Banque Interaméricaine de Déveppement dans ses Articles II, IV et VIII suivant la Résolu- )Jl approuvée par l'Assemblée des Gouverneurs, le 8 Nombre 1971;
+Sur le rapport du Secrétàite d'Etat de8 Finances et des Affaires Economiques;
+Et après délibération en Conseil des Secrétaires d'Etat~ ' ' DECRETE:
