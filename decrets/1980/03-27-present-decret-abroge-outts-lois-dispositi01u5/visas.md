@@ -1,0 +1,8 @@
+# Visas
+
+Vu le Decret du 16 janv~er 1963, reglementant la vente d'~ bf.ens du Domaine Prive de 1 Etat;
+Vu _e Deere~ de la Chambre Le 0 islaf.ve, en date du 20 septembre 1979, suspendant les gararuties prevues aux articles 17, 18, 19, 20, 25, 31, 34, 48, 50, 70, '11, '1'1., 9J (dern1er almea), 95, Hi5, U2~ 113, 122 (2eme. alinea), 125 (2eme. atnae), 131, 133, 134, 135, 137, 141, 150, 193 et 198 de la Constitution ·ct accordant ?leins Pouvdr~ au Chef du Pouvoir Executif, pour Lui permettre de prendre, jusqu'aD deux:eme lundi d avrJ 1980, par Decrets ayant force de Lois,. toutes mesures qu'Il jug..:ra necessaires a' la sauvezarde de l'Integr:.tt\ du TGrr1toire National et de la Souverainete de 1 Etat, a la consolidation de l'Ordre et de la Paix, au main6m de la Stabilit~ Economique et Financiere de :a Nation, a 1 approfond s:sement du bien.. etre d'es popula·t'ons ruraleb' et urbaines, a la defense dee Interets Generaux de la Republique;
+Con.siderant que 1 Etat Hairtien a interet a ve:ndre un ter;;ain tie sen Domaine Prive;
+Sur le rapport du Secretaire d'Etat des Finances et des Affairea F.conomiques;
+Et apres deliberation en· Conse] des Secrel11ires d'Etat;
+DECRETE Al'lt'.cle ler.--:- La Secretairerie cl'Etat des F'.nanoe:i et des Affalres Economiques -est autorisee a vendrc pour compte de l'Etat Haitien un terrain domanial, sis en l'Habitation «MADELINE>, Commune du Cap-Ha'itien, d'une superflcie de Oba 90a 65ca, mo:izennant la somme d·e mille c:nq cents gohrdes (Gdes. 1.500.00). ~ terrain est borne au Nord par l'Etat occupe, au Sud par Reynold K. Raymc>ncJ, l'Etat, a l'Est par la rou;e Nationale.2 Cap-Ouanam:nt.he et a l'Ouest par les Mang:.iers, l'Etat.
