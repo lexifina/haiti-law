@@ -1,0 +1,7 @@
+# Visas
+
+'Vu le Décret de la Chambre Législative, en date du 20 septembre 11119, suspendant les garanties prévues aux articles 17, 18, ~9, 20, 25, a~ 34, 48, 50, 70, 71, 72, 93 (dernier alinéa), 95, 105, 112, 113, l2J (Ume. alinéa), 125 (2ème. alinéa), 13~ 133, 134, 1~5, 137, 14~ 151, 155 193 et 198 de la Constitution et accordant Plems Pouvoirs au ~ du Pouvoir Exécutif pour Lui permettre de prendre, jusqu'au deuxième Lundi d'avril 1980 par Décrets ayant force de Lois toutes les mesures qu'il jugera néces&aires à la sauvegarde de l'intégrité d• Territoire National et de la Souveraineté de l'Etat, à la consolidation de l'Ordre et de la Paix, au maintien de la stabilité économique et fi- :wm.c.~res de la Nation, à l'approfondissement du bieD)-être des populations rurales et \Ubai.aes. à la 4éfeMe - mtérit.I 1énérawc de la République;
+Considérant qu'il y a lieu de sanctionner !'Accord de Prêt pour un montant de quatre millions de dollars ($ 4.000.000.00) signé le 17 mai 1979, entre la RépubliqUe d'Haiti, représenté par Son Excellence Monsieur Emmanuel BROS, Secrétaire d'Etat des Finances et des Affaires Economiques dûment autorisé par le Conseil des Secrétaires d'Etat et les Parties Contr.buantes au Fonds Spécial de l'OPEP, représentées par son Excellence le Docteur Mohamed YEGANEH, Président du Comité-Directeur dfunent autorisé.
+Sur le rapport du Secrétaire d'Etat des Finances et des Affaires Economiques.
+e Et après dél;bération en Conseil des Secrétaires d'Etat :
+DECRETB
