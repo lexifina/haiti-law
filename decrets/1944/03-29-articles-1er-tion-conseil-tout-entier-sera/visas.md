@@ -1,0 +1,8 @@
+# Visas
+
+Vu l'Arrêté du Décem re 1941 déclarant l'état de siè i sur to t le territoire de la République; i ges Supplémentaires.» =:;:.================ ..- En cas· d'empêchement,·absence 01.\ dé- No. 365 Vu le Décret d 2 Fé:vr"er 1942 saisis- 'sant les Tribunau Militair s, pendant l'état de siège, des cimes et élits cuntre la sûreté de la Ré Iblique, contre l'ordre et la paix publiq :, et con érant au Président de la Répù lique le ouvoir de dessaisir, le cas échént, tes ïbunaux ordinaires de la con iaissance des crimes et délits de droit co 1I11t1n, et de les déférer aux Tribunauxilitaires;
+Vu les Décrets es 14 Fé Trier et 3 mars 1942 organisant 1 sConse Is Militaires:
+Con;:;idérant qu l'expér'ence a démontré la nécessité c apporter! certaines modifications aux di positions du Décret du 14 Février i942, rganisant les Conseils Militaires, en vu d'une distribution plus tél ère de la J usti ' port du Président du Conseil, il sera remplacé a1,1.tomatiquement par le Vice-Président, et le quorum sera complété par la' désignation d\m autre Membre choisi par celui-ci parmi les Juges Supplémentaires.
+Si le ,Vice-Président est empêché ou s'est déporté, il sera remplacé par le Membre 'le plus haut gradé venant après lui, et un Juge S;upplémentaire désigné par le Président complétera le quorum.
+/' En cas d'empêchement, d'absence ou de déport simultané du Président et du Vice- Président, le premier sera remplacé par le plus haut gradé parmi les Membres Titufaires et les Membres supplémentaires, le second, par le plus haut gradé ou le plus ancien de ceux du plus haut grade venant après le remplaçant du Président parmi les dits Membres.
+' En cas de récusation ~run ou' de piusieurs Membres d'lm Cons~il ou de récusa-
