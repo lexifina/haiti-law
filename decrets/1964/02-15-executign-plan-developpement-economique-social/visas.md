@@ -1,0 +1,9 @@
+# Visas
+
+Président de la République Vu les articles 48, 66, 90 et 154 de la Constitution;
+Vu le Décret de la Chambre Législative du 22 Août 1963 suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 4 7. 90, 8ème alinéa, 94, 110, 111, 119, ~ème alinéa, 123, 4ème alinéa, 142, 143, 145, 179, 182 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif à l'effet de prendre, durant une période de six (6) mcis par Décrets ayant force de loi, toutes les mesures qu'il aura jugées nécessaires à la sauvegarde de l'intégrité du Territoire et de Souveraineté de l'Etat, à la consolidation de l'ordre et de la paix, au maintien de la stabilité politique, économique et financière de la Nation, à l'approfondissement du bien-être des populations, à la' défense des intérêts généraux de la République;
+Vu le Décret du 8 Janvier 1962 créant cUn Conseil Permanent <l'Action de Libération Economique dans son état actuel;
+Vu la loi du 1er Juillet 1963 créant le Conseil National de ·Développement et de Planification dans son état actuel; Considérant que la Nation Haïtienne s'est engagée dans la voie de la planification rationnelle pour son développement éconcmique et social; Considérant que les talents et habiletés scientifiques, industriels et commerciaux des individus formant le secteur privé de l'Economie Nationale constituent un actif précieux de la Nation et qu'il s'agit de les mettre en valeur pour le •plus grand bien être de la communauté tcut entière;
+Considéraint qu'il y a lieu de définir le rôle du secteur privé dans la planification et dans l'exécution du Plan d'Urgence afin d'assw:er le plein épanouissement d'es potentialités de ce secteur;
+Sur le rapport des Secrétaires d'Etat du Commerce et de l'industrie, des Finances. et des Mfaires Economiques; Et après délibération en Conseil des Secrétaires d'Etat;
+Décrète:
