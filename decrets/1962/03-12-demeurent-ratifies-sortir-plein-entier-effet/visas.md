@@ -1,0 +1,8 @@
+# Visas
+
+Président de la République Vu les Articles 90 et 92 de la Constitution;
+Vu la Loi du 3 Juillet 1961, créant ,)'Institut de Développement Agricole et Industriel;
+Vu le Décret du 27 Septembre 1961, modifiant !'Article 37 de la Loi du 3 Juillet 1961;
+Vu la Loi du 10 Juillet 1961 autorisant la Banque Nationale de la République d•Haïti à contracter un emprunt de TROIS MILLIONS CINQ CENT MILLE DOLLARS (S 3.500.000.00) de la Banque In· te:-américaine de Développement;· Vu le Décret du Corps Législatif en date du 13 Septembre 1961 ~uspendant les Garanties Constitutionnelles prévue~ aux Articles 90, 2ème et 8ème alinéas, 94, 139, 143, 146 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif pour une période de six (6) mois à l'effet de prendre, par voies de Décret ayant force de loi, toutes mesures économiques el financières qu'il jugera nécessaires au bon fonctionm::ment des Organismes de !"Etat, des Institutions Autonomes, des Services Publics en général, à l'ass-:iinissement des Finances Publiques, au redressement de l'Economie Nationale, à la sauvegarde des intéréts de la Nation;
+Considérant qu'il y a lieu de sanctionner le CONTRAT DE PRET conclu le 17 Août 1961 entre la Banque Interamfrioaine de Dévelop· pement et la Banque Nationale de ,la Rfpublique d'Haïti et le Con- 1rat de Garantie signé à la date sus-mentionnée entre la Banque Interaméricaine de Développement el la République. d'Haïti, représen· tée par !'Ambassadeur Ernest BONHOMME;_ Sur •le rai;port des Secrétaires d'Et,:it des Finances et des Affaires Economiques, des Affaires Etrangères, du Commerce et de J"Jncluslrie;
+Décrète :
