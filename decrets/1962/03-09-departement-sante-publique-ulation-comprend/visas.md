@@ -1,0 +1,14 @@
+# Visas
+
+Président de la République Vu les Articles 66, 90, 92, 171 et 172 de la Constitution;
+Vu ·Je Décret du Corps Législatif en date du 13 Septembre, 1961 suspendant les garanties constitutionnelles prévues aux Articles 90, 2ème et 8ème alinéas, 94, 139, 143 et 146 de !,a Constitution et accor· dant Pleins Pouvoirs au Chef du Pouvoir Exécutif pour une période de six (6) mois, à l'effet de prendre par voie de Décrets ayant force de Loi, toutes mesures économiques et financières qu'il jugera nécessaires au bon fonctionnement des org,anismes de l'Etat, des Institutions Autonomes, des Services Publics en général, à l'assainissement des Finances publiques, au redressement de l'Economie Nationale, à la sauvegarde des intéréts de la Nation; Vu la Loi du 28 Février 1919 instituant le Service Nation.al d'Hygiène; Vu les Décrets-Lois des 22 et 23 Novembre 1945 créant le Département de la Santé Publique et précisant les attributions du Service de la Santé;
+Vu la Loi du 12 Septembre 1947 réorganisant sur des bases rationnelles le Département de la Santé Publique; Vu la Loi du 18 Février 1949 créant le Poste de Directeur-Adjoint •du Service de la Santé Publique;
+Vu la Loi du 27 Septembre 1949 rétablissant Jes cadres du Personnel Technique du Service de la Santé Publique ,:t régularisant la fonc- .
+.
+tion des Employés d'administration;
+Vu la Loi du 31 Octobre 1957 transformant Je Département' de Ja Santé Publique en Département de la Santé Publique et de la Population; Vu le Décret-Loi du 29 Janvier 1959 organisant le Département de la Santé Publique et de la Population;
+· Considérant que Je dernier Décret-Loi organisant lé Départe· ment de la Santé Publique et de la Population s'est révélé inadéquat par rapport au développement que connait le Département ces jours-ci;
+Considérant qu'il y a lieu de le modifier en vue de l'adapter à l'envergure acquise par le Département et l'harmoniser avec les üxigences actuelles de la Santé Publique; Considérant qu'il importe d'améliorer l'organisation du Scrvico de Ja Population pour Jui permettre d'envisager les moyens d'attein· dre un équilibre judicieux entre Ja Population et l<>s Ressources;
+Considérant que le Service de la Population doit pouvoir étu· clier toutes questions, prendre toutes mesures visant l'amélioration èu niveau de l'existence de l'homme et, en particulier, celles tendant à une répartition territoriale adéquate entre la Population et ]es Ressources naturelles; Considérant que pour atteindre l'objectif sus-visé, il importe de favoriser J"émigration interne des régions de forte pression démographique vers des zones à valoriser dans la mesure où e11e cst compatible avec la liberté individuelle et le respect des droits acquis; Sur le rapport du Secrétaire d'Etat de la Santé Publique et de la Population;
+Après délibération en Conseil des Secrétaires d'Etat;
+Décrète :
