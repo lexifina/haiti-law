@@ -1,0 +1,9 @@
+# Visas
+
+· Président de la République Vu les articles 66 eC 90 de la Constitution;
+Vu les articles 4 et 5 de la Loi sur le Budget et la Comptabilité Publique; Considérant qu'il convient de mettre le Département des Affaires Eurangères- en mesure d'acquitter les valeurs restées dues, sur le n,.on• tant de leurs frais de voyag',, de déplacement ou de rapatriement, ù divers Agents nommés, transférés ou rappelés au cours des réformes ' · diplomatiques et consulaires qui ont été opérées pendant 'la période comprise entre le 13 Décembre 1956 e<t. le 22 Septembre 1957;
+Considérant, d'autre part, qu'il s'avère urgent de procurer égult>- ment au dit Département les sommes nécessaires pour le paiement dt> créances existant soit en faveur d'au:tres Départements ou Services Publics, soit en faveur de Sociétés Commerciales ou de parti~uliers, créances afférentes à diverses fournitures de service, marchandises ou matériels et pour lesquelles ne sont pus prévues de vuleum ou bud'get: Sur le rapport du Secréta_ire d'Etat des Affaires Etrangères;
+De l'avis écrit et motivé du Secrétaire d'Etat des Finances;
+Après délibération on Conseil des Secrétoi~es d'Etat;
+LE MONITEUR Arrête Article l~r.- Il est ·ouvetT( au Département des .Affaires Etrangères un Crédit Extraordipnire de Trois Cent Quatre Vingt Neuf ~ille Trois Cent Trente Deux · Gourdes Soixante Quinze Centimes (Gdes.
+389.332.75) pour le paiement des frais restés d'u~ à divers Agen'.\'S Diplomatiques ou Consulaires nommés. déplacés ou rappelés au cours de la période comprise entre le 13 Décembr•e 1956 et le 22 Septembre 1957 et, également, pour le règiement des. créances acquises soit à des Départements ou Servi,·es publics, soit à des Sociél.ês dommerciales ou à des particuliers et pour lesquelks ne sont pas prévu~ de valeurs au budget.
