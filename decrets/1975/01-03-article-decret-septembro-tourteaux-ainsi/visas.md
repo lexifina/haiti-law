@@ -1,0 +1,9 @@
+# Visas
+
+Président à Vie de la République Vu les articles 90, 93, 95, 141 et 157 de la Constitution;
+Vu la Loi du 8 octobre 1949 réglementant le Commerce des TourLeaux;
+Vu les Lois des 15 septembre 1952 et 13 septembre 1953 sur Jes tourteaux des graines et semences oléagineuses; Vu le Décret du 17 septembre 1962 rétablissant un droit de douane à l'exportalion des tourteaux de graines et semences oléagineuses;
+Vu Je Décrét de la Chambre Législative en date du 21 août 1974 euspendant les garanties prévues aux articles 17, 18, 19, 20, 2t5, 31, 34, 48, 70, 71, 72, 93 (dernier alinéa), 95, 112, 113, 12:l ~deuxième alinéa}, 125 (deuxième alinéa),_ 150, 151, 155, 19:~ et 198 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoil- Exécutif, pour Lui permettre de prendre jusqu'au deu· . xi.ème lundi d'avril 1975~par Décrets ayant force de Lois, toutes !es"-mesures qu'Il jugera nécessaires à la sauvegarde de l'intégrité du Territoire National et de la Souveraineté de l'Etat, à la consoli· dation de l'Ordrc et de la Paix, au maintien de la stabilité politi· que, écoyi.omique et financière de la Nation, à l'approfondissement du bien-être des populations rurales et urbaines, à la Défense des · intérêts généraux de la République;
+Considérant que dans le but de mettre le Gouvernement de la République financièrement en mesure d'exécuter son programme/ de développement, il importe de fixer le prix local des Tourteaux de graines et semences oléagineuses en tenant compte du prix de l'article sur le marché extérieur et de son coftt de production;
+Considérant qu'à cette fin, it y a lieu de modjfier certaines dispositions du Décret; du 17 septembre 1962; Sur le rapport des Secrétaires d'Etat de l'Agriculture, des Ressources Naturelles o( du Dévo'oppement Rural, du Commerce et de l'industrie. des Finances et des Affaires Economiques; Êt après délibération en Conseil. des Secrétaires d'Etat;
+DECRETE
