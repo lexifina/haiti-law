@@ -1,0 +1,5 @@
+# Visas
+
+Vu et approuvé:
+Le Secrétaire d'Etat de l'Intérieur:
+Ducasse JUMELLE ARRETE CONSEIL COI-✓.IMUNAL DES ROSEAUX Vu la Loi du 30 Juillet 1951 dtfin;ssant le nouveau statut des Communes et les attributions des Conseils Communaux; Considérant que par la Commémoration grandiose du Cent-Cinquantenaire de la Proclamation de l'indépendance Nationale, le Gouvemement de Son Excellence le Général Paul, E. Magloire a rendu un pieux hommage à n:os Ancê_tres et considérant qu'il y a lieu pour rendre cet hommage plus éclatant de perpétuer leur souvenir en associant leurs noms aux prinèipales rues de la ville: Considérant que Son Excellence le Gén,fral Paul E. Magloire, Président de la République, a bien mérité de la Patrie. par les monuments historiques élevés tant dans la Cité de l'indépendance que dans d'autres villes ainsi que par les nombr,ux travaux exécutés à travers le pays; et que, par suite, il convient de Lui manifester notre reconnaissance ,en donnant son nom à l'une des principales artères de notre ville; Arrête:
