@@ -1,0 +1,8 @@
+# Visas
+
+Vu les articles 90, 93 et 95 de là- Constitution;
+Vu le Décret de la Chambre Législative, en date du lt septembre 1978, suspendant les garanties. prévues aux articles 17, 18, 19; 25;
+31, 34, 48, 50, 70, 71, 72, 93 (dernier alinéa), 95, 105, 112, 113, 122 (2ème. alinéa), 125 (2ème. alinéa) 1Sl, 133, 134, 135, 187, 141, 150, 151, 155, 193 et 198 de la Constitution et accordant Pleins P01.woirs au Chef elu Pouvoir Exécutif pour Lui permettre de prendre, jusqu'au deuxième Lundi d'Avril1979, par Décrets ayant force de Lois toutes les memres qu'Il jugera nécessaires à la sauvegarde de l'Intégrité du Territoire National et à la Souveraineté de l'Etat, à la consolidation de l'~ 4re et de la Pai..'\:, au maintien de la stabilité économique et financière de la Nation, à l'app::-ofonrlisc;emeRt du bien-~re des populations l"Jllales et_ 'lll'baines, à la défense des intér~ts g~néraux de la République; Consrdérant qu'il y a lieu de sanctionner le Contrat d'Administration et de Fonctionnement de l'Aéroport François Duvalier signé entre: lo) l'Etat Haïtien, représenté par les Secrétaires d'Etat des Travaux Publics. Transports et Communications, des Finances et des Affaires Economiques. d'une part;
+Et 2o) la American 'Airlines Inc. Corporation établie et fonctionnant sous l'empire des lois de l'Etat de Delaware, Etats-Unis d'A- mérique, avec son siège social à New York, U.S.A., dûment autorisé à fonctionner en Haïti et représentée par l'un de ses Directeurs, dûment autorisé ppr son Conseil d'Administration, d'autre part;
+Sur le rapport des Secrétaires d'Etat des Travaux Publics, Transports et C(!mmunications, et des Finances et des Affaires Economiques; Et après délibération en Conseil des Secrétaires d'Etat;
+DECIŒTI:
