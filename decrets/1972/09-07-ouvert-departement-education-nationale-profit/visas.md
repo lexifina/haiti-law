@@ -1,0 +1,9 @@
+# Visas
+
+Président à Vie de la République Vu les articles 49, 68, 83, 90 et 96 de la Constitution;
+Vu les articles 3 et 5 de la Loi sur le Budget et la Comptabilité Publique;
+Vu le Décret de la Chambre Législative en date du 15 Juillet 1972, suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 48, 70, 71, 72, 93 (dernier alinéa), 95. 112, 113, 122 (deuxième alinéa), 125 (deuxième alinéa), 150, 151, 155, 193 et 198 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif, pour Lui permettre de prendre jusqu'au deuxième .lundi d'avril 1973, par Décrets ayant force de Lois, toutes les mesures qu'il jugera nécessaires à la sauvegarde de l'intégrité du Territoire national et de la Souveraineté de l'Etat, à la consolidation de l'Ordre et de '1a Paix. au maintien de la stabilité politique, économique et financière de la Nation, à l'approfondissement du bien-être des populations rurales et urbaines, à la défense des intérêts généraux de la République;
+Considérant qu'il y a lieu de pourvoir à l'insuffisance dfunent constatée des crédits alloués à l'article 0706 - 31 (Equipement) du Budget de l'exercice en cours; Considérant qu'il convient à cette fin, de désaffecter la sonune de Vingt Mille Six Cents Gourdes (Gdes. 20.600.00) représentant des valeurs qui ne seront pas dépensées jusqu'au 30 Septembre 1972 au crédit de l'article 0706-10 (Salaires) du Budget de l'exercice en cours et de rendre ceite valeur disponible.
+Sur le rapport des Secrétaires d'Etat de !'Education Nationale, des Finances et des Affaires Economiques.
+· Et après délibération en Conseil des Secrétaires d'Etat;
+DECRETE Article ter.- Est désaffectée et rendue disponible la somme de Vingt Mille Six C.-nts Gourdes (Gdes. 20.600.00) à prélever de l'article 0706-10 (Salaires) du Budget de l'exercice en cours.
