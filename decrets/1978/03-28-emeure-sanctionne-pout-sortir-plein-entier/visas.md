@@ -1,0 +1,7 @@
+# Visas
+
+Vu les articles 90 et 93 de la Constitution;
+V u le Decret de la Chamhre Législative en date du 21 Août l Q77 suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 48, 70 71, 72; 93 (dernier alinéa) ; 95 ~ 112; 113; 122 (2ème. alinéa) 125 (2ème. alinéa), 150,151,155,193 et 198 de la Conotlmtion et a('cordant Pleins Pouvoirs au Chef du Pouvoir Exécutif pour Lui permettre de prendre, jusqu'au deuxième Lundi d"AvriI.1978. par Décrets ayant force de Lois toutes les mesures qu'II jugera néœssaire-s à la sauvegarde de l'Intégrité du 'Tf!tTÏtoire National et de la Souveraineté de l'Etat, à la consolidation de l'Ordre et de la Paix, au maintien de la stabilité flconomique et financière de la Nation, à l"approfondissement du hieR-être des populations rurales et urbaineS, à la défense des intérêts généraux de la République.
+Considérant qu'il y a lieu de sanctionner le Contrat; de Prêt No. 365 (B) SF-HA, Résolution IJE.24178, signé à Washington D.C., Etats - Unis d'Amérique à la date du 17 mars 1918, entre la Ban(lUe Interaméricail1e ~e Développement, ci - après dénommée «LA, BANQUE» et la Banque Nationale de la République d'Haiti, ci-après dénommée «L'Emprunteur» pour un montant de Cinq Millions DelLx Cent Mille Dollars ($ 5.200.000);
+Sur le ra'pport du Secrétaire d'Etat des Finanees et des Affaires Economiques; Et après {lélibération en Conseil des Secrétaires d'Etat;
+DECRETE
