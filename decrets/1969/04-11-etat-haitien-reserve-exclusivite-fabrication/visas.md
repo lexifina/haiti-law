@@ -1,0 +1,8 @@
+# Visas
+
+Président à Vie de la République · Vu les articles 67, US et 93 de la Constitution;
+Vu le Décret de la Chambre Législative en date du 22 Juillet 1988 suspendant les garanties prévues aux articles 17, 18, 19, 20, 21, 25, 34, 48, 70, 71, 72, 93 (7ème. alinéa) 97, 109, 110, 112 (2ème. alinéa) · 147, 148, 151, 152, 190, 195 de la Constitution et accordant Pleins J?ouvoirs au Chef du Pouvoir Exécutif, pour lui permettre de prendre jusqu'au deuxième Lundi d'Avril 1969, pa,r Décret ayant force de Lois toutes les mesures qu'Il aura jugées nécessaires à la sauvegarde d;
+l'intégrité du Territoire National et de la Souveraineté de l'Etat, à la consolidation de l'ordre et de la Paix, au maintièn de la sta'bilité politique, économique et financière de la Nation, à 'l'approfondissement du bien-être des populations rurales et urbaines à · la défense des intérêts généraux de la République; Con!:iidérant que les produits suivants ·: Papiers de tous gem·e!i - cartons - films-pellicules et leurs dérivés sont d'un usage fréquent en Haïti;
+Considérant que les dits articles n'ont été encore l'objet dans le pays d'aucune industrialisation· rationnelle et pratique pouvant être mise au service de la collectivité et qu'il est nécessaire d'y pourvoir; Considérant par ailleuirs que l'Etat, en vue de renforcer notre écono • .?J>Je, a pour devoir de faciliter la création d'industries nouvelles et d'encourager ceux qui en prennent l'initiative; Sur le rapport des Secrétaires d'Etat du Commerce et de l'industrie, des Finances et des Affaires Economiques;
+Et de l'avis du Conseil des Secrétaires d'Etat;
+Décrète :
