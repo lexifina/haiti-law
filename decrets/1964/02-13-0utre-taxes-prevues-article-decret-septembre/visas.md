@@ -1,0 +1,10 @@
+# Visas
+
+Président de la République Vu les articles 90, 92 et 93 de la Constitution;
+Vu le Décret du 15 Septembre 1961, taxant le Café à l'Exportation;
+Vu le Décret du Corps Législatif en date du 22 Août 1963 suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 47, 90, Sème. alinéa, 94, 110, 111, 119, 2ème. alinéa, 123, 4ème. alinéa, 142~ 143, 145, 146, 179, 182 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif à l'effet de prendre, durant une période de six (6) mois par Décrets ayant force de Loi, toutes les mesures qu'il aura jugées nécessaires à la sauvegarde de l'intégrité du territoire et de la Souveraineté de l'Etat, à la consolidation de l'ordre et de la paix, au maintien de la stabilité politiq'1e, économique et finmcière de la Nation, à l'approfondissement du bien-être des populations, à la défense des intérêts généraux de la République;
+Ccnsidérant que le café constitue l'élément basique de !'Economie Nationale et que le pays se ressent fortement des fluctuations violentes des cours sur le marché mondial; Considérant que le souci de protection de leur économie a poussé les pays producteurs de café à la conclusion d'un pacte internaticnat dit: Accord International du café auquel ont adhéré tes pays consommateurs; Considérant que l'Accord International du café vise spécialement à la stabilisation des prix S\11' le marché mondial et à la promotion de la consommation du café, et a déjà donné dans ce sens des preuves tangibles de son efficacité au bénéfice tant des pays producteurs que des pays consommateurs;
+Considérant que le fonctionnement de cet Accord repose sur la contributi<>f financière de tous les pays membres; Considérant que Hal.li, comme les autres pays membres, a contracté des engagements financiers vis-à-vis de cet Accord et qu'il importe de mettre le Gouvernement en mesure de répondre à ces engagements;
+Sur le rapport du SecrétaiTe d'Etat des Finances et des Affaires Economiques, du Commerce et de l'industrie, de l'Agriculture, des Ressources Naturelles et du Développement Rural;
+Et après délibération en Conseil des Secrétaires d'Etat;
+Décrète:
