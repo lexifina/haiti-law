@@ -1,0 +1,7 @@
+# Visas
+
+Président à Vie de la République Vu les article:; 90, 93, 95 et 162 de la Constitution;
+Vu le Décret de la Chambre Législative en date du 21 Septembre 1973, suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 48, 70, 71, 72, 93, (dernier alinéa), 95, 112, 113, 122 deux:ème alinéa), 125 (deuxième alinéa), 150, 151, 155, 193 et 1~8 de la Constitution et accordant PlE:ins Pouvoirs au Chef du Pouvoir- Exécutif, pour Lui permettre de prendre jusqu'au deuxième lun~ ?'avril 1974 par Décrets ayant force de Lois, toutes les mesures qu Il JUgera nécessaires à la sauvegarde de l'intégrité du Territoire National et de la Souveraineté de l'Etat, à la conso!idatien de l'Ordre et de la Paix, au maintien de la stabilité politique, économique et financière de la Nation à l'approfondissement du bien-être des populations rurales et urb~nes, à la défense des intérêts généraux de la République;
+Considérant qu'il y a lieu de ratifier le Contrat de Prêt de $ 22.200.000.-, conclu le 7 décembre à Washington D. C. U.S.A. entre la Banque Interaméricaine de Déve·oppement et la Banque N:!t anale de la Répub~ique d'Haïti ainsi que le Contrat de Garant:e intervenu entre la Banque Interaméricaine de Développement et l'Etat Haïtien, représenté par Monsieur Emmanuel BROS, s~crétaire d'Etat des Finances et des Affaires Economique:>;
+Sur \e rapport des Secrétaires d'Etat des Finances et des Affai.i:es Economiques, des Travaux Publics, des Transports et Comm ... nications; Et, après dé~ibération en Conseil des Secrétaires d'Etat;
+DECRETE ' -.....,
