@@ -1,0 +1,8 @@
+# Visas
+
+CHAMBRE LEGISLATIVE Vu les articles. 49, 68, 80, 90, 93, 106, 108, 196 et 197 de la Constitution; Considérant que la présente Session Ordinaire de la 42ème Législature est arrivée à son terme Constitutionnel· l Considérant que Son Excellence Monsieur Jean-Claude DUV A- LTER, Président à Vie de la République se consacre, sans relâche, par de multiples réalisat=ons par des mesures et des Lois adéquates, à assurer le développement du Pays et la Justice Sociale pour Tous· Considérant que les heureux résultats de Son action gouvernemen:
+tale~nstituent une preuve d1;11 l'efficacité des Moyens mis en œuvre et justifient p~einement la confiance toujours accrue que le Peuple a placée dans le Chef du Pouvoir Exécutif· Considérant que !'Oeuvre positive accom~Jie durant les 10 années de Son Gouvernement dans les divers domaines de la Vie Nationale mérite d'être sauvegardée contre tout pédl pour. ne pas arrêter l'essor de Notre Communauté vers les Cimes du Progrès et de la Civilisatinn;
+Considérant que le Président à Vic de la République, dans Son = Message du 8 Août 1981, a, avec courage et sincérité, indiqué à la Nation les mesures à, prendre pour assurer la relance économique et réaliser son Plan de développement;
+Considérant que le développement est une œuvre continue, exigeanl des décisions p1·omptes .et énergiques de la part de celui qui s'y est engagé;
+Considérant que pour approfondir cet ordre nouveau, maintenir et fortifier cette paix profonde, génératrice d'œuvres fécondes au bénéfice· des populations des Neuf Départements géographiques, il importe d'armer le Chef du Pouvoir Exécutif de Moyens lui permettant de pour.suivre la révolution économique dans le respect des lois et de l'Ordre public dont il n'entend nu[ement se départir;
+DECRETE
