@@ -1,0 +1,8 @@
+# Visas
+
+Président de la République Vu les articles 27, 90 et 92 de la Constitution;
+Vu le Décret du 28 Novembre 1958, sanctionnant la Convention en date du 21 Novembre 1958 passée entre l'Etat Haïtien et la Compagnie de :Jésus; Vu le Décret du Corps Législatif en date du 22 Août 1963 suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 47, 90, 8ème. alinéa, 94, 110, 111, 119, 2ème. alinéa, 123, 4ème. alinéa, 142, 143, 145, 146, 179, 182 de ta Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif à l'effet de prendre, durant une période de six (6) mois par Décrets ayant force de Loi, foutes les mesures qu'II aura jugées nécessaires à la sauvegarde de l'intégrité du territoire et de la Souveraineté de l'Etat, à la consolidation de l'ordre et de la paix, au maintien de la sta8ilité pdlitique, économique et financière de }a, Nation, à l'approfondissement du bien-être des populations, à la défense des intérêts gén~raux de la République;
+Considérant que le comportement des représentants en Haïti de la Compagnie de Jésus laisse à désirer au point de vue du respect que la Compagnie est tenue de professer vis-à-vis des institutions haïtiennes et des autorités établies en Haïti; que ce comportement est de natlll'.e à jeter le trouble, la confusion à l'intérieur et à faire discréditer le pays à l'extérieur; qu'il importe par conséquent dé mettre fin à toutes activités généralement quelconques de la dite Compagnie en Haïti;
+Sur le rapport du Secrétaire d'Etat de l'intérieur et de la Défense Nationale et de Celui des Cultes;
+Et après délibération en Conseil des Secrétaires d'Etat;
+Décrète:
