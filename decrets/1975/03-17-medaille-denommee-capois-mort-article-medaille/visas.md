@@ -1,0 +1,7 @@
+# Visas
+
+Vu le Décret de la Chambre Lég:slntive, en date du 21 aof1t 1974, suspendant les garanties prévues aux articles 17, 18, l!J, 20, 25, 31, 34, 48. 70, 71, 72, !l3 (dcrnie1· alinéa), 95, 112, 113, 122 (deuxième alinéa), (deuxième nlim:,a), 150, 151, 155, l!J3 et 198 de la Constitution et accordant Ple:ns Pouvoirs au Chef du Pom·oir Exécutif, pour Lui permettre de prendre jusqu'au deuxième hmdi d'a\Ti! 1975 par Décrets ayant force de Lois, toutes les mesures qu'II jugera nécessa:re à la sauvegarde de l'int:'~grité du Tenitoire National et de la Souveraineté de l'Etat, à la consolidalion de !'Ordre et de la Paix, au ma:ntien de la stabilité politique, économique et financière de la Nation, à l'approfondissement du bien-être des populations rurales et urbaines, à la Défense des intérêts généraux de la Répub:ique;
+Considérant que l'Etat a pour obl"gation de perpétuer le souvenir des Gl·ands Honunes qui ont forgé la Patrie en incitant les génerations à cultiver à leur égard un sentiment de respect, de vénla-at:on et àe reconnaissance;
+Considérant que Capois LA MORT le vaillant combattant de Vertières a donné un témoignage sans équivoque de la bravoure et du cow·age, lequel a valu tant de gloire à ce soldat intrépide et mérite par conséquent d'être offert en exemple aux hommes d'infanterie de nos Forces Armées d'Haïti;
+Sur le rapport du Secrétaire d'Etat de !'Intérieur et de la Défense Nationaie; Et de l'avis du Conseil des Secrétaires d'Etat;
+DECRETE
