@@ -1,0 +1,6 @@
+# Visas
+
+Vu les articles ·90, 93 et 95 de la Constitution;
+l Vu le Décret du 4 avril 1979 sur la circulation des véhicules· 1e Décret du 21 septembre 1982 accordant Plein~ Pouvoirs au Chef du Pouvoir Exécutif pour lui per- 'mettre de prendre jusqu'au deuxième bmdi d'avril 1983, .par Décrets ayant force ~e Lois, toutes les mesures que nécessiteront la sauvegarde de l'Intégrité du Territoire National et la Souveraineté de l'Etat, la Consolidation de l'ordre et de la Paix, le maintien de la Stabilité économique et financière de la nation, l'approfondissement du bien-être des populations rurales et urbaines, la défense des intérêts généraux de la République. Considérant que le nombre croissant des candidats à l'octroi d'un perm~s de· conduire et l'augmentation des· Auto-Ecoles pourla formation des conducteurs de véhicules a moteur créent très souvent un embouteillage que l'infrastructure actuelle arrive avec beaucoup de difficultés à contenir; Considérant que i• Article 62 du Décret du 4 avril 1979 sur la Circulation des Véhicules pour une meillemè adaptation aux réalités actuelles doit étre modifié; Sur le rapport des Secrétaires d'Etat de l'Intér.:,ur et de la Défense Nationale, des Finances et des Affair·~s Economiques, de la Justice e~ de la Présidence; .
+Et après délibération en Conseil des Secrétaires d'Etat:
+DECRETE
