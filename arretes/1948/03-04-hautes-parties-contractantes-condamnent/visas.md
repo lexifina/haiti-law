@@ -1,0 +1,14 @@
+# Visas
+
+Considérant:
+Que la Résolution VIIJ de la Conférence Interaméricaine sur les Problèmes de la Guerre et de la Paix, tenue à Mexico.
+recommanda la conclusion d'un traité de.->- tiné à prévenir et réprimer les menaces et les actes d'agression contre tout pay~:.
+d'Amérique ;
+Que les Hau'tes Parties Contractantes réaffirment leur volonté de se maintenir unies dans le cadre d'un système inteni·- méricain, compatible avec les buts et Je~ principes des Nations Unies, et réaffirment l'existence de l'accord qu'elles ont conclu, concernant les suje'ts rela.tif s an maintien de la paix et de la sécurité internationales, qui soient susceptibles d'une action régionale ;
+Que les Hautes Parties Contractante:' renouvellent leur adhésion aux principes de solidarité et de coopération intera1rn"- ricaine et spécialement aux principe~ énoncés dans les considérants et les déc la - rations de ]'Acte de Chapultépec, lesquels doivent être tous teti.us pour acceptés com- ,me normes de leurs relations mutuel1es.
+et comme base juridique du système interaméricain;
+Qu'afin de perfectionner la procédure pour la .solution pacifique de leurs contrn · verses, el1es se proposent de conclure k Traité_sur le «Système Interaméricain de Paix», prévu dans les Résolutions TX d XXXIX de la Conférence Interaméricaine sur les Problèmes de la Guerre et de la Paix;
+Que l'obligation èf'assistance mutue1h· et de défense commune des République" Américaines est étroitement liée à leurs idéaux démocratiques et à leur volonté de coopération permanente, en vue de rnettrl" en pratique les principes d'une politique de paix et d'en réaliser les buts;
+Que la communauté régionale américai-- ne affirme comme une vérité manifeste.
+LE MONITEUR ' l{Ue l'org~nisatîon juridique est une con-! que armée qui's'effectuent à l'intérieur de dition nécessaire à la sécurité et à la pai:x. la région déerite dans l'Article 4, ou à l'inque la paix se base sur la justice et sur térieur du ter/itoire d'un Etat Américain. l'ordre moral et repose, en _conséquence.. Si îlattaque s•effedue en dehors des dites ;;ur la reconnaissance et la protection in- aires, s'appliquera ce qui est stipulè dans ternafionales des droits et des libertés de !'Article 6. - · la personne humaine, sur le bien-être in-
+4) Les mesures de légitime d~fense, rlispensable des peuples et sur la réalité de mentionnées dans cet Article, pourront la. démocratie pour la réalisation interna- s'appliquer jusqu'à ce que le Conseil de Sétionale de la justice et de la sécurité; curité des Nations Unies ait pris les mesu- Ont décidé en conformité des buts énon- res nécessaires au maintien de la paix et de cés de conclure le suivant Traité, afin d'as-· la sécurité internationales. .surer la paix par tous les moyens adéquat:;, de pour·{oir à une aide réciproque effective pour faire face aux attaques armées ..:ontre quelque Etat Am-éricain, et de conjurer les menaces d'agression contre n'importe lequel d'entre eux:
