@@ -1,0 +1,5 @@
+# Visas
+
+Vu l'article 93, 4ème. et lOème. alinéas de la Constitution· ' Vu la Loi du 24 septembre 1860' sur l'exercice du droit de grAce, d'amnistie et de commutation de peines, modifiée en son article premier par celle du 26 juillet 1906; Considérant que l'humanisme de la Révolution Duvaliériste estime que certaines condamnations, à bien considérer, représentent des expériences offrant à l'individu l'ocœsien de s'amender et de • racheter afin de retrouver sa place dans la communauté nationale;
+Consldérant que dans sa recherche de l'union et de la Paix entre les citoyens Son Excellence, Monsieur Jean-Claude DUVALIER, Président à 'vie de la République, jugeant qùe _Sa clémence doit s'étendre sur tout condamné dont hl conduite mérite une considération de son sort et lui vtiut, soit une diminution de. sa peine, soit son élargissement, a décidé, dans Sa magnanimité, et pour asseoir le Renouveau Authentique, l'élargissement des détenu~. ci-après nommés. Sur le rapport du Secrétaire d'Etat de l'intérieur et de la Défense Nationale et du Secrétaire d'Etat de la Justice;
+ARRETE
