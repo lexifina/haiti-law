@@ -1,0 +1,7 @@
+# Arrêté du 23 février 1955 : Il est ouvert au Dapartement des Relations Extérieures un crédit extraordinai're de Cent Mille gcurdes (G. 100.000.00) pour frais de voyage
+
+- Source : Le Moniteur, journal officiel de la République d’Haïti, numéro du 7 mars 1955 (numérisation dLOC / University of Florida), <https://dloc.com/UF00076854/06296>, PDF <https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/06296/03-07-1955.pdf>
+- Date : en vigueur 1955-03-07 (jour de publication au Moniteur (7 mars 1955, date du catalogue dLOC du numéro) ; acte daté du 23 février 1955)
+- Version : texte publié au Moniteur
+- Couche texte : OCR fourni avec la numérisation (non relu ; accents et chiffres parfois erronés)
+- Unités : 2 articles
