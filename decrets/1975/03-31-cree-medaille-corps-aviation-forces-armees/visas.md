@@ -1,0 +1,6 @@
+# Visas
+
+Président à Vie de la République Vu les articles 90, 93, 188 de la Constitution;
+Vu le Décret de la Chambre Législative, en date du 21 aoiit 1974, suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 48, 70, 71, 72 et 93 (dernier alinéa), 95, 112, 113, 122 (deuxième alinéa), 125 (deuxième alinéa), 150, 151, 155, 193 et 198 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif, pour Lui permettre de prendre, jusqu'au deuxième lundi d'avril 1975, par Décrets, ayant force de Lois, toutes les mesures qu'il jugera nécessaires à la sauvegarde de l'intégrité d Territoire National et de la Souveraineté de l'Etat, à la consolida.tir 1 de l'Ordre et de la Paix, au maintien de la stabilité politique, éco,,omique et financière de la Nation, à l'approfondissement du Bien-Etre des populations rurales et urbaines, à la défense des intérêts généraux de la République;
+Considérant qu'il convie:->.t de stimuler le courage des membres du Corps d'Aviation des Forces Armées d'Haïti;
+Considérant que de sa création à nos jours le Corps d'Aviation des ForcP.S Armé.es d'Haïti s'est signalé par sa diligence pour la défense du Territoire National; Sur le rapport du Secrétaire d'Etat de l'intérieur et de la Défense Nationale et de l'avis du Conseil des Secrétaires d'Etat; DECRETE:
