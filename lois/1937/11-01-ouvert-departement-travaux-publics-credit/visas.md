@@ -1,0 +1,10 @@
+# Visas
+
+Vu l'article 55 de la Constitution;
+chain tournoi de foot-ball Cuba-Haïti ayant demandé son concours au Gouvernement pour un Vu les articles 4 et 5 de la loi sur le Budget aménagement n'lieux approprié du Parc Leconte, et la Comptabilité Publique; à l'occasion de ce grand événement sportif, le.
+Pouvoir Exécutif a tenu à saisir cette opportu- Considérant qu'il y a lieu d'exécuter au Parc nité pour associer Je Corps Législatif à une aide Leconte certains travaux d'amélioration jugés effective destinêe à favoriser, dans une certaine urgents à l'occasion des prochains tournois spormesure, le développement du Sport en Haïti. tifs internationaux qui se disputeront à Port-au- Jusqu'ici, nos ressources ne nous ont pas per:. Prince;
+mis de créer, au Département de l'instruction Considérant que l'Unioh des Sociétés Sportipublique une section d'éducation physique pour ves Haïtiennes ne dispose pas de fonds suffisants l'organisation rationnelle des jeux et sports dans pour faire face aux dépenses nécessaires, et qu'il nos écoles publiques.
+importe d'encourager le développement du sport En attendant cette réalisation utile d'où doit dans le Pays en y contribuar.t; naître parmi nous l'esprit sportif, forme éduca- Considérant quïl n'y a pas de fonds pÎévus à tive moderne des disciplines et des solidarités cette fin au Budget et qu'il convient d'y poursociales, les Pouvoirs Publics, soucieux de tout voir; ce qui intéresse la jeunesse haïtienne, et par voie Sur le rapport des Secrétaires d'Etat de l'Inde conséquence, le meilleur avenir de la nation, térieur, des Travaux Publics et des Finances;
+peuvent apporter leur encouragement efficace à Et après délibération en Conseil des Secrétaitoutes les initiatives particulières qui tendent à res d'Etat; répandre dans notre peuple l'amour et la pratique des sports, et contribuer aux heureuses transformations, à la fois physiques et morales, qui en résulteront certainement pour nos jeunes générations.
+C'est à cette démarche utile et généreuse que le Gouvernement n'hésite pas à vous convier aujourd'hui.
+A proposé, Et le Corps Législatif a voté la Loi suivante:
