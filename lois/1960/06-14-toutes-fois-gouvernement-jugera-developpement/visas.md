@@ -1,0 +1,10 @@
+# Visas
+
+Vu les articles 66, 75 154, LiS, 157, 163 de la Com-titution, B et C des dispositions transitoires;
+Vu les Lois des 4 Septembre 1905 et 26 Juillet 1926 sur les Douanes et le tnri.f y annexé dans leur état actuel. ainsi que tous autres Lois, Déncts ou Décrets-Lois modificatifs de ce tanf;
+Vu les Lois du 15 Septembre 1953 sur le développement de l'Indus-- trie locale.;
+Vu les Lois des 8 O~tobre 1949, 8 Août 19i5 sur les Industries et Entreprises nouvelles;
+Vu le Décret du 29 Janvier 1959 sur les Entreprises éligibles;
+Vu le Décret du 2-1' Janvier 1959 protégeant les Industries locales;
+Vu la Loi du 19 Décembre 1959 créant un Fonds Spécial dénommé: «COMPTE SPECIAL D'INVESTISSEMENT»; Considérant qu'à l'cffe.t d'exécuter un programme de développement économique orienté vers le relève.ment du niveau de vie général de la population de la République d'Hnïti, il s'avère nécessaire et urgent d'édicter des dispositions Législatives susceptibles d'encourager la promot~on d'Entreprises Industrielles ou de branches d'Entreprises de !)rD· duction appelées à constituer les éléments de base d'une réelle prQSpénti- nationale; Ccfnsidérant qu'il est du devoir de l'Etat de favorise1· le développement de l'entreprise privée dans les ·conditions nécessaires ù l'accroissement de la richesse nationale et de manière à aSljurer la participation du plus grand nombre aux bénéfices de cette ri~hessc; Considérant qu'il est du devoir de l'Etat de promouvoir, ri'encouragcr et de protéger l"Industrie locale dans le cadre des intérêts généraux découlant de toute proçluction organisée à l'échelle nationale;
+Considérant que toute pénode de transition nécessitera des mesures opportune~ de rééquilibre et qu'à cet effet il y aura lieu autant de parer à t<1ute hausse de pTix des articles produits d'aus le payi1 sur le marché local et bénéficiant des mesures de protection que d'éviter une diminution SE)nsible des droits et taxes afférents à ces dits articles; A Proposé Et le Corps Li-gislatif a voté la Loi suivante:
