@@ -1,0 +1,7 @@
+# Visas
+
+·Président à Vie de Ja République '·Vu les articles SS et 93 de la Constitutlon;
+Vu lè Protocole Additionnel à la Constitution de 1964 de l'Union Postale Univer:(elle, le Règlement Général de l'Union Postale Universelle, la Convention Postale Universelle et !'Arrangement concernant les colis postaux, faits à Tokyo (Japon), le 14 novembre 1969; Vu le Décret de la Chambre Législative, en date du 21 aoüt 1974, suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 48, 70, 71, 72 et· 93 (dernier ajinéa), 95, 112, 113, 122 (deuxième ·alinéa), 125 (deuxième alinéa), 150, 151, 155, 193 et 198 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif, pour Lui permettre de prendre, jusqu'au deuxième lundi d'avril 1975, par .Décrets, ayant torce de Lois, toutes les mesures qu'il jugera nécessaires à 1a sauvegarde de l'intégrité du Territoire National et de la Souveraineté de l'Etat, à la consolidation de l'Ordre et de la Paix, au maintien de Ia stabilité politique, économique et financière de la Nation, à l'approfondissement du Bien-Etre des populations rurales et urbaines, à la défense des intérêts généraux de la République;
+Considérant qu'il est nécessaire de sanctionner et d'adopter Je Protocole Additionnel, le Règlement Général, la Convention Posta!J! Universelle et l'Arrangement ci-dessus menfonnés;
+Sur le rapport des Secrétaires d'Etat du Commerce et ·de l'industrie, des Affaires Etrangères et des Cultes; Et après délibération en Conseil des Secrétaires d'Etat;
+DECRETE
