@@ -1,0 +1,9 @@
+# Visas
+
+PRESIDENT DE LA REPUBLIQUE Vu les articles 56, 57 et 79 de la Constitution;
+Vu le décret-loi du 16 Septembre 1935 règlementant la Radiocommunication tant au point de vue de la transmission que de la réception; Vu le décret-loi du 4 Décembre 1936, assujettissant la Radiocommunication au contrôle du Département de l'Intérieur, et prévoyant des sanctions contre les contrevenants à ses dispositions;
+Vu le décret-loi du 7 Octobre 1941 transformant la Division des Télégraphes, Téléphones et Radiocommunications en un organisme indépendant placé sous le haut contrôle du S~étaire d'Etat des Travaux Publics et dénommé "Service de.;: Télégrapbes, Téléphones et Radiocommunications), ; Vu le décret du 14 Septembre 1950 abrogeant la loi du 26 Septembre 1946 relative au Service de& Télégraphes, Téléphones et Radiocommunications pour faire fonctionner le dit Service conformément au décret-loi du 7 Octobre 1941 remis en vigueur;
+Vu le décret du 29 Septembre 1950 ratifiant la Convention Internationale des Télécommunications signée à Atlantic City, Etats-Unis d'Amérique, le 2 Octcbre 1947;
+COr1s~dérant que la République d'Haït! s'est engagée à prendre les mesures nécesssair..es pour fair~ observer dans les limites de son territoire les dispositions de la dite Convention et les règlements y annexés;
+Considérant qu'il y a lieu de pourvoir, à cet effet, le Service Public des Télégraphes, Téléphones et Radiocommunications d'une législation bien orientée dans le sens d'une fnlctueuse coopération tendant à l'amélioration et à l'usage rationnel des télécommunications de toutes sortes; Sur le Rapport des Secrétaires d'Etat des Travaux Publics, des Fillances, de l'Intérieur et de la Justice; Après délibération du Conseil de.s Secrétaires d'Etat;
+A Proposé Et le Corps Législatif a voté la loi suivante:
