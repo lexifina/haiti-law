@@ -1,0 +1,8 @@
+# Visas
+
+Vu les articles 30· et 35 <le la Constitu- 4-o) sur les propriétés privées non bâtion;
+ties. sans le consentement écrit <ln Vu la loi du 9 Mars 1937 rapportant les propriétaire dûment enregistré :ut articles 15, 16 et 17 de la loi du 22 Septemdroit fixe d'une gourde.
+bre 1932 qui assujettit les affiches à un Toute infraction aux dispositions cic.lessus sera punie d'une amende de deux droit d~ timbre;
+cents g-onr<les par affiche. placard, pancar- Vu la loi du 22 Septembre 1932 sur le te ou panneau. sur procès-verbal dressé pa•· tiinbre;
+deux agt"nts de la Garde d'Haïti ou de l'Ad- -_ _v_u la l?i du ? ~uillet 1924 cré~nt ~'Ad- ministration Générale des Contributions. mm1stratlon Generale des Contnbut1ons; Le- aaents · t t t, 1·· f ::.
+b qui auron cons a e 111 rac:-- Considérant que l'apposition d'affiches, tion, devront détruire aux frais du con- :mr le~ pla~es _et édifices publics, les mai-' trevenant, les affiches,' placards, pancartes s.?ns d ha?1tat10n, ~e l?ng des routes, sen- ou panneaux apposés dans un endroit ou tiers et nvages, a1,ns1 qu,e sur les ar?res un lieu public désigné au paragraphe prébordant les rues, <lepare l aspect des villes cédent. L'Administration Générale des et nuit à la beauté naturell-e des sites du Contributions émettra le bordereau y relapays, diminuant par ainsi leur va1eur tau- tif et en poursuivra le paiement conforristique; mément à la loi du,6 juin 1924. L'amende Considérant par ailleurs qu'i1 convient sera due soit par la personne au profit de de taxer les affiches, placards, pancartes qui l'infraction aura été perpétrée, soit par ou panneaux, apposés dans les -endroits où celle qui l'aura perpétrée. ils ne sont pas interdits;
