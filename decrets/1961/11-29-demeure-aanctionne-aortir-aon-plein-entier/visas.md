@@ -1,0 +1,9 @@
+# Visas
+
+Vu les articles 90 et 92 de la Conatitutioa;
+Vu le Décret du 13 Septembre 1961, euapendant 1~ Garantiee Constitutionnelles prévues aux Articles 90, 2ème et 8ème alinéas. 94, 139, 143 et 146 de la Constitution, accordant au Chef du Pouvoir .Exécutir durant une période de six mois, Pleins Pouvoirs, à l'effet de prendre par· voie de Décrets ayant force de Loia. toutes mesurea écono-- mique9 et financières qu'il jugera néce!l88ires au bon fonctionneme!lt dea Orpnismes de l'Etat, dee Institutions Autonomea, dea Servicea Publics en général, au redressement de l'Economie Nationale;
+Vu le Décret en date du 6 Nove~bre 1961, créant un Service d'U- tilité Publique IIIOurt la dénomination d'ADMINISTRATION DU TRAFIC AERIEN DE PORT-AU-P~INCE (ATRAPO), qui a pour objet de pourvoir au financement, à la construction et à l'exploitation d'un Aéroport Intemational moderne, sous le nom de· •AEROPORT INTERNATJONAlL QUISQUEYA•;
+Vu le Contrat en dates des 24 et 27 Novembre 1961, intervenu entre L'ETAT HAITIEN et la PAN AMERICAN WORLD AIR- WAYS Inc., intégrant la PAN AMERICAN WORLD Al~WAYS Inc.
+à ATRAPO, aux termes de l'article 4 du Décret du 6 Novembre 1961 et la chargeant de l'administration, de la direction et de l'entretien de l'A.E.ROPORT INTERNATIONAL QUISQUEYA apn!os son achèvement, et la nom·:nont comme Représentant du Gouvernement Haïtien pour le choix, l'entretien et le fonctionnement des installations de télécommunication et de navigation aérienne d'ATRAPO, et de représenter le GOUVERNEIMENT ou ATRAPO dans la coordination de ces fonctions avec les Centres de contrôle de trafic dans la zone des Caraïbes;
+Considérant qu'il y a lieu de sanctionner le Contrat ci-dessus men- Sur le Rapport dee Secrétai.ra d'Etat des Travau:& Publica, del 'l"ransports et Communications, des Financea et des Affaires Economiques; Et après délibération en Coi,aeil dei Secrétaires d'Etat;
+Décrète:
