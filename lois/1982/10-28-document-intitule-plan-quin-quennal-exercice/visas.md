@@ -1,0 +1,10 @@
+# Visas
+
+Vu les.-Articles -48: 49, 68, 90, 93, 106, · 108, 153, 161 et 163 de la Constitution;
+Vu la Loi du 8 mai 1962 creant l'Office du Budgef; · Vu le Decret du 9 janvier 1964 modifiant certaines dispositions de la Loi du 13 septembre fl.963 sur les principes regissant le Budget de D6veloppement; Vu la Loi du 30 aoQt 1978 sur le Budget General de la Republique;
+Vu le Decret-LOi du 30 octobre 1978 creant la Secretairerie d'Etat du Plan en lieu et place du Conseil National de Developpement et de Plarimcation (CONADEP);
+Vu la Loi du 16 septembre 1981 faisant du Plan Quinquennal 1981 - 1986 la Loi-Plan de la Nation pom la periode allant du ler octobre 1981 au 30 septembre 1986;
+Considerant qu'il convient de poursuivre au cours de l'exercice fiscal 1982 - 1983 l'execution du Plan Quinquennal 1981 • 1986;
+Considerant que les priorites fixees dans le document intitule "PLAN QUINQUENNAL 1981·1986" soot sujettes -a une r6vision annuelle et qu'il importe de traduire et d'inserer cette revision dans un Plan a court terme; Considerant que les actions des Pouvoirs Publics, dans un contexte de developpement integrai donnant lieu a des depen1es de fonctionnement et d'investissement, doivent s'harmoniser datts un document-plan;
+Considerant que la Loi du 16 septembre 1981 susinentionnee prevoit l'etablissement d'une tranche operatoire annuelle des priorites qUinquennales en fonction de la capacite de fmancement du Secteur Public; Sur le Rapport des Secretaires d'Etat du Plan, des Finances et des Affaires Economiques, de l'Agriculture, des Ressources Naturelles et du Developpement Rura~ du Commerce et de l'Industrie, des Mines et des Ressources Energe- · tiques, des Travaux Publics, Transports et Communications, de la Sante Publique et de la Population , de l'Education Nationale, de la Jeunesse et des Sports, des Affaires Sociales, dela Presidence, de !'Information et des Relations publiques; Et apres deliberation en Conseil des Secretaires d'E- tat;
+A PROPOSE Et la Chambre Ugislative a vote la Loi suivante:
