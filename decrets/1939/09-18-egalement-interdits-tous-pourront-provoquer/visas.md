@@ -1,0 +1,9 @@
+# Visas
+
+Vu l'article 35 de la Constitution;
+terre, par mer et par l'air et les machines Vu la Loi du 12 Septembre 1939, autoou leurs a'èces'soires employés dans la fa- ri sant le Pouvoir Exécutif à prendre, par brication ou l'entretien de ces moyens de voie d'Arrêtés ou de Décrets présiden- STENIO VINCENT transport; des instruments, articles ou tiels, toutes les mesures d'urgence qui PRESIDENT DE LA "PUaL/QUE 1.
+,.
+, l' l' ! am maux necessalres ou propres a emp 01 pourront être nécessaires, selon les cir- Yu l'article 35 de la Constitution;
+Ide ces machines ou moyens de transport; constances, pour la protection efficace de Vu les Conventions Internationales des matériaux ou ingrédients employés la grande masse des consommateurs haïauxquelles la République d'Haïti est par- dans leur fabrication' des articles néces- tiens; tie, notamment les ~onventions si~nées à saires ou propres à la 'production ou à l'u- Considérant qu'une spéculation illicite la Haye sur les droIt'set les deVOIrs des sage de tels matériaux ou ingrédients. dans la vente des articles d'alimentation Puissances neutres en cas de guerre sur C produits en Haïti rendrait impossible l'apterre et sur mer;
+L Est également interdit l'emploi de la provisionnement â des prix raisonnables; Considérant que l'état de guerre existe radio en vne de donner d~s renseigne- Considérant qu'une telle situation augentre divers Etats de l'Europe; qu'il im- ments à l'un des belligérants; de posséder menterait le coût de la vie en Haïti, vu que porte que la République d'Haïti garde une des postes émetteurs clandestins; de se les consommateurs seraient obligés d'imneutralité stricte dans ce conflit qui met sen'ir d~s eaux territoriales pour toute ac- porter de l'étranger des articles similaires, si douloureusement aux prises des Puis- tion hostile.
+nonobstant les variations de prix que sances ayec lesquelles elle entretient des
