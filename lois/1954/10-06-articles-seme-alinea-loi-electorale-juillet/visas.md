@@ -1,0 +1,9 @@
+# Visas
+
+PRESIDENT DE LA REPUBLLQUE Vu les articles 4, 36, 38. 57. 118, 120, 126 et les articles rransitoires B et C de la Constitution;
+Vu les articles 10, 15, 21, Sème alinéa. 34 et 41, 46 et 52 de la loi électorale du 17 Juillet 1954;
+Considérant que si, aux termes de l'article 118 de la Constitution, les présidents et les membres des Conseils Communaux, candidats aux fonctions électives, ne sont pas tenus de renoncer préalablement à leur mandat, un tel privilège ne saurait s'étendre aux Présidents et aux Membres des Commissions Communales;
+Considérant que si la Loi Electorale a également écarté de la formation des Commissions d'lnscripti0!1, les Membres des Commissions Communales, candidats aux fonctions électives elle ne leur laisse pas moins la faculté d'exercer une certaine influence sur les opération'i électorales, qu'il convient, par conséquent, de les ranger dans la catégorie des fonctionnaires visés à l'article 21. Sème alinéa de la loi électorale du 17 Juillet 1954; Considérant que l'application de l'article 46 qui prescrit une jei-urnée de scrutin pour chaque catégorie de fonction élective entraînera des formalités administratives compliquées et une lourde augmentation des frais de réunion des Assemblées Primaires, lorsqu'il y aura à pourvoir, à la même échéance, à différentes catégories de fonctions électives;
+Considérant qu'il n'est pas encore établi la procédure spéciale prévue par la Loi Electorale, à l'occasion de la prochaine tenue des Assemblées Primaires, et relative aux électeurs de sexe féminin; Considérant qu'il y a lieu pour ces motifs de modifier la Loi Electorale du 17 Juillet 1954; Sur le rapport du Secrétaire d'Etat de l'Intérieur et de la Justice;
+Et de l'avis du Conseil des Secrétaires d'Etat;
+A PROPOSE Et le Corps Législatif a voté la Loi suivante:
