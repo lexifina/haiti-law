@@ -1,0 +1,13 @@
+# Visas
+
+Président de la République Vu les -articles 90, 92, 154, 155, 158 de la Constitution:
+Vu la loi du 15 Septembre 1952 facilit8'nt tl'octroi aux agriculteurs et Industriels de crédits à court terme et à moyen terme garantis par les récoltes, le matériel d'exploitation;
+Vu la Loi du 16 Mai 1962 instituant le Code Rural;
+Vu la Loi du 29 Juin 196'1 créant rinstitut de Développement A- gric-ole et Industrie;
+Vu le Décret de la Chambre Législative en date du 3 Août 1964 suspendant les garanties prévues aux articles 17 18 19 20 25 31 34 , ' ' ' ' ' ' 48, 70, 71, 72, 93, (7ème alinéa), 97, 109, 110, 119, (2ème alinéa), 122, (2ème alinéa), 147, 148, 151, 152, 190, 195 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif, pour une période de hui't (8) mois, à l'effet de prendre, par Décrets ayant force de Lois, toutes !es mesures qu'il aura jugées nécessaires à la sauvegarde de l'intégrité du territoire National et de la Souveraineté de l'Etat, à la consolidation de l'ordre et de la paix, au maintien de la stabilité politique, économique et financière de la Nation, à l'approfondissement du bien-ê'tre des Populations, à la défense des intérêts généraux de la République;
+Considérant qu'en vue de faciliter l'octroi aux agriculteurs, éleveurs et' i'Ildustriels de crédits à court terme et à m,oyen terme garantis par les récoltes, le cheptel, le matériel d'exploitation, il convient d'édicter u:ne légisfation appropriée qui assure le remboursement des avances consenties, tout en laissant aux emprunteurs le libre usage. pour leurs exploitations agricoles ou industrielles, des biens donnés en gage;
+Considérant qu'il convient de mettre particlllièrement l'INSTITUT DE DEVELOPPEMENT AGRICOLE ET INDUSTRIEL en mesure de prêter une aide financière et technque suffisamment efficace aux secteurs les moins favorisés de l'économie nationale et aux plus larges couches de nos populations laborieuses~ les paysans en leur fournis~ sant les crédits nécessaires à l'augmentation et à l'amélioration de leur production, à la réduction de leur prix de revient et à l'accrois- • sement d'un revenu à l'abri des aléas dus aux fléchissements des prix à répoqu,e de la récolte;
+Considérant qu'à cet effet. il y a lieu d'amender la Loi du 25 Septembre 1952 facilitant également aux agriculteurs l'octroi des avances de l'Institut Haïtien de Crédit Agricole et Industriel auquel l'Institut de Développement Agricole et Industriel est aujourd'hui substitué;
+Sur le rapport des Secrétaires d'Etat des Finances et des Affaires Economiques, du Commerce et de !'Industrie, de l'Agriculture, des Ressources Naturelles et du Développement Rural et de la Justice;
+Et r:près délibération en Conseil des Secrétaires d'Etat;
+Décrète:
