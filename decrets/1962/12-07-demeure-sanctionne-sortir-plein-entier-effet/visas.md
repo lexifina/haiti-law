@@ -1,0 +1,7 @@
+# Visas
+
+Président de la République Vu les articles 66, 90 et 154 de la Constitution;
+Vu le Décret du Corps Législatif en date du 1S Septembre 1962 suspendant les garanties prévues aux articles 90, 8ème alinéa, 94, 139, 143 et 146 de la Constitution et accordant Pleins Pouvoirs ,au Chef du POU\'oir Exécutif, à l'effet de prendre toutes mesures qu'Il jugera nécessaires à la stabilisation des Finances Publiques, au redressement de l'Economie Nationale et à la sauvegarde des intérêts de la Nation, pour une période de six mois;
+Considérant qu'il y a lieu de sanctionner le contrat passé entre l'Etat Haïtien ci-après dénommé le Gouvernement représenté par Monsieur Clovis M. Désinor, titulaire de la Secrétairerie d'Etat du Commerce et de l'Industrie et Secrétaire d'Etat des Finances et des Affaires Economiques a. i. et Monsieur Antonio André, Président du Con!leil d'Administration et Directeur Général de la Banque Nationale de la République d'Haïti respectivement identifiés aux Nos. 8164- C et 151-C agissant eon vertu d'une décision du Conseil des Secrétaires d'Etat en date du 28 Novembre 1962, d'une part, et l'Agence Internationale de Péveloppement représentée par Son Excellence Raymond L. Thurston, Ambassadeur des Etats-Unis de l'Âmérique du Nord dûment autorisé à cet effet; Sur le rapport du Secrétaire d'Etat des Finances et des Affaires Economiques;
+Et après délibération en Conseil des 'Secrétaires d'Etat;
+Décrète:
