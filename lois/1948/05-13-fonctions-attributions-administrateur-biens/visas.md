@@ -1,0 +1,9 @@
+# Visas
+
+Vu les art. 110, 112 et 123 du Code Civil sur l'administrati()n Jiàvisoire des biens de l'absent; Vu les art. 407 et 414 du Code Civil touchant fadm_inistration provisoire des biens de rinterdit; · Vu les art. 1722, 1726 à 1730 du Code Civil, 142 4ème. alinéa, du C~ de de PrOcédure Civile, 356 du COf/.e d'instruction Criminelle, 105 du Code de Commerce sur le séquesfre judiciaire;
+Vu les art. 475. et suivants du C(/Kfe de Commerce sur le syndic provisoire, 508 et suivants. du Code de Commerce touchant le sindic définitif; Vu la loi du 6 Juin 1924 organisant l' Administration Générale des Contributions, le décret-loi du 4 Janvier 1936 assurant la plus grande célérité dans le recouvrement des t'Pes internes;
+. Vu la loi du 26 Juillet 1927 sur le Service Domanial et l'ail~ . des biens du Domaine;
+Vu l'art. 15, paragraphe b de la Loi des Finances'du 15 Septembre 1939;
+Considérant que l'expérience a démontré que 1o.) les administrateurs provisoires des biens d'absents ou fl'interdits; 2o.) les séquestres judiciaires; 3o-.) les syndics provisoires ou définitifs de faillites, désignhr d'ollice par les Tribunaux dans les cas prévus par la Loi, commettant fréquemment d~ la gestion des intér3ts qui leur sont confiés, des, am,.,, des irré,ulafités souvent irrépiÙables;
+· . Considérant qu'en vue de préveni; l.;,, préjudices qui peuvent en.._ sulter pour ceux dont les intérêts s&>nt ainsi en jeu, il y a lieu da confier, une lois pour toutes, ces dillérentes fonctions à des aAent11 respon- •a."'·· ,..11 .... 1 l1tulaa ra. il•r.aftf.;.;. ,f.&.o•••"''··· LÈ MÔNITEtm \ Considérant que I'Administration Générale des Contributiqns constitue ror,anisme qui, soue ce rapport, est BUSœptible de sauvegarder, dans la plus complète mesÙre, la bo~ ~tion de ces divers intérêts;
+Sur le rapport des Secrétaires d'Etat de la.Justice et des Finances, Et après délibération du Conseil des Secrétaires d'Etat, • A PROPOSE Et le Corps Léiislatif a voté la loi suivante:
