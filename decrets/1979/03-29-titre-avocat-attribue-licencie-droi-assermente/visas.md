@@ -1,0 +1,12 @@
+# Visas
+
+Président à Vie de m aépuhlique Vu les articles 68, 90, 93 et 94 de la Constitution;
+Vu les Lois des 21 juin 1859, 16 septembre 1876, 17 octobre 1881;
+Vu la Loi du 17 septembre 1963 sur l'Organisation Judiciaire;
+Vu le Décret du 8 avril 1970, déterminant les fonctions publiques et situations particulières incompatibles avec la profession d'Avocat; Vu la ·Loi du 14 juillet 1974, réorganisant le Département de la Justice;
+Vu le Décret de la Chambre Législative en date du 19 Septembre 1978 suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 48, 50, 70, 71, 72, 93 (dernier alinéa), 95, 105, 112, 113, 122 (2ème. alinéa}, 125 (2ème. alinéa}, 131, 133, 134, 135, 137, 141, 150, 151, 155, 193 et 198 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif pour Lui permettre de prendre jusqu'au deuxième Lundi d'Avril 1979, par Décrets ayant force de Lois, toutes les mesures qu'il jugera nécessaires à la sauvegarde de l'Intégrité du Territoire National et la Souveraineté de l'Etat, à la consolidation de l'Ordre et de la Paix, au maintien de la stabilité économique et financière de la Nation, à l'approfondissement du bien-être des populations rurales et urbaines, à la défense des intérêts généraux de la République;
+Considérant que,· par suite des changements administratifs, économiques, politiques et Socio-Culturels, imposés par le Développement en cours, il importe d'activer l'instauration d'un mieux être généralisé, d'arriver à une réévaluation des Cadres Institutionnels et d'obtenir une meilleure utilisation de leurs ressources professionnelles disponibles; Considérant que l'Ordre des Avocats des Barreaux de la République demeure l'Institution où se groupent les défenseurs de3 intérêts' publics ou privés et où se recrutent les Membres de la Magistrature Nationale; Considérant que la législation actuelle régissant l'Ordre des A vocats n'est plus conforme à l'évolution des Rapports Humains et aux multiples activités de cette profession;
+Considérant qu'il convient de reviser la Loi du 24 juin 1932, remise en vigueur par le Décret du 21 janvier 1946, pour qu'elle réponde à la Politique de Développement Economique que pour~\ le Gouvernement de la République, tout en assurant la promotion· de l'Avocat;
+Sur le rapport du Secrétaire d'Etat de la Justice;
+Et après délibération en Conseil des Secrétaires d'Etat;
+DECRETE GENERALITES
