@@ -1,0 +1,8 @@
+# Visas
+
+Vu les articles 49, 90 et 93 de la Consftution;
+Vu les art:c!es 4 et 5 de la Loi du 8 Septembre 1975 sur le Budget et la ComptabŒté publique;
+Vu le Décret de la Chambre L{gislative en date du 21 ao11t 1975 suspendant les garant es prévues aux articles 17, 18, 19, 20, 25, 31, 34 48, 70, 71, 72,- 93 (dernier al néa) 95, 112, 113, 122, (deuxième alinéa) 125 (deUX:.ème alinéa), 150, 151, 155, 193 et 198 de la' Constitution et accordant Pleins Pouvo:rs au Chef du Pouvoir Exécutif, pour lui permettre de prendre jusqu'au deu..'(Ïème· hmdl d'avr 1 1976 par Décrets ayant force de Lois, toutes les mesures qu'Il jugera nécessaires à la sàuvegarde de l'intégrité du Terr:to re National et de ia Sou\'eraineté de l'Etat, à la consoLdation de l'Ordre et de la Pax, au maintien de la stabilité polit que, {iconom:que et financière de la Nat:on, à l'approfond ssement du bien-être des populat:ons rurales et urbaines, à la défense des :intérêts généraux de la République; Cons dérant qu'il convient de mettre le Département des Affaires Etrangères en mesw-e de faire l'acquisit:on d'une jeep et d'une vo:ture; Considérant qu'H n'existe au Budget du Département des Affaire:> Etrangères aucune valeur prévue à cette :O:n et qu'.l a lieu d'y. po:.irvo:r; · Cons:dérant que pour trouver les voies et moyens nécessa:res, il convient de désaffecter et de rendre immédiatement d:spon ble ~a somme de soixante huit mille sept cent cinquante gourdes (Gde.>. 68.750.00) à prélever de l'article 0603-10 du Budget de l'exercice en cours de ce Département;
+Sur le rapport du Secrétaire d'Etat des Affaires Etrangères;
+De l'av s écr:t et motivé du Secrétaire d'Etat des Finances et des Affaires Economiques;
+Et après délibération en Conseil des Secrétaires d'Etat· ' DECRETE:
