@@ -1,0 +1,7 @@
+# Visas
+
+Président à Vie de la République Vu les articles 68, 90, 93, 94, 153, 154, 155 et 157 de la Constitution;
+Vèl les adicles 3, 4, 5 et 7 de la Loi du 30 Août 1978 sur le Budget et la Comptab'.lité Publique;
+Vu la Loi du 17 ·Septembre .1980. réorganisant le Département du Commerce et de l'industrie; Vu le Dé~ret de la Chambre Législative en date du 20 SP.ptembre 1980, suspendant les garanties prévues aux articles 17, 18. 19, 20, 25, 31, 34, 48, 70, 72, 93 {7ème. alinéa), 97, 109, 110, 119 (2ème.' alinéa) 147, 148, 151. 190, et 195 'de la Const~tution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif. pour Lui permettre de prendre jusqu'au deuxième Lundi d'Avril 1981, par Décrets. ayant force de Lo;s toutes les mesures qu'il aura jugées utiles à la sauvegarde de l'intégrité du Territoire et de la souve raineté de l'Etat, à la consolidation de l'ordre et ·de la paix, nu maintien de la stabilité politique, économique et financière de la Nation, à l'approfondissement du bien-être des Populations, à lu Déft!nse des intérêts généraux de la République;
+Considérant qu'il y a lieu de mettre Je Département du Commerce et de l"Jndustrie en mesure de faire face à ses nouvell'es obligations;
+· Sur le rapport du Secrétaire d~Etat du Commerce et de r·:rndustrie et de l'avis écrit et motivé du Secrétaire d'Etat des Finances et des Affaires Economiques; Et après délibération en Conseil' des Secréta1res d'Etat; · DECRETE:

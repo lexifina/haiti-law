@@ -1,0 +1,7 @@
+# Décret du 2 avril 1981 : Est désaffectée et ren<1ue disponible Ja rnmme de Troi6 MiJHons Cent Dix Mille Seot Cent c:nquantt' Gourdes & 00/100 (Gdes
+
+- Source : Le Moniteur, journal officiel de la République d’Haïti, numéro du 4 mai 1981 (numérisation dLOC / University of Florida), <https://dloc.com/UF00076854/08895>, PDF <https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/08895/1981-05-04.pdf>
+- Date : en vigueur 1981-05-04 (jour de publication au Moniteur (4 mai 1981, date du catalogue dLOC du numéro) ; acte daté du 2 avril 1981)
+- Version : texte publié au Moniteur
+- Couche texte : OCR fourni avec la numérisation (non relu ; accents et chiffres parfois erronés)
+- Unités : 3 articles
