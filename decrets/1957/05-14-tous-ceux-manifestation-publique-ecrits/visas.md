@@ -1,0 +1,13 @@
+# Visas
+
+CONSEIL EXECUTIF DE GOUVERNEMENT DE LA REPUBLIQUE Vu l'Article 19 de la Constitution alinéa in fine;
+Vu la Loi du 18 Janvier 1929 sur la Presse;
+Vu le Décret de la Junte de Gouvernement du 13 Juin 1950;
+Vu la Charte constitutive du Conseil Exécutif de Gouvernement en ate du 6 Avril 1957;
+Considérant que la Mission essentielle du Con8eil Exécutif de Gouernement est d'assurer les élections le plus rapidement possible en ue de reconstituer les Pouvoirs Exécutif et Législatif;
+Considérant que pour arriver à restaurer les Institutions du Pays sur rie base essentiellement ~émocratique vu l'absence du Pouvoir Léislatif et la vacance présidentielle, par des élections libres, honnêtes :; }oyales, le Conseil Exécutif de Gouvernement a, par Décret électoral L' 23 Avril 1957, fixé la date à laquelle doivent avoir lieu les dites ections;
+Considérant que des citoyens, entendant jeter le Pays dans Je désor- 1·e et l'anarchie, se sont rebellés contre les mesures démocratiques ris-~s par le Gouvernement Provisoire, et ont recouru à des moyen,;
+r:: propagande subversive de l'ordre public susceptible de porter atinte à la sûreté de l'Etat et à la sécurité publique; Considérant que des magistn:,t:.:: de l'ordre judiciaire, méconnaissant ~ 6gnité de leurs fonctions se sont joints à ces fauteurs de trouble isqu'à contester au Gouvernement provisoire appuyé par la majorité u p:~uple qui n'est que trop impatient du rétablissement des institu· ons démocratiques du Pays, les mesures prises en vue d'assurer une :abilité politique certaine, facteur indispensable- au développement :onomique du Pays;
+Considérant que ~'il est vrai que la Constitution garantit la liberté d'expression sous quelque forme que ce soit, elle ne réfère pas moins à la loi qui doit prévoir la répression de ~ous abus susceptibles de troubler l'Ordre Public; · Considérant que la Constitution en vigueur pose d'une façon absolue le principe de la séparation des Pouvoirs;
+Considérant, d'autre part, que contester les pouvoirs du Gouverne~ ment Provisoire, dont la Charte constitutive a été élaborée avec la participation de tous les candidats à la Présidence, à l'exception de ceux qui, appelés a y participer n'ont pu le faire par ~l'impossibilité pour eux de répondre à l'invitai;ion à eux faite, alors que ~ette Charte prévoit que toutes les dispositions de la Constitution de 1950 sont d'appli.- cation en tout ce qui est compatible avec la dite Charte, c'est mettre la Nation en péril en provoquant des désordres dont les conséquences désastreuses sont incalculables; Il. y a donc .Jieu de prévoir des sanctions qui répriment de tels agissements; Sw· le rapport des Secrétaires d'Etat de l'intérieur et de la Justice; Et de l'avis du Conseil des Secrétaires d'Etat;
+Décrète:
