@@ -1,0 +1,4 @@
+# Visas
+
+Vu la lettre de la Banque Nationale de la République d’Haiti en date du 23 juin portant notification au Département des Finances du transfert quelle a consenti, sous la réserve de l’approbation du Gouvernement, — de ses Contrats, Affaires, Immeubles, Clientèles et Actif net, en faveur de la National City Company ;
+Vu le contrat passé au rapport de Me Henry Hogarth et son collègue, Notaires à Port-au-Prince, le 18 juillet entre le Secrétaire d’Etat des Finances et du Commerce et Monsieur Walter F. yoorhies,Vice- Président adjoint de la National City Banque, agissant pour et au nom de la National City Company/ Sur le rapport du Secrétaire d’Etat des Finances et du Commerce, Et de l’avis du Conseil des Secrétaires d’Etat, A PROPOSÉ, Et le Conseil d’Etat exerçant le Pouvoir Législatif a voté la loi suivante :
