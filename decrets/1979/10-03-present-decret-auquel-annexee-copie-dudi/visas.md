@@ -1,0 +1,9 @@
+# Visas
+
+Vu les articles 90, 93 et 95 de la Constitution;
+Considérant que le Gouvernement Haïtien a intérêt à promouvoir le Tourisme en vue de faciliter l'accès du territoire de la République d'Haïti à un plus grand nombre de touristes;
+Vu le Décret de la Chambre Législative, en date du 20 septembtt 1979 suspendant les garanties p1évues aux articles 17, 18, 19, 20, 25, H, 34, 48. 50, 70, 71, 72, 93 (dernier alinéa), 95, 105, 112, 113, 122 (26. alinéa), 125 (2e. alinéa), 131, 13:::, 134, 135, 137, 141, 150, 155, 193 et 198 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif pour Lui permettre de prendre jusqu'au deuxième Lundi d'Avril 1980, par Décrets ayant force de Lois, toutes les mesures qu'Il jugera nécessaires à la sauvegarrle de l'intégrité du .Territoire National et de la Souveraineté de l'Etat, à la consolidation de l'Ordre &t de la Paix, au maintien de la stabilité économique et financièrs de la Nation, à l'approfondissement du bien-être des populations nirales et ur~ à la ùéfeme dea intérêts générawc de la RélMI' blique;
+Considérant que le Contrat intervenu le 2 Octobre 1979 entre l'Etat HaïÙen et Monsieur Jean-Luc OISAN CHAPON, agissant au nom de la Société en formation HAl'l'I CHARTER est de nature à assurer le développement de notre ~ndustrie touristique;
+Considérant qu'il y a lieu d~ ratifier le susdit Contrat;
+Sur le rapport des Secrétair1es d'Etat des Travaux Publics, Transports et Communications, des Finances et des Affaires Economiques: Et après délibération en Consei, des srcrétaires d'Etat;
+DECRETI ~~cle 1er.- Esit et demeure ratifié et sanctionné pour avoir sor plein et entier effet le Contrat signé à Port-au-Prince, Haïti, le 2 Oc- -tobre 1979, entre l'Etat Haïtien et Monsieur J1ean-Luc OISAN CHA- PON représentant la Société en formation HAITI CHARTER.
