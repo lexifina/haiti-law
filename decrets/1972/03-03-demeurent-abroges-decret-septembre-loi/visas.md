@@ -1,0 +1,12 @@
+# Visas
+
+Président à Vie de la République Vu les articles 48, 49, 68, 78, 93, -146 et 147 de la Constitution;
+Vu la Loi du 10 Novembre 1959 créant un droit d'accise de G. 0.10 par Gallon de 3.7853 litres de gazoline;
+Vu le Décret du 3 Septembre 1000 remplaçant le droit d'accise supplémentâire de G.0.10 sur la gazoline par un droit d'accise supplémentaire de G. 0.25;
+Vu le Déeret du 8 Janvier 1962 remplaçant le droit d'accise supplémentaire de G.0.25 sur la gazoline par un droit d'accise suppléme:r:taire de G. 0.35. Vu la Loi du 10 Août 1966 remplaçant le droit d'accise supplémentaire de G. 0.35 par Gallon de 3. 7853 litres de gazoline par un droit d'accise supplémentaire de G. 0.85 par gallon de'3.7853 litres de gazoline; Vu le Décret du 27 Septembre 1966 créant un Comité de Gestion des Fonds provenant de la perception du droit d'accise supplémentaire de G. 0.50 par Gallon de 3.7853 litres de gazoline;
+Vu la Loi du 7 Septembre 1971 modifiant le Décret du 27 Septembre 1966;
+Vu le Décret de la Chambre Législative en date du il Septembre 1971, suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 48; 70, 71, 72, 93 (dernier alinéa), 95, 112, 113, 122 (2e. alinéa), 125 (2ème. alinéa), 150, 151, 155, 193, et 198 de la Constitution et accordant pleins Pouvoirs au Chef du Pouvoir Exécutif, pour Lui permettre de prendre jusqu'au deuxième Lundi d'Avril 1972, par Décrets ayant force de Lois toutes les mesures qu'Il jugera nécessaires à la Sauvegarde de l'intégrité du territoire National et de la Souveraineté de l'Etat à -la consolidation de l'ordre et de la paix, au maintien de la stabilité politique, économique et financière de la Nation, à l'approfondissement du bien-être des populations rurales et urbaines, à la défense des intérêts généraux de la République;
+Considérant qu'il convient d'assurer de manière prioritaire l'entretien du réseau routier actuellement existant de manière à permettre la libre circulation des marchandises et des personnes;
+Considérant qu'il convient de concentrer les ressources humaines ét financières afin de réaliser les objectifs suscités; Considérant qu'il existe un. danger de duplication d'efforts par suite de l'application des· Lois du 3 Juin 1971 et du 7 Septembre 1971;
+Considér~nt qu'il convient en conséquence de rétâblir l'harmonie entre les dispositions législatives régissant l'entretien du réseau routier;
+Sur le rapport du Secrétaire d'Etat des Finances et des Affaires Economiques; DECRETE
