@@ -1,0 +1,14 @@
+# Visas
+
+Président à Vie de la République Vu les articles 49, 68, 78, 93 et 95 de la Constitution;
+Vu la Loi du 14 Septembre 1964 sur le Budget et Ia Comptabilité Publique;
+Vu la Loi du 17 Février 1943 portant modification de celle du 26 Juillet 1926 relative à ra gazoline reçue par les Compagnies pétrolières établies en Haïti pour compte d'individus Socié'tés Services .
+' , Publics et Institutions bénéficiant de la franchise douanière en importation; Vu le Décret du 8 Janvier 1962 remplaçant Ie' droit d'accise supplémentaire de G. 0.10 sur la gazoline par un droi~ d'accise supplémentaire de G. 0.25; Vu la Loi du 19 Août 1966 remplaça1rt le droit d'accise supplémentaire de G. 0.35 par gallon de 3,7853 litres de gazoline par un droit d'accise supplémentaire de G. 0.85 par gallon de 3,7853 litres de gazoline; Vu le Décret du 18 Décembre 1970, portant le droit d'accise sur le galion de 3,7853 litres de gazoline à G. 1.10;
+Vu le Tarif Douanier ~t toutes autres dispositions de Lois ou de Décre'ts instituant d.es droits ou tax.!s sar la gazoline;
+Vu les Articles 68, 93 ·~t 182 de la Ccnslitution;
+Vu le Décret· de la Chambre Lé~tis].ative on date du 20 Aoih 1970, suspendant les garanties prévues a\L'C articl'::S 17, 18, 19, 20, 25, 31, 34, 48, 70, 71, 72, 93 (dernier alinéa), 97, 10~, 110, 119 (2ème alinéa), 122 (2ème alinéa), 147, 148, 152, 1~0, 195 de la Constitutio:1 et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif pour Lui permettre de prendre jusqu'au deuxième Lw1di d'Avril 1971, par Dé.::l·et ayant force de Lois toutes les mesures ~:i'Il jvgern nécessakes à la sauvegarde de l'intégrité du Territoire :National et de la Souveraineté de l'Etat, à la consolidation de l'ordre et de la paix, au maintien de la stabilité politique, économique et financière de la Nation, à l'approfondissement du bien-être des populations rurales et urbaines, à la défense des intérêts généraux de la République;
+Considérant qu'il s'avère indispensable pour le Gouvernement, en vue du développement économique du Pays, de poursuivre avec céiérité et en fonction des seules ressources nationales, l'exécution de certains travaux d'infrAStructure, notamment la construction de la Centrale Hydro-Electrique François DUVALIER de Péligre;
+Considérant que la réalisation de ces Grands Travaux. appelle le concours de tous les citoyens vivant sur le territoire de la République, et requiert l'action gouvemementaie en vue d; mobiliser et de rendre immédiatement disponibles des valeurs nécessaires à ces fins;
+Considérant qu~en conséquence, l'Etat Haïtien a décidé d'émettre des· titres ou obligations à terme qui seront garantis par des revenus provenant des suppléments de droits d'accise sur la gazoline établis par re Déc:ret du 18 Décembre 197() et subsidiairement d'autres sources de revenus; Sur le rapport du Secrétaire d'Etat des Finances et des Affaires Economiques;
+Et après délibération oe~ Conseil des Secrétaires d'Etat;
+DECRETE:
