@@ -1,0 +1,10 @@
+# Visas
+
+Président à Vie dfl la République Vu les articles 90 et 93 de la Constitution;
+Vu l'article 96 de la Loi No. \Œ du Code Rural François DUVA- LIER;
+Vu la Loi sur le Budget et la Comptabilité Publique;
+Vu le Décret de la Clu mbre Législative en date du 19 Septembre 1971 SllSPf'll.dant les garanLs prévues aux articles 17, 18, 19, 20 25, Sl, 3\ 48, 70, 71, 72, 93 (dernier alinéa) 95, 112, 113, 122 (2ème. alinéa, 135 (2ème. alinéa), 150, 151, 155, 193 et 198 de la Constitution et aCCOP- dant Pleins Pouvoirs au Chef du Pouvoir Exécutif pour Lui permettl'e cie prendre, jusqu'au deuxième Lundi d'Avril 1979 par Déczretll ayant force de Lois toutes les mesures qu'D jugera nécessaires l la sauvegarde de l'Intégrité du Territoire National et la Souverainet6 de l'Etat, à Ja consolidation de l'Ordre et de la Paix, au maintien 'de la stabilité éco~omique et financière de la. Nation, à l'approfondissement du bien-être des· populations rurales et urbaines, à la défense des l:a· térêts g.énéraux de la République;
+Considérant qu'il avait été décidé de prendre d'urgence des mesures sanitaires pour prévenir l'introduction en Haïti de la Peste Porcine Africaine; Considérant que par l'application de ces mesures de nombreuses têtes de notre cheptel porcin ont été abattues le long de la frontière haitiano-dominicaine par les Services compétents du Département de l'Agriculture, des Ressources Naturelles et du Développement Rural;
+Considért~t qu'il importe de venir en aide aux éleveurs ainsi lésés, en établissant, sur le son de blé, une taxe dont le profit servira à la réparation des dommages; Considérant, d'autre part,· que le son de blé est très utilisé pour l'élevage porcin et qu'il y a lieu de dotet' le DARNDR des structures administratives adéquates indispensables à sa commercialisation et à sa distribution rationnelle, au mieux des intérêts des éleveurs.
+Sur le rapport des Secrétaires d'Etat de l'Agriculture, des Ressources Naturelles et du Développement Rural; des Finances et des Affaires Economiques;
+Et après délibération en Conseil des Secrétaires d'Etat
