@@ -1,0 +1,11 @@
+# Visas
+
+Président à Vie de la République Vu les articles 90 et 93 de la Constitution;
+Vu le Décret du 3 mars 1975, ré~Iementant sur de nouvelles bases le jugement de tous les accusés de crimes, relevant du Jury Criminel et accordant à la Femme Haïtienne le droit de remplir la fonction de Jurée; Vu la Loi du 27 août '1975, prorogeant pour une nouvelle période de six mois les dispositions exceptionnelles du susdit Décret;
+Vu le Décret du 3 mars 1976, prorogeant pour une nouvelle période de six mois le délai, initial prévu à l'article 5 du Décret du 3 mars 1975.
+Vu les Décrets du 3 mars 1976 et du 17 septembre 1977, prorogeant respectivement, pour une nouvelle période d'une année, le délai prévu à l'article 5 du Décret du 3 mars 1975; Vu le Décret de la Chambre Législative, en date du 19 septembre 1978, suspendant les garanties prévues aux articles 17, 18, 191 25, 31, 34, 48, 50, 70, 71, 72, 93 (dernier alinéa), 95, 105, 112, 113, 122 (2ème. alinéa), 125 (2ème. alinéa) 131, 133, 134, 135, 137, 141, 150, 151,. 155 193 et 198 de la Constitution et accordant Pleins Pouvoirs· au Chef ' du Pouvoir Exécutif pour Lui permettre de prendre, jusqu'au deuxième Lundi d'Avril 1979, par Décrets ayant force de Lois toutes les mesures qu'il jugera nécessaires à la s.auvegarde de l'intégrité du Territoire National ~t à la Souveraineté de l'Etat, à la consolidation de !'Ordre et de la Paix, au mainüen de la stabilité économique et financière de la Nation, à l'approfondissement du bien-être des populations rurales et urbaines, à la défense des intérêts généraux de la République; Considérant que si la ~ictime d'une infraction joue un rôle important dans la mise en mouvement de l'action publique et que si ses intérêts civils, ou ceux de ses continuateurs juridiques, doivent être sauvegardés, l';;iccusé, en matière criminelle, doit être rapidement fixé sur son sort, lorsque l'ordonnance de renvoi le concernant est passée en force de chose jugée; .
+.
+Considérant que, fidèle à sa politique ayant trait à la défense des Droits Humains, le Gouvernement de la République entend que tout .
+'--soit mis en œuvre, pour l'accomplissement des formalités légales, avec célérité, en vue de hâter le verdict de la juridiction répressive; Sur le rapport du Secrétaire d'Etat de la Justice;
+Et après délibération en Consei.l des Secrétaire1': d'Etat:
+DECRETE
