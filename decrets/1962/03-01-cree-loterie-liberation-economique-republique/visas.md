@@ -1,0 +1,8 @@
+# Visas
+
+Président de ·1a République Vu les Articles 90 et 154 de la Constitution;
+Vu le Décret du Corps Législatif en date du 13 Septembre 1961 suspendant les Garanties Constitutionnelles prévues aux Articles 90, 2ème et 8ème alinéas, 94, · 139, 143 et 146 de la Constitution et accordent Pleins Pouvoirs au Chef du Pouvoir Exécutif pour une période de six (6) mois, à l'effet de prendre par voies de Décrets ayant force de Loi, toutes mesures économiques et financières qu'il jugera nécessaires au bon fonctionnement des Organismes de l'Etat, des Institutions Autonomes, des Services Publics - en général, à l'assainissement des Finances Publiques, au redressement de l'Economie Nationale, a la sauvegarde des intérêts de la Nation; Vu le Décret en d,zite du 8 Janvier 1962 créant le Conseil Permanent <l'Action de Libération Economique de la République d'Haïti; Vu le Décret en date du 16 Janvier 1962 autorisant la Construction d'un Aéroport International à Port-au-Prince; Vu le Décret-Loi du 26 Déce·mbre 1940 sur l'organisation et le fonctionnement de la Loterie de l'Etat Haïtien dans son état actuel;
+Considérant qu'il y a lieu de donner une suite favorable à b recomm-mdation du Conseil Permanent <l'Action de Libération Economique de la République d'Haïti au Gouvernement d'investir l'effort National dans la Construction de l'Aéror,ort International de Port-au- Prince qui l'a Ggréée;
+Sur le rapport dr:s Secrétaires d'Etat du Commerce et de !'Industrie, de l'Intérieur et de la Défense Nationale, des Finances <:t ,!es Affaires Economiques;
+E!t après délibération en Conseil des Sccrl-t.Gir<.-s <l'Etat;
+Décrète:
