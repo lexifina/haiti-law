@@ -1,0 +1,10 @@
+# Visas
+
+Président à Vie de la République Vu les articles 93 et 94 de la Constitution;
+Vu la Loi du 1er Septembre 1951 sur l'expropriation pour cause d'Utilité Publique;
+Considérant que les Rues, Espagnole, Jean-Claude DUVALIER et Dauphine constituent les principales voies directes d'accès au nouveau Pont Hyppolite, à construire, au Cap-Haïtien; Considérant qu'il convient, pour faciliter la circulation à double sens sur ces voies, d'élargir leur emprise et de modifier leur tracé en certains points; et qu'à cette fin il y a lieu de rendre disponibles plusieurs portions de terre, - à l'exception de toutes parcelles enclavées relevant déjà du domaine privé de l'Etat; Sur le rapport des Secrétaires d'Etat des Travaux Publics, des Transports et Communications, des Finances et des Affaires Economiques, de l'intérieur et de la Défense Nationale; ARRETE Article _1er.- Sont déclarées d'Utilité Publique plusieurs portions
+c) Une portion de terre de vingt (20) mètres de profondeur de part et d'autre du prolongement de l'axe de la Rue Jean-Claude DUVA· LIER et limitée; à l'Ouest par la Rue Dauphine; à 1'~ par la Rive gauche de la Rivière du Haut du Cap;
+d) Une portion de terre de trente (30) mètres de profondeur de part et d'autre du prolongement de l'axe de la Rue Jean Claude DU- VALIER et limitée : à l'Ouest par la Rive droite de la Rivière du Haut du Cap; à l'Est pat" la Route du Cap-Carrefour la Mort.
+III.- a) Une portion de terre de dix (10) mètres de profondeur, de part et d'autre de l'axe de la Rue Dauphine, limitée : au Sud par la Rue Jean-Claude DUVALIER; au Nord par le point de jonction des Rues Dauphine No. 1 et Dauphine No. 2;
+b) Une portion de terre de dix (10) mètres de profondeur, de part et d'autre de l'axe de la Rue Dauphine No. 1, limitée : au Sud par le point de jonction des Rues : Dauphine No. 1 et Dauphine No. 2; au Nord par la Rue No. 2.
+c) Une portion de terre de dix (10) mètres de profondeur, de part et d'autre de l'axe de la Rue Dauphine No 2, limitée : au Sud par le point de jonction des Rues : Dauphine No 1 et Dauphine No 2; au Nord par la Rue No. 2
