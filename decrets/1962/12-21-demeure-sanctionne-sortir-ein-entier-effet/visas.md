@@ -1,0 +1,8 @@
+# Visas
+
+Président de la République Vu les articles 66, 90 et 154 de la Constitution' , Vu le Décret du Corps Législatif en date du 15 Septembre 1962 suspendant les garanties prevues aux aIliidlies 90, 8ème. alinéa, 94, 139, 143 et 146 de la Constitution 'et acC'ordant Pleins Pouvoirs au Chef du Pouvoir Exécutif, à l'effet de prendre toutes mesures ~u'Il jugera nécessaires à la stabilisation des finances'publiques, :au Tedres- *ment de l'Economie Nationale et à la sauvegarde des intérêts de la Nation, pour une période de six mois;
+Vu le Décret en date du 19 novembre 1962 créant l'Organisme autonome d'utilité publique de construction de l'Aéroport International de Port-au-Prince;
+Vu le Décret en date du 7 décemhre 1962 sanctionnant le contrat de prêt intervenu enu-e l'Etat Haïtien et l'Agence Internationale de Développement; Considérant qu'il y a lieu de sanctionner le contrat passé entre l'Etat Haïtien représenté par MM. Hervé Boyer, Secrétaire d'Etat des Finances et des Affaires Economiques et délégué de l'A.A.LPP et Clovis M. Désinor, Secrétaire d'Etat du Commerce et de nndu~­ trie respectivement identifiés aux Nos 2754-R et 8164-C agissant en vertu d'Wle décision du Conseil des Secrétaires d'Etat en date du 4 nécembre 1962 d'une part, et la Pan American World Air Ways représentée par Mr. Wilbur L. lVIorrison dûment autorisé à cet effet, d'autre part;
+SUr Ile rapport des Secrétaires d'Etat du Conunerce et de l'Industrie, des FiIliances et des Affaires Economiques, des Travaux Publics, des Transports et Communications;
+Et après délibération en Conseil des SecrétaÏlres d'Etat;
+Décrète:
