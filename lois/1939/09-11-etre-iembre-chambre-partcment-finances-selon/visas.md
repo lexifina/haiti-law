@@ -1,0 +1,7 @@
+# Visas
+
+Vu le rapport du Secrétaire d'Etat de (Suite et fin) la Justice, en date du 4 Septembre 1939, M. le Député Y. Châtelain: Il y a deux No. 230;
+lois sur la Chambre des Comptes, l'une d'i- Attendu que la dame Ena Mainvielle, nitiative du Sénat, l'autre de celle du Déépouse du sieur Georg Leonhard Meyer, puté Albert. Laquelle des deux va faire de nationalité allemande dont elle avait l'objet de la discussion? , a~quis la, ~ationa1ité par le fait de SO~ ma.. 1 M. le D~~uté D. Albert: J'avais retiré nage, deslreuse de recouvrer sa natlOna-· ma proposItlOn.
+M. le Président: Le Secrétaire va vous donn.:r ~Vlessieurs. lecture de cette proposition de loi.
+( '1 est donné lecture de la proposition de loi suivante).
+LOI LE SENAT LE MONITEUR des COll1lptes. S'i.1 y a partage de vote après l,es Elle délègue, au besoin, j'un ou quelques-uns dl'UX prûmiers tours de scrutin, le sort décidera. de ses l\Icmlbres, soit pour contrôler les livres, do- EI1--: nomme dhaque année son président au scru- cuments, inventaires, dklpôts de matériels, fourtin secret et à ·Ia majo,rité aJbsolue des suffrages. nitures. dc ... soit pour enquêter sur la nature et fI sen •. du reste. procédé si la majorité n'était l'aunhentiôté des pièces justificatives des compobtenue, conformément à ce qui est dit pLus haut talbles de deniers pulblics et tous autres intéressés. pour l'élection des Memll:Jre's de la Chambre des Les frais de déplacements des Délégués de la Comptes par le Sénat, Chambre des Comptes seront payés par le Dé- \'u l'arti'de 14() de la Constitution;
