@@ -1,0 +1,10 @@
+# Visas
+
+Vu les articles 90, 93, 95, 96 de la Constitution;
+Vu le Décret de la Chambre Législative, en date du 19 septembre 1978, suspendant les garanties prévues aux articles 17, 18, 1'9, 20, 25, 31, 34, 48, 50, 70, 71, 72, 93 (dernier alinéa), 95, 105, 112, 113, 122 (2ème. alinéa), 125 (2ème. alinéa), 131, 133, 134, 135, 137, 141, 150, 151, 155, 193 et 198 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif pour Lui permettre de prendre, jusqu'au deuxième Lundi d'avri11979, par Décrets ayant force de Lois toutes les mesures qu'Il jugera nécessaires à la sauvegarde de l'Intégrité du Territoire National et la Souveraineté de l'Etat, à la consolidation de l'Ordre et de la Paix, au maintien de la stabilité économique et fiaancière de la Nation, à l'approfondissement du bien-être des pepulations rurales et urbaines, à la défense des intérêts généraux de la République;
+Considérant qu'il y a lieu de sanctionner l'Accord de Coopération Technique de Remboursement Conditionnel relatif au Projet de construction d'un réseau d'égoût, signé à Washington D.C., Etats-Unis d'Amérique, le 22 février 1979, entre le Gouvernement de la République d'Haïti, représenté par les Secrétaires d'Etat des Finances et des Affaires Economiques et des Travaux Publics, Transports et Communications, dûment autorisés par le Conseil des Secrétaires d'Etat;
+Et la Banque Interaméricaine de Développement, représentée par son Président, M. Antonio Ortiz Mena, d'une part;
+Considérant qu'il y a lieu également de sanctionner l'Accord de Coopération Technique non remboursable, signé à Washington D.C., Etats-Unis d'Amérique, le 22 février 1979, entre le Gouvemement de la République d'Haïti, représenté par les Secrétaires d'E~at des Finances et des Affaires Economiques et des Travaux Publics, des Transports et Communications, dûment autorisés par le Conseil des Secrétaires d'Etat;
+Sur le rapport des Secrétaires d'Etat des Finances et des Affaires Economiques, des Travaux Publics, Transports et Communications;
+Et après délibération en Conseil des Secrétaires d'Etat;
+DECRETE
