@@ -1,0 +1,7 @@
+# Visas
+
+Président à Vie de la République Vu les articles 90 'et 93 de la Constitution;
+Vu l'Accord International 1977 sur le Sucre ouvert à la signature au siège des Nations Unies, du 28 octobre au 31 décembre 1977 et signé par le Gouvernement Haïtien, le 15 décembre 1977;
+Vu le Décret de la Chambre Législative en date du 19 Septembre 1978 suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, Il, 34, 48, 50, 70, 71, 72, 93 (dernier alinéa), 95, 105, 112, 113, 122 (2ème. alinéa), 125 (2ème. alinéa), 131, 133, 134, 135, 137, 141, 150, 151, 155, 193 et 198 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif pour Lui permettre de prendre jusqu'au deuxième Lundi d' Avril 1979, par Décrets ayant force de Lois, toutes les mesures qu'il jugera nécessaires à la sauvegarde de l'intégrité du Territoire National et la Souveraineté de l'Etat, à la consolidation de !'Ordre et de la Paix, au maintien de la stabilité économique et financière de la Nation, à l'approfondissement du bien-être des populations rurales et urbaines, à la défense des intérêts généraux de la République;
+Considérant qu'il convient de sanctionner l' Accord ci-dessus mentionné; Sur le rapport des Secrétaires d'Etat des Affaires Economiques, du Commerce et de l'industrie, de l'Agri~lture, des Ressources Naturelles et du Développement Rural; Et après délibération en Conseil des Secrétaires d'Etat;
+DECRETE
