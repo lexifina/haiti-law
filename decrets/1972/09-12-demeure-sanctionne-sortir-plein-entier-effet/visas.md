@@ -1,0 +1,7 @@
+# Visas
+
+Président à Vie de la République Vu les articles 90 et 93 de la Constitution;
+Vu l'Accord entre le Gouvernement de Ja République d'HaW et le Secrétariat Général de !'Organisation des Etats Américains sur le Fonctionnement à Port-au-Prince du Bureau du Secrétariat Général de l'Organisation des Etats Américains en Haiti, signé à Port-au-Prince, le 8 Mars 1972. Vu le Décret de la Chambre Législative en date du 15 Juillet 1972, suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 48, 70, 71, 72, 93 (dernier alinéa), 95. 112, 113, 122 (deuxième alinéa), 125 (deuxième alinéa), 150, 151, 155. 193 et 198 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif; pour Lui permettre de prendre jusqu'au deuxième lundi d'avril 1973, par Décrets ayant force de Lois, toutes les mesures qu'Il jugera nécessaires à la sauvegarde de l'intégrité du Territoire National et de la Souveraineté de l'Etat, à la consolidation de }'Ordre et de la Paix, au maintien de la stabilité politique, économique et financière de la Nation, à l'approfondissement du bien-être des populations rurales et urbaines, à la défense des intérêts généraux de la République;
+Considérant qu'il convient de sanctionner !'Accord ci-dessus mentionné. Sur le rapport du Secrétaire d'Etat des Affaires Etrangères et des Cultes;
+Et après délibération en Conseil des Secrétaires d'Etat;
+DECRETE
