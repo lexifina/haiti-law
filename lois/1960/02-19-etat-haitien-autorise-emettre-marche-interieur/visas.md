@@ -1,0 +1,11 @@
+# Visas
+
+'Président de la République Vu les articles 66, 90, 146 de la Constitution et B et C des dis1,ositions transitoires; Vu la loi du 19 Novembre 1959 sur le Budget et la Comptabilité Publique et celle du 25 Novembre 1959 sur les recettes douaQières, recettes internes et recettes diverses; Vu la Loi du 4 Septembre 1905 sur les Douanes et ses textes modificatifs; Vu la Loi du 26 Juillet 1926, le Tarif des Droits de Douane à l'importation àinsi que toutes les lois ou tous dêcrets modifiant ce t!).rif; -Vu la Loi du 17 Février 1943 portant modification qe la Loi du 26 Jùillet 1926 relative à· la gazoliilè reçue par les Compagnies pétrolières établies en Haïti pour compte d'individus, Sociétés, Services P~blics et Institutions bénéficiant de la franchise douanièt-e à l'importation; Vu le Décret-Loi du 23 Septembre 1957 cré~nt dans l'Administra):ion Haïtienne un 'organisme dénommé:
+«COUR SuPERIEURE DES COMPTES• et le Décret modifjcatif·du 21 Janvier 1959;
+Vu la Loi du 10 Novembre 1959 créant un droit d'accise de Dix Cen:.
+times de Gourde (G. O.{O) par gallon de 3.7854 litres de gazoline;
+Considérant que la Loi du 10 Novembre 1959 assure à l'Etat les voies et moyens lui permettant d'entreprendre les travaux d'achèvement de la Grand'Rue de Port-au-Prince, la réfection et la construction des routes et ponts de la Républiqué; ' Considérant que les voies et moyens ainsi crees obligeraient, néanmoins, l'Etat Haïtien à accumuler ces valeurs sur une période plus ou moins fongue avant qu'elles soient effectivement disponibles;
+Considérant que pour reprendre et accélérer l'achèvement -des travaux de la Grand'R1te, à Port-au-Prince, il y a, lieu pour l'Etat Haïtien de mobiliser et de rendre immédiatement disponibles les valeurs nécessaires; Considérant qu'à cette fin, l'Etat Haïtien a décidé d'émettre des titres ou obligatiqns, .à terme; garantis par les revenus du dro~t 'd'accise sur la gazoline êtabli par la _Loi du 10 No~embre 1959; et subsidiairement, par d'autJ:es sources de revenus n'affectant pas les recettes fiscales de l'Etat;
+Sur le rapport des Secrétaires d'Etat <1es Finances, des Travaux Puplics, dE:s Transports et Communications; La Cour Supérieure des Comptes éntendue;
+Et après délibérations en Conseil des Secrétaires d'Etat;
+A Proposé Et le Corps Législatif a voté la Loi suivante:
