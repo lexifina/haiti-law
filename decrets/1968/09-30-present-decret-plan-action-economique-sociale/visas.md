@@ -1,0 +1,11 @@
+# Visas
+
+Vu les articles 68, 90, 93, 95, 96, et 150 de la Constitution;
+Vu le Décret du 17 Février 1967 créant le Conseil National de Développement et de Planification et modifiant celui en date du 19 Janvier 1965 instituant le Corwnissariat National de Développement et de PlanificaLion;
+Vu le Décret-Loi du 9 Janvier 1964 modifiant certain.es dispositions de la Loi du 13 S~ptembre · 1963 ·sur les principes régissant le Budget de Développement; Vu le Décret de la Chambre Législative en date du 22 Juillet 1968 suspendant les garanties prévues aux articles 17, 18, 19, 29,
+21. 25, 34, 48, 70, 71, 72, 93 (7ème alinéa), 97, 109, 110, 112 (2ème alinéa), 147, 148, 151, 152, 190, 195, de la Constitution e·t accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif, pour lui permettre de prendre- jusqu'au. deuxième Luni:rli d'Avril 1969, par Décret ayar1t force de l,ois, toulei, Jes mesure~ qu'Il aura jugées nécessaires à la sauvegarde de l'intégrité du Territoire ~ntional et de la Souveraineté de l'Etat, à la consolidation de ]'ordre d de la Paix, au maintieo de Ja r;tabilit,; p0Jiti--1uc, é,~onomÎ(Jmi et financière de la Nation, à l'approfomUsHemcnt <lu bien-êtr~ des popn1ations ruràles et urbain,~, à 1a <lMen,;e ,Ier; intérêts généraux de 1a R,;pubJiqu.e,; · · Considérant que Ja NiAtion haïtienne s',!st lancée <laus la voje de Développ~ment planifié;
+Consi,Jérant qu<· le O,nseH National de Développement et de Planification a, èn vue de poursuivre les. efforts de Développem.ent Economique et Soc·ial initiés pÙ ·1e · Plan d'Urgence «LE DEMARRAGE», éLaboré et ,présenté un document intitulé «PLAN D'ACTION ECONOMIQUE ET SOCIALE» 1968-1969 syntétisant les grandes lignes de la politique économique (,t sociale du Gouvernement; Considérant que le Plan <l'Action économique et sociale 1968- 1969 rentre clans le cadre des aspirations <le la Nation et qu'il.
+importe de les s,:itisfaire;
+Sur le rapport des .Secrétaires d'Etat <les Finance's et des Affaires Economiques, du Commerce et de l'In<lustrie, des Tra-• vaux Publics, des Transports et Communications, de !'Agriculture, des Ressources Nan1re1Ies et du Développement Rural et des Affaires Sociales .
+Et aprèf' délibération e11 Conseil des Sc-crétaires d'Etat;
+Décrète:
