@@ -1,0 +1,10 @@
+# Visas
+
+Vu la O;nventlon Monétaire en coupures de une, deux, cinq, la circulation monétaire en attei-I par la Banque Nationale.
+du 12 ~'-\vri\l 1919 en se,s articles dix, vingt. cinquante et cent G .. 7 et 11 et l'Accord additionnel comme peuvent l'exiger les b~- gnant son maximum pendant le, 662/3 pour cent - soit en ef- du 23 Octobre 1919;
+soins actuds du Commerce et fort de la réwlte pottr décroître febs de commerce élis6biles, soit se,lon ac-cord avec les Secrétaires co Vu le Contrat de Transfert du progressivement au ft:.r et à me- en monnaie légale des Etats-U- d'Etat des Finances et du Comsure que 1101:; denré·es sont ven- nis, y compris une valeur ne dé- 18 ]uinet-1922: merce.
+dues et ex>port(~e~, passant pas $1.800.000 en titres Vu la Convention du 23 Novembre 1927 relative aux billets Cette moclific.a.tioll Ge notre de l'Etat Haïtien.
+, de la Banque Nationa,le de la Re- .wstème monététire conforme au Le Conseil d'Administration publique d'Haïti;
+P·rl·n'cl·pe, "'e. vêt a'cruellement un cIe la B'anque Natl'on'ale pense L J .
+.
+Vu le contrat de vente des Accaractère d'urgence particulière. aussi que, en vue de fadliter les tions de la Banque Nationale de En effet, une somme de Geles transactions contre contrats de 5.500.000 des fondiS delaBanque gage mentionnées plus haut, la la République d'Haïti en date du Nationa,le est en ce moment.l'ob- loi S'ur le timbre devrait être 1110- 8 Juinet 1935: 1et d'une saisie-3.rr~t par suite difiée suivant le projet ci-indlus Vu l'accord exéc.utif dn 13 du procès Ple,fjlch qui s~ plaide à soumi's par nous et qui. SI nos Septembre] 941 ; New-York Par aiHeurs, comme renseignements sont exads, a Vu les décrets-lois des 4 Sepvous le save]:, les obligations du été déjà voté par la Chambre et tembre 1935 et 8 Juin 1942, la Gouvernement vis-à-vis de la est actuellement devant le Sénat loi du 31 Mar9 1943, le décret du Banque se chiffrent à cette date de la République. - 6 Mars 1946 et la l,oi du 8 N~- 'Gd 4679222 't t t 1 GAI d t' vembre 1946 autonsant des e-
