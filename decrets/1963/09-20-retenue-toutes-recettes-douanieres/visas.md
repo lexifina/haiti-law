@@ -1,0 +1,7 @@
+# Visas
+
+Président de la RépubliqUE> Vu les articles 90 et 92 de la CC!1stitution;
+Vu la loi du 3 Juillet 1963 instituant le rattachement direct de l'Administraticm Générale des DOUANES au Conseil d'Administration de la BANQUE NATIONALE DE LA REPUBLIQUE D'HAITI;
+Vu le Décret du Corps Législatif en date du 22 Août 1963 sllpendant les_ garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 47, (JO, 8ème alinéa, 94, 110, 111,119, 2ème alinéa, 123, 4ème alinéa, 142, 143, 145, 146, 179, 182 de la Constitution et accordant: Pleins Pouvoirs au Chef du Pouvoir Exécutif à l'effet de prendre, durant une périod~, de six (6) mois, par Décrets ayant force de Loi, t~tes les mesures qu'il aura jugées nécessaires à la sauvegarde de l'intégrité du territoir~ et de la Souveraineté de l'Etat, à la consolidation de l'ordre et de la paix, au maintien de la stabilité politique, économique et financière de la Nat'iO'n, à l'approfondissement du bien-être des populations, à hl défense des intérêts généraux de la République;
+Considérant que la marche de tout Serviçe Public entraîne- des dépenses normales et régulières de fonctionnement; Considérant que l'Administ·ration Générale des DOUANES jouit dorénavant de l'autonomie financière et qu'e'n 'conséquence il importe de prendre les dispositions nécessaires pour pourvoir aux voies et moyens adéquats; Sur le rapport du Secrétaire d'Etat des FINANCES ET DES AF- FAIREs ECONOMIQUES;
+Et de l'avis du Conseil des ~ecrétaires d'Etatj Décrète:
