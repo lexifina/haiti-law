@@ -1,0 +1,8 @@
+# Visas
+
+Président à Vie de la République Vu les articles 90 et 93 de la Constitution;
+Vu les articles 1673 et 1675 du Co~e Civil;
+Vu la Loi du 29 Septembre 1885 sur le taux- de l'iatérP.t légal;
+Vu la Loi du 5 Mars 1936 fixant à 12% l'an l'intérêt conve·ntionnel en matière civile et commerciale; Vu le Décret de la Chambre Législative en date du 21 Septembre 1.969 suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 48, 70, 71, 72, 93 (2ème alinéa),. 97, 109, 110, 119 (2ème alinéa), 122 (2ème alinéa), 147, 148, 152, 190, 195 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif pour Lui permettre de prendre jusqu'au deuxième Lundi. d'Avril 1970, par Décrets ayant force de Lois, toutes les mesures qu'il aura jugées nécessaires à la sauvegarde de l'intégrité du Territoire National et de ila Souveraineté de l'Etat, à la consolidation de l'ordre et de la paix, au maintien de la stabilité politique, économique et financière de la Nation, à l'approfondissement du bien-être d.es populations rurales et' urbaines, à la défense des intérêts généraux de la ltépubliquei Considérant qu'il y a lieu de réajuster le taux de l'intérêt légal afin èie tenir compte de l'évolution des relations économiques inter· nationales et .de l'économie nationale;
+Con~idérant qu'il convient également de protéger les agents éconornlques opérant en Haïti contre ]es méfaits de l'usure; Sur le rapport des secrétaires d'Etat de la Justvce, des Finances !t à'es Affaires Economiques du Com'Ilerce et de l'industrie, et après délibération en Conseil des Secrétaires d'Etat;
+Décrète :
