@@ -1,0 +1,10 @@
+# Visas
+
+Président de la République Vu les articles 48, 66, 90 et i 41 de la C'onstitution;
+! Vu la Loi d'Emprunt du 12 Juillet 1947 définissant certaines attri- ~'butions de la Banque Nationale de la République d'Haïti en matière ~inancière et bancaire dans son état actuel;
+Vu le Décret du 28 Août 1959 de l'Assemblée Nationale sancticnhant l'Accord Constitutif de la Banque Inter-Américaine de Dévelop- ;ment;
+Vu 'le ,Décret de la Chambre Législative ~n date du 3 Août 1964 ;suspendant les garanties prévues aux articles 17, 18, 19,20,25,31,34, i44, 70, 71, 72, 93, (7ème alinéa), 97, 109, 110, 119, (2ème alinéa), i122, (2ème alinéa), 147, 148, 151, 152, 190, 195 de la Constitution ~t accordant Pleins Pouvoirs au ("hef du Pouvoir Exécutif, peur une ~ériode de huit (8) mois, à l'effet de prendre, par Décrets ayant force ~e Loi, toutes les mesures qu'Il aura jugées 'aécessairt:'s à la sauve7 _arde de l'Intégrité du territoire National et de la Souveraineté' de )'Eta't, à la consolidatic'n de l'ordre et de la paix, au maintien de la ~tabilité politique, économique et financière de la Nation, à l'appro- 10ndissement du bien-être des Populations, à la défense des intérêts ~énéraux de la Répubt'ique;
+Considéra'nt qu'il y a lieu de renforcer les possibilités de ta BID ~~ contribuer à J'accélération du processus de Développement Econo- ~ique des Etats signataires de l'Accord du' 8 Avril 1959 sus-visé par la scuscription d'autres actions du capital ordinaire de la dite Banque, ~f par la contribution à l'augmentation de son Fonds d'Opérations Spéçiales; ~ Considérant que la Section 2 de la Résolutic,'n intitulée ccAugmentation d'Un Milliard de Dollars du Capital autorisé exigible sur pemande et les souscriptions s'y rapportant» de l'Assemblée des Gouverneurs a déterminé les conditions Ge souscription des dites actions par les Pays Membres suivant un rappcrt du 18 Mars 1963 du (,'onseil ~es Directeurr- Exécutifs proposant une augmentation des Ressources te la BID;
+~ Sur le rapport du Secrétaire d'Etat \des Fina'nces et des Affaires Jconomiques;
+f f. Et après délibération en Conseil des Secrétaires d'Etat;
+> Décrète:
