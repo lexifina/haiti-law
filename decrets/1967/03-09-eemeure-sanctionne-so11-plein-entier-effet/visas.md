@@ -1,0 +1,7 @@
+# Visas
+
+Président à Vie de la Républ-ique Vu les articïes 93 et 95 de la Constitution;
+Vu le Décret èe la Chambre Législative en date du 17 · Septembre 1966, suspendant ]es garanties prévues aux articles 17, 18, Hl, 20, 25, 31, 34, 48, 70, 71, 72, 93 (7ème alinéa), 97, 109, 110, 119 (2ème aligné) 126, 147, 148, 151, 152', 190, 195 de la Constitution; et accordant Pleins P0uv0irs au Chef du Pouvoir Exécutif pour lui permettre de prendre, ji.E-q_u'à la 1·entrée de la Chambre Lég~slative le deuxièm~ lunèi d'Avril 1967 nar Décrets ayant force de Lois toutes le mesures qu'Il al'.ra iu~é;~s~ nécessaires à la sauvegarde de l'intégrité du Territoire Natio- ~d et <le la Souveraineté <le l'Etat, à la consolièatiçm <le l'ordre et de .la Paix, au maintien de la stabilité politique, Iinaucière et économique di: fa. I'·fation, à l'approfondissement du bien-être des population::;, i1 b. éMen:.::e <l".!s intérêh: généraux de ]a République;
+Considérant qu'il convient de sanctionner le Contrat de prêt signé k 14 Février 1967 par la B.N.R.H. et la Banque Intçraméricail).e de DfveJ,;ppr;ment ayant pû11r objet un Piét de UN MILLION TRO!S CENT 1...ULLE DOLLARS ($ 1..300,000.-) destiné au financement d'un programme visant a amé1iorer J'ensPignement agricole et l'enseignement mfdical en Haïti; Sur Je rappr)rt du Secrétaire d'Etat dc!s Finances cl d,·s Affair•!,, Economiqw~s;
+Et c1près délibération en Conseil ,les Secrétaire:,; c!'Etat;
+Décrète:
