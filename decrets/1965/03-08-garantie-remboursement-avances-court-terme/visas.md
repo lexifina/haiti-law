@@ -1,0 +1,14 @@
+# Visas
+
+Président de h République Vu les articles 90, 92, 154, 155, 158 de la Constitution;
+Vu la Loi du 15 Septembre i952 faci!itant l'octroi aux agricultelll s et Industrie!s de crédits à court terme et à moyen terme gara•1tis par •'.es récoltes, le m~tériel d'exploitation;
+Vu la Loi du 16 Mai 1962 instituant !e Code Rural;
+Vu la Loi du 29 Juin 1961 cré:mt l'Institut de Développement· A- ~>,rico~e et Industrit'.;
+Vu le Décret de ·'.a Chambre Législative en date du 3 Août 1964 su<>pendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 48, 70, 71, 72, 93, (7ème alinéa), 97, '109, 110' 119. (2ème alinéa), 122, '(2ème. alinéa), 147, 148, 151, 152, 190, 195 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif à l'effet de prendre durant une période de huit (8) mois, par Décrets ayant force de Loi, toutes les mesures qu'Il aura jugées nécessaires à !a sauvegarde de l'intégrité du territoire National et de la Souveraineté de l'Etat, à la consolidation de l'ordre et de la paix, au -maintien de la stArilité politique, économique et financière de la Nation, à l'approfondissement du bien-être des Populations, à la défense des intérêts 1:_énérau2': de la Rép\lblique,;
+- ëùnsidérant qu'en vue àe facilite« l'octroi. aux agriculteurs, t>leveurs et industriels de crédits à court tcfrùe et à moyen term~ garaDtis par !es récc~tes, le cheptel, 1è matériel d'exploitatiort1 il ~envient d'édicter llrH' législafam 0!)propriée qui assure le remboursement des avances n>:'::(:nties, tùut en 12issant aux emprunteurs le ~ibre usage pour leurs •->:p!oitaitDns agricoles ou industrie!les, des biens donnés èn gage;
+~hsidérant qu'il convient de mettre particuiièr.:.fnent l'INSTITû'l" 'bE DEVELOPPEMENT AGRICOLE ET I:NbUSTRIEL en mesure de prêtèr une aide financière et techn1Que suffisamment efficace aux secteurs les moins favorisés de l'éct:1i1.0mie nationale et aux plus larges touches de nos populations <!·a.borieuses, les paysans en leur fournissant les erédits nécessaires à l'augmentalion eL à l'amélioration de !Pur production, à '~a réduction de leur prix de revient et à l'r.ccroissement d'un revenu à l'abri des aléas du:s aux fléchissements des prix ii r époque de la réco!te;
+Considérant qu'à cet effet il y a !ieu d'amender la Loi du 25 S'.eptembre 1952 facilitant également aux agriculteurs l'octroi des avances de l'Institut Haïtien de Crédit Agricole et Industriel auquel l'Institut de Dévelloppement Agricole et Industriel est aujourd'hui substitué;
+I Duecteu.r:
+HERMANN O. MELLON Lundi 8 Mars 1965 Sur le rapport des Secrétaires d'Etat des Finances et des Affaires Economiques, du Commerce et dE" l'industrie, de !'Agriculture, des Ressources Naturel1!es et du Développement Rural et de 1 J ..:~ a usu~e:
+Et après délibération en Consei! des Secrétaires d'Etat;
+Décrète:
