@@ -1,0 +1,6 @@
+# Visas
+
+Vu le Secrétaire d'Et t compétent, toutes les • IO!.' mesures qUl po rront etlfe Imposees par les circonstance ;
+Considérant ue la Ihème Réunion Consultative de Ministr~s des Relations Extérieures ten . e à Rio e Janeiro a, par sa Résolution o. XXV, chargé le Conseil Directeur d l'Unio Panaméricaine de l'organisatio· omité Exécutif fonctionnant à ui a pour mission de !"ecevoi les proj . ts préparés par les Gouvernem nts des Républiques A- méricaines sur es probl mes de l'aprèsguerre et de 1 trans .ettre aux organismes interam ricains <1ümpétents;
+Considérant ue par uhe Résolution en date du 15Péc mbre 1943, le Conseil Directeur de l'U 1 ion Pan~méricaine a signalé aux Gou rnemenf,S qui ne l'ont pas fait encore qu'i i y a lieu e procéder d'urgence à la for 1 tion de ommissions Natio,nales pour 1 Etude d s problèmes d'apres-guerre ; ~ Considérant ue par i ces problèmes, les questions 'ordre é onomique réclament une atte tion im édiate en vue de préparer la p ticipati~ haïtienne à lâ Conférence E onomique et Technique Interaméricai qui .seb: tiendra à Washington au co rs du m, is de Septembre de la présente année, c~nformément à la Résolution N XXV sils mentionnée de la IIIème Ré ion Co~sultative des Ministres des Re ations ~térieures;
+Sur le ra pp t du Se9rétaire d'Etat des Rela tions Ex ' rieures ;! Décrètf:
