@@ -1,0 +1,8 @@
+# Visas
+
+Considérant que, à l'article 7 du TrJité de Commerce intervenu entre la République Dominicaine '.:!t la République d'Haïti à cette même date. il est établi que le commerce frontalier dominicano-haïticn fera l'objet d'un protocole additionnel:
+.
+Considérant que, pour éviter que les dispositions <lu .:Vlodus Opaandi Dominicano-Haïtien du 21 Nowmbrc 1939 n'opposent aucunes difficultés au développement de l'échange commercial existant entre I~·s habitants des régions voisines de la ligne frontière dominicJno-haïticnnc, de l'un ou de l'autre côté, il importe qu'un Accord imcrvi~'nnc ·.:ntr~ ks gouvernements de la République Dominicaine et de la Républiqu._. d'l··l.ùti pour établir un régime d'.~xccption tendant exclusivement à facilit~·r aux habitants de l'un et l'autre pays l'accès des marchés établis des deux côtés de la frontière, aux jours et aux heures oü s'y effectuent des opé- i rations de vcnte'ij Les Hautes Parties Contractantes sont convenues:
+Article h?r.-Les conditions stipulées dans le Modus Operandi Dominicano-Haïtiin du 21 Novembre 1939 ne seront pas requises de ceux qui se rendent d'un pays à l'autre.lorsque ces personnes. venant de ]a i République Dominicaine ou de la Républiqu~ d'Haïti traversent La frontière dominicano-haïtienne pour se r.:!ndre directement et uniquement par les chemins convenus entre .les autorités respectives aux marchés frontaliers énumérés ci-dessous ·et ce aux jours et aux h.:!urcs où s· }' cffec- I tuent des opérations de vente: ces conditions ne seront pas non plus requises des personnes qui st~tionnent '.:!Il ces dits marchés le temps nécessaire pour y cff\?ctuer des achats et qui ensuite retournent directement à leurs pays respectifs.
+.
+.
