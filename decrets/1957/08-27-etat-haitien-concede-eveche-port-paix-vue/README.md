@@ -1,0 +1,7 @@
+# Décret du 27 août 1957 : L'Etat Haïtien concède à l'Evêché de Port-de-Paix, en vue de l'établissement d'un Collège de Jeunes Gens, la jouissance pour une durée iilim
+
+- Source : Le Moniteur, journal officiel de la République d’Haïti, numéro du 5 septembre 1957 (numérisation dLOC / University of Florida), <https://dloc.com/UF00076854/05507>, PDF <https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05507/09-05-1957.pdf>
+- Date : en vigueur 1957-09-05 (jour de publication au Moniteur (5 septembre 1957, date du catalogue dLOC du numéro) ; acte daté du 27 août 1957)
+- Version : texte publié au Moniteur
+- Couche texte : OCR fourni avec la numérisation (non relu ; accents et chiffres parfois erronés)
+- Unités : 3 articles
