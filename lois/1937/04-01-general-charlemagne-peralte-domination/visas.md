@@ -1,0 +1,8 @@
+# Visas
+
+Vu l'article 55 de la Constitution;
+tangible sur le plan des apparences. Par delà Considérant qu'un peuple s'honore en rendant la réalisation de pierres, les âmes doivent s'age- aux Héros tombés pour défendre le Sol et saunouiller, reconnaissantes et pieuses, devant les ver !'Honneur, l'hommage de gratitude religieuse ouvriers qui forgèrent le patrimoine sacré, de- dû à leur sacrifice;
+vant les Successeurs qui le maintinrent, en le ci- 1 C nsidérant qu'en 1918-1920 pour barrer l'in- 1' d" ' mentant de leur sa~g _de martyrs, en agran isvasion étrangère, des Citoyens offrirent en hosant de leur pur hero1sme. 1 locauste leurs biens, leurs vies et celles de leurs Les premiers forgerons, on n'a ce:>sé. durant 1 proches;
+plus de cent ans, de leur rendre le culte dû à Considérant que la Nation doit à leur mémoire leur sacrifice immortel. Et chaque fois que sur un solennel tribut de reconnaissance pour que la Patrie s'acharnait la mauvaise fortune, les les descendances trouvent des motifs de foi et âmes se tournaient vers leurs ombres protec- <l'espoir dans la glorification de leur Epopée; trices pour leur demander de remonter la foi Considérant que la piété des générations se défaillante ... Mais les Successeurs attendent en- doit aussi aux victimes innocentes des hostilités: core l'hommage de nos gratitudes. Pourtant ils vieillards, femmes et enfants immolés dans réalisèrent le miracle d'égaler les Fondateurs... )'Hécatombe;
+La marée étrangère montait, irrésistible. Dans le désarroi des uns, et la trahison des autres, A proposé, bousculant la protestation de quelques patriotes Et le Corps Législatif a voté la Loi suivante:
+isolés, le profanateur du sol héréditaire étendait
