@@ -1,0 +1,12 @@
+# Visas
+
+Vu les articles 30 et 35 de la Constitu- chéié, les sacs devront reposer sur des Ainsi que ra souligné avec bonheur tion;
+t-ances et, de plus, une surface planchéiée Votre Excellence, il s'avère nécessaire, Considérant que la production du riz en de 4 mètres carrés au moins sera aménasinon indispensable, de «veiller sans cesse Haïti a atteint un stade olt il devient in- gée pOltr servir aux opérations d'achat et à la sat1\'egarde de son existence».
+dispensable et urgent d'organis~r Yindus- d'ensachage.
+Encore que nous devions maudire la trie et le commerce de cette cereale sur Le représentant de rétablissement au 'guerre qui provoque la mort de la quin- une base économique et rationnelle; poste d'achat devr~ savoir lire et écrire et tessence des jeunesses du monde et la dis- Considérant que la règlement:ation du il tiendra un registre olt il consignera ses paritiol1 des trésors d'art et de science commerce de cette denrée s'impose afin achats, en quantités et en valeur, jour par ,amassés durant des siècles de civilisation, d'en assainir le marché intérieur et par- jour, ainsi que ses expéditions à l'établisnous ne pouvons nous empêcher de penser tant d'empêche~ l'augmentation inconsi- ~ement qui l'a engagé. Il sera assujetti au que le fléau, déchaîné par quelques dé- dérée, dU' COltt de la vie en Haïti; paiement 'de la' patente de commis.
+ment s, aura eu pour effet d'amener une Sur le mpI)ort des Secrétaires d'Etat de aPI)réciable cristallisation de la doctrine A'Fticle 5.-Sont seuls autorisés à ache- J'Agriculture et du Travail, du Commerce d' .
+l' Panaméricaine.' N' ter du paddy et à le ' ecorttquer, es etaet de l'Economie atlOna e, l' d La "ie est ainsi réglée que les bombes hlissements pourvus de l'instal atlon et u , Après délibération en Conseil des Se- lllate'rt'el st Il' "ants .
+qui ai Ile urs ont creusé des cratères ou se .
+v • • crétaÏ1"es d'Etat, b' "b' t' , sont engloutis des milliers de vies humai-
+10) un dépôt len aereet len pro e,ge nes, olt se sont perdus des biens inestima- Et avec l'alJprobation du Comité Per- contre les intempéries, à parquet en planbles, n'ont fait au contraire qu'étayer en- manent de l'Assemblée Nationale; ches, lequel dépôt devra être en l'~pport core plus solidement l'édifice panaméri- Décrète:
+avec la capacité de l'établ~sement .. Les cain dont le f'aite se dres'se si fièrement parquets en béton ou en maçonI?e~le s~- sous le ciel de notre hémisphère.
