@@ -1,0 +1,10 @@
+# Visas
+
+Vu les articles 90 et 154 de la Constitution;
+Vu la loi du 10 Novembre 1'959 créant un droit d'acc-ise de dix centimes de gourde (Gde. 0.10') par gallon de 3,7854 litres de gpzoline, et autorisant l'Etat à émettre sur Je marché intérieur des bons du Trésor au porteur jusqu'à concurrence d''une valeur nominale de CINQ Mfi,..
+LIONS DE GOURDES (Gdes. 5.000.000.00);
+Vu la loi du 28 Juillet 1960 sanctionnant le contrat intervenu le 6 Juillet de la même année entre l'Etat Haïtien et JOHN C. PETERSON CONSTRUCTION COOPERATION OF BALDWIN, NEW YORK U.S.A., se r'apportartt entre autres à la construction d'un aéroport international dans la banlieue de Port-au-Prince; Vu le Décret du Corps Législatif du 17 Août 1960 garanti-es Constitutionnelles prévues aux articles 90, alinéas, 9-1-, 139, 143, 146 de la Constitution supendant les 2ème et 8ème et accordant pleins pouvoirs au Chef du Pouvoir Exécutif à l'effet dprendre toutes mesures qu'il jugera nécessaires à l'assainissement de nos Finances publiques et au redressement de l'Economie Générale du pays pour une période de six ( 6) mois;
+Ccnsidérant qu'il est néc-~ire de doter le pays d'un aéroport ré- , pondant aux; exigences de l'aviation en vue de faciliter le transport aérien et de promouvoir le tourisme; LE MONITEUR Considérant qu'il y a lieu, en €xécution du contrat en date du 6 Juillet 1960 se rapportant à la construction d'un aéroport en particulier de constituer un compte spécial en prévision de la libération des obligations de l'Etat;
+Considérant que pour .e1tteindre les fins poursuivies, il y a lieu pour l'Etat haïtien de mobiliser et de rendre immédiatement disponibles le; vii leurs néœssa ires;
+" Considérant qu'à cette fin, il s'avère nécessaire de lever une taxe additionnelle. par galton de 3, 7853 litres sur la gazoline: Sur le rapport des., Secrétaires d~tat des Finances, des Travaux Publics, des Transports et Communications et du Commerce et de !;Industrie; Et nprès délibération en Conseil des Secr-étaires d'Etat;
+Décrète;.
