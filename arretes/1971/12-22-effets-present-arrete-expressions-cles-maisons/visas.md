@@ -1,0 +1,5 @@
+# Visas
+
+Président à Vie de la République Vu les articles 93, 171, 174 de la Constitution· ' Vu la Loi du 28 Aol\t 1967 créant le Département des Affaires Sociales ~t organisant les services qui en dépendent; Considérant que la Politique de Justice Sociale et du Bien-Etre généralisé, inaugurée par la Révolution Duvaliériste accorde une attention spéciale à l'enfance; Considérant que l'Etat est obligé de recourir à la mesure de placement institutionnel quand il est constaté l'impossibilité d'appliquer d'autres formes de protection en faveur des mineurs de moins de 18 ans, privés d'affection et de soins familiaux· ' Considérant que la santé physique, mentale et morale des mineurs doit être protégée et leur droit à l'assistance et à l'éducation garanti par les pouvoirs publics;
+Considérant qu'il y a lieu d'établir un mécanisme de contrôle des . maisr1ns d'enfants et d'en réglementer le fonctionnement en vue d'une protection efficace de l'enfant sur le plan de l'éducation de la santé physique et mentale;
+· Sur le rapport du Secrétaire d'Etat des Affaires Sociales· ' ARRETE
