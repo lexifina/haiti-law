@@ -1,0 +1,8 @@
+# Visas
+
+Président de la République Vu les articles 48, 90 de la Constitution;
+;Vu le Décret en date du 30 Octobre 1958 établissant une nouvelle ~11e de taxation de Café;
+t ~lVu la Loi du 7 Août 1961 sur le Budget et la Comptabilité Pu- Lue· \'1 ' tVu le Décret de la Chambre Législative en date du 3 Août 1964 tpendarnt les garanties prévues aux articles 17, 18, 19, 20, 25, 34, .. 70, 71, 72, 93, (7ème alinéa), 97, 109, 110, 119, (2ème alinéa), t, (2ème alinéa), 147, 148~ 151, 152, 190, 195, de la Constitution ~ccordant Pleins Pouvoirs au Chef du Pouvoir Exécutif, pour une io<:Ie de huit (8) mois, à l'effet de prendre, par Décrets ayant foréle Loi, 'toutes les mesures qu'il 'aura jugées nécessaires à la sauvede de l'Intégrité du territoire National et de la Souveraineté de al, à la consolidation de l'ordre et de la Paix, au maintien de la _lité politique, économique et financière de la Nation, il l'ap- ~ondissement du bien-être des populations, à lIa défense des intégénéraux de la République; )nsidérant que l'équilibre de la gestio'n financière de la Banque onale de la République d'Haïti ainsi que la sauvegarde de la taie commandant le remborursemernt et la rémunération des avanle la Banque ainsi que l'unification· du régime des dites avances; r le rapport du Secrétaire d'Etat des Fina'1lces et des Affaires :>miques;
+après 'délibération en Conseil des Secrétaires d'Etat;
+Décrète:
+.cIe l.-Le Gouvernement d'Haïti émet des obligations à terme 1 concurrence de $ 4.000.000.00/ ou G. 20.0{)O'.OOO.OO :le 2.-Ces obligations seront én1ises en coupons pour une vaminale de CINQUANTE MILLE DOLLARS ($ 50.000.-) ou
