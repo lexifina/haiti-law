@@ -1,0 +1,7 @@
+# Visas
+
+Vu la Conventon pour la repression de la cap.Ure ililcite d'aeronefs signie a la Haye le 16 Decembre 1970· ' Vu le Decret de la Chambre Legislative en date du 20 SeptembTe 1979 susoendant lee; va,.anties prevues aux articles 17, 18, 19. 20, 25, 31,.
+34. 48. 50. 70, 71. 72, 9i (dernie.,. ali'lea), 95. 105. 112, 113, 122, (2eme. . alinea), 125, (2eme. alinea), 131, 133, 134. 1~5. 137. 141, 150, 155,·193 et 198 de la Cnnstituthn et acc..,.,.da'lt Pleins Pouvoirs au Chef du Pouvoir Execntif. pour Lui permettre de prendre jusqu'au deuxieme hmtli d'AVl'il 1980. nar DPc,.ets avant force de Lois. toutes mesures fl\1'11 jugera necessaires a la sauvecrarde de l'integ.,.ite du Te...-itnire National et de la souverainete de l'Etat, a la consolidation de l'Ordre et de la Paix, au maintien de la Stabilite Economique et Financiere .te la Nation, a l'aoprofondissement du bien-etre des pooulations J'Urales et urbaines, a la defense des Interets Generaux de la Repulliques; Cons:derant qu"il convient d'adherer a la Convention ci-dessus mentionnee; Sur !e rapport des ~ecretaires d'Etat des Affai··es Etrangeres, de la Jus'.ice, des Travaux Publics, Transports e; Commullica:ions, du Com merce et de l'Industrie;
+Et apres deliberation en Conseil des Secretaires d'Etat;
+DECRETE :
+Art.'.cle ler.- Est et demeu:re sanctionnee pour sor'ir son plein et ent:er effet la Convention pour la repression de la cap·:ure illicite d'aeronefs signie a la Haye ie 16 Dt.cemb ... e 1U7J ..
