@@ -1,0 +1,9 @@
+# Visas
+
+Président de la République Vu le Décret du 18 Ao1lt 1950 établissant une procédu-re spéciale en ~e de la rapide confection du cadastre de la Vallée de l'Artibonite; Vu le Décret du 23 Novembre 1950 iru;tituant le Tribunal Terrmn de Ja Plaine de l'Artibonite;
+Vu Ja loi du 1er Septembre 1961 créant au Tribunal Terrien de la Pla~e de l'Artibonite une Section Spéciale dite cSection de Reoonnai.ssance et de Ratification.>; Vu la loi du 12 J-uillet 1961 portant suppression du Tribunal Terrien de la Plaine tle l' Artibonile et en confiant les fonctions à une Chambre Spéciale du Tribunal Civil de Port-au-Prince, devant provisoirement constituer Je Tribunal Terrien d'Haïti; Vu 1 .. Déci-et clu Corr· Législatif en date du 13 Septembra! 1961 suspendant les Uarantics i.;onstitutionnelles prévues aux Articles 90, 2èm~ et 8ème ulin~as, 94, 139, 143 et 146 de la Constitution et accor• dent Pleins Pouvoirs ou Chd du Pouvoir Ex,~utif• pour une période de six (6) mois il l'crret de prendre, par voies de Déerets ayant forc2 de loi. toutes mesures économiqufs et financières qu'il jugera nécessAires au bon fonctionnement des Organismes de l'Etat, des lnstitu• tions AutonomCll, des S:.rvices Publics en général, à l'assninissement de-s Finances Publiques, au redressement de l'Economie Nationale, à la sauvegarde des intérêts de la Nation:
+Considérant qu'a été institué au Tribunal Civil de Port-au-Prince une Chambre Spéciale appe-1ée à connaître des affaires de la compé-te~ du 'l':-ibun::l Tc::-r:c~ de la Plaine de l'Artibonite, supprimée par la Loi du 12 Juillet 1961;
+Consi~rant qu'il convient d'édicter des mesures propres à faciliter le fonctionnement de la nouvelle juridiction;
+Sur le rapport du Secrétaire d'Etat de la Justice;
+De l'avi.c; du Conseil des Secrétaires d'Etat:
+Décrète:
