@@ -1,0 +1,8 @@
+# Visas
+
+Président à Vie de la République Vu les arücles 90 et 93 de la Constitution;
+Vu la Loi du 26 Juillet 1927 et le Décret du 22 Septembre 1964 régissant les :J3iens du Domaine Privé de l'Etat;
+Vu le Décret de la Chambre· Législative en date du 11 Septembre 1971, suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31, 34, 48, 70, 71, 72, 93 (dernier alinéa), 95, 112, 113 (2ème. alinéa) 150, 151, 155 et 198 de la Constitution et accordant Pleins Pouvoirs · au Chef du Pouvoir Exécutif, pour Lui permettre de ·prendre jusqu'au deuxième Lundi d'Avril 1972, par Décrets ayant force de Lois, toutes les mesures qu'Il jugera nécessaires à la sauvegarde de l'intégrité du Territoire National et de la Souveraineté de l'Etat, à la consolidation de !'Ordre et de la Paix, au maintien de la Stabilité politique, économique et financière de la Nation, à l'approfondissement du bien-être des populations rurales et urbaines, à la défense des intérêts généraux de la République ; Considérant que l'Etat Haïtien a intérêt à vendre un terrain de son Domaine Privé;
+Sur le rapport du Secrétaire d'Etat des Finances et des Affaires Economiques;
+Et après délibération en Conseil des Secrétaires d'Etat;
+DECREl'E Article ter.- La Secrétairerie d'Etat des Finances et des Affaires Economiques est autorisée à vendre-, pour compte de l'Etat Haïtien, une propriété domaniale, sise à la rue Lambert, dépendant de Pétion- Ville, d'une superficie de TROIS CENT SOIXANTE-CINQ METRES CARRES TRENTE ET UN (365 m2 31), bornée au Nord par la rue Lambert; au Sud par le No. 22; à l'Est par une nouvelle rue de. 10 . mètres et à l'Ouest par la limite de la zone réservée, moyennant la somme de MILLE GOURDES (Gdes. 1.000.00).
