@@ -1,0 +1,14 @@
+# Visas
+
+Président à V:e de la République Vu les articles 49, 90, 93, .96 1::t 148, 177 et 178 de la Constitution; Vu le Décret-Lo_i du 27 Décembre 1944 réorganisant l'Université d'Haïti;
+Vu !'Arrêté du 31 Août 1945 désignant les Facultés de l'Université et les Facultés et Ecoles Affiliées:
+Vu le Décret-Loi du 19 Septembre 1947 dénommant l'Ecole des Sciences Appliquées «Ecole Polytechnique» et organisant celle.ci en 3 Sections : La Section de Génie Civil, la Section d' Architecture et la Section de Mécanique et d'Electricité;
+, Vu le Déc1·et du 16 Décembre 1960 créant l'Université d'Etat;
+Vu !'Arrêté du 27 Août 1962 réorganisant l'Enseignement Technique et Professionnel et créant 4 Sections : la Section des Cours Préparatoires, la Section de Génie Civil, la Section d'Architecture et la Section de Mécanique et d'Electricité;
+Vu la Loi du 28 Juillet 1947 créant une Ecole Normale Supérieure dans le cadre de l'Université d'Haïti en vue de la formation et du recrutement des professeurs de l'Enseignement Secondaire et de l'Enseignement Supérieur des Lettres et des Sciences;
+Vu !'Arrêté du 30 Août 1968 organisant à la Faculté des Sciences la Section de Mécanique et d'Electricité; .
+Vu le Décret de la Chambre Législative en date c!u 22 Juillet 1968 suspendant les garanties prévues aux articles 17, 18, 19, 20, 25, 31; 34; 48, 70, 71, ':'2, 9& (7e alinéa), 97; 109; 110; 119 (2e _alinéa); 122 (2e alinéa), 147, 128, 151, 152, 190; 195 de la Constitution et accordant Pleins Pouvoirs au Chef du Pouvoir Exécutif pour lui permettre de prendre jusqu'au deuxiè:me lundi d'Avril 1969 par Décrets ayant force de lois, totes les mesures qu'il aura jug,5es nécessaires à la sauvegarde de l'intégrité du territoire national et de la Souveraineté de l'Etat, à la Consolidation de !'Ordre et de la Paix, au maintien de la stabilité politique, l':com,mique et financière de la Nation à l'approfondissement du bien-être Je:; P'Jpulatio1u; rurales et urbaines, i, la Défense des intérêts générau:, de !a République· Considé1ant qu'une Faculté des Sciences doit, en Haïti, répondre à des fins multiples;
+Considérant qu'elle doit donner à la jeunesse universitaire l'occasion d'acquérir une formation culturelle étendue en l'intéressant à l'étude des Mathématiques et des Sciences Naturelles en vue de l'orienter vers la Recherche; Considérant qu'elle doit préparer une fraction importante de cette jeunesse à un ensemble de profession réclamant des connaissancel! étendues dans le domaine de la Science et de la Technique;
+Considérant qu'elle doit dispenser aux Etudiants qui se destinent au Professorat un enseignement à la fois scientifique et pédagogique;
+Considéi.'ant que la Faculté des Sciences, telle qu'elle a été organisée à cette date ne répond p,1s à ces fins; Décrète :
+CHAPITRE 1er ORGANISATION ET OBJECTIF DE LA FACULTE DES SCIENCES
