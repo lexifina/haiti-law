@@ -1,0 +1,10 @@
+# Visas
+
+Vu l'article 93 de la Constitution;
+Vu le Contrat, en date du 1er. décembre 1939. passé entre l'Etat Haïtien représenté par le Secrétaire d'Etat des Travaux Publics et approuvé par le Comité Permanent de l'Assemblée Nationale, d'une part, et la R.C.A. Communications Inc., Société Anonyme ayant son siège social à Delaware (EUA) et son principal établisSement à N. Y. (EUA) représenté par le sieur JOSE DARNE, en vertu d'une procuration en date du 20 mars 1939, dQment légalisée, d'autre parti Vu le Décret du 8 aoQt 1968 transférant aux «Télécommunications d'Haïti S.A.M.- tous les droits et privilè"-es de l'Etat Haïtien consécutif~ à la franchise et au monopole exclusifs des systèmes de communications téléphoniques et télégraphiques internes ~t externes sur toute l'étendue du Territoire de la République;
+Vu la Loi du 20 septembre 1963 formulant les principes généraux devant régir les Sociétés Anonymes Mixtes de Capitaux;
+Considérant que l'autorisation accordée à la R.C.A. Communications Inc., par le susdit contrat du 1er décembre 1939 relativement à l'exploitation d'un service de radiotélégraphie entre la République d'Haiti et les pays étrangers, les navires et les avions en vOYMe, limite les droits de la Compagnie à une période expirant le 10 novembre 1977; Considérant que ledit contrat a été prorogé pour une période de six mois commençant le 10 novembre 1977 pour prendre fin le 10 mai 1978 selon l'Arrêté en date du 10 novembre .1977;
+Considérant que les cTélécommunications d'Haïti Société Anonyme Mixte de Capitaux avec priorité de la Banque Nationale de la République d'Haïti jouit de tous les droits et privilèges de l'Etat Haïtien se rapportant à la radiotélégraphie;
+Considérant qu'il y a lieu de protéger le délai du Contrat imparti à ladite RCA Communications Inc., pour assurer la continuité des services en accord avec les Télécommunications d'Haïti S.A.M. avec des modifications aux conditions originaires;
+Sur le rapport des Seèrétaires d'Etat des Finances et des Affaires Economiques, des Travaux Publics, Transports et Communications;
+ARRETE
