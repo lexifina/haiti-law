@@ -489,3 +489,5 @@ CONST · 2 versions, from 1987-03-29 (latest in force: 2012-06-19) · <https://m
 | Art. 296 | [art-296.md](art-296.md) | 0 |  |
 | Art. 298 | [art-298.md](art-298.md) | 0 |  |
 | Préambule | [preambule.md](preambule.md) | 1 | 2012-06-19 |
+
+Status and publication notes (transitional executive decree of 10 April 2024; Moniteur publication of the 2011 amendment): [notes.json](notes.json). Decree PDF sha256 b4ae06df7ab6c0512d9d35fb256bbb02d6da1d0d3f3bca2b4c5799f454b34c98.
