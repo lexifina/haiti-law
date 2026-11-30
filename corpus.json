@@ -13,6 +13,16 @@
    "articles": 1
   },
   {
+   "id": "arretes/1927/07-06-autorisee",
+   "kind": "arrete",
+   "date": "1927-11-10",
+   "act_date": "1927-07-06",
+   "title": "Arrêté du 6 juillet 1927 : Est autorisée la",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03309/1927111001.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 8
+  },
+  {
    "id": "arretes/1928/01-09-assemblees-primaires-section-nord-institut-ion",
    "kind": "arrete",
    "date": "1928-01-09",
@@ -16101,6 +16111,36 @@
    "articles": 15
   },
   {
+   "id": "decrets/1927/05-13-demeure-sanctionne",
+   "kind": "decret",
+   "date": "1927-08-04",
+   "act_date": "1927-05-13",
+   "title": "Décret du 13 mai 1927 : Est et demeure sanctionné",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03287/1927080401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "decrets/1927/07-26-domaine-national",
+   "kind": "decret",
+   "date": "1927-08-08",
+   "act_date": "1927-07-26",
+   "title": "Décret du 26 juillet 1927 : I*e Domaine National se",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03288/1927080801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 11
+  },
+  {
+   "id": "decrets/1927/07-28-exercice-declare-perime",
+   "kind": "decret",
+   "date": "1927-07-28",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 28 juillet 1927 : L’Exercice 1925-1926 est déclaré périmé",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03285/1927072801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 4
+  },
+  {
    "id": "decrets/1927/12-26-artiele-conven-tion-avril-sanctionnee",
    "kind": "decret",
    "date": "1927-12-26",
@@ -28555,6 +28595,16 @@
    "source": "https://faolex.fao.org/docs/pdf/hai2943.pdf",
    "text_layer": "publisher-ocr",
    "articles": 7
+  },
+  {
+   "id": "lois/1927/11-07-demeure-sanctionnee-sortir",
+   "kind": "loi",
+   "date": "1927-11-07",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 7 novembre 1927 : — Est et demeure sanctionnée, pour sortir",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03308/1927110701.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 4
   },
   {
    "id": "lois/1928/04-02-dispositions-apres-code-lnstruction-criminelle",
