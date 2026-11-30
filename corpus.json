@@ -13,6 +13,36 @@
    "articles": 1
   },
   {
+   "id": "arretes/1926/08-10-ilest-ouvert-departement-travail",
+   "kind": "arrete",
+   "date": "1926-09-27",
+   "act_date": "1926-08-10",
+   "title": "Arrêté du 10 août 1926 : Ilest ouvert au Département du Travail un",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03212/1926092701.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1926/11-22-juridiction-officier-etat-civil-bahon",
+   "kind": "arrete",
+   "date": "1926-11-22",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 22 novembre 1926 : La Juridiction de l’Officier de l’Etat Civil de Bahon",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03227/1926112201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1926/12-13-declaree-urgence",
+   "kind": "arrete",
+   "date": "1926-12-13",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 13 décembre 1926 : Est déclarée d’urgence",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03232/1926121301.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "arretes/1927/01-06-present-arrete-sera",
    "kind": "arrete",
    "date": "1927-01-06",
@@ -16151,6 +16181,16 @@
    "articles": 15
   },
   {
+   "id": "decrets/1926/09-27-imprimes-conditionnement-envois",
+   "kind": "decret",
+   "date": "1926-09-27",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 27 septembre 1926 : * Imprimés.Conditionnement des envois",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03212/1926092701.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 0
+  },
+  {
    "id": "decrets/1927/01-31-demeure",
    "kind": "decret",
    "date": "1927-01-31",
@@ -28685,6 +28725,26 @@
    "source": "https://faolex.fao.org/docs/pdf/hai2943.pdf",
    "text_layer": "publisher-ocr",
    "articles": 7
+  },
+  {
+   "id": "lois/1926/11-29-demeure-sanctionnee-sortir-sou-plein-entier",
+   "kind": "loi",
+   "date": "1926-11-29",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 29 novembre 1926 : Est et demeure sanctionnée, pour sortir sou plein et entier effet la",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03229/1926112901.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 12
+  },
+  {
+   "id": "lois/1926/12-09-credit-extraordinaire-jusqu-concurrence-solde",
+   "kind": "loi",
+   "date": "1926-12-09",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 9 décembre 1926 : Un crédit extraordinaire jusqu’à concurrence du solde",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03231/1926120901.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
   },
   {
    "id": "lois/1927/11-07-demeure-sanctionnee-sortir",
