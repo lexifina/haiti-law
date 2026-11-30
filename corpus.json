@@ -4,6 +4,36 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1896/09-30-remise-pleine-entiere",
+   "kind": "arrete",
+   "date": "1896-09-30",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 30 septembre 1896 : Remise pleine et entière est",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02323/1896093001.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 10
+  },
+  {
+   "id": "arretes/1896/10-07-tout-individu-aura-fabrique",
+   "kind": "arrete",
+   "date": "1896-10-07",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 7 octobre 1896 : Tout individu qui aura fabriqué",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02325/1896100701.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1896/11-21-premiere-circonscription-sera-bornee",
+   "kind": "arrete",
+   "date": "1896-11-21",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 21 novembre 1896 : La première circonscription sera bornée au",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02338/1896112101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 8
+  },
+  {
    "id": "arretes/1897/04-05-present-arrete-sera-execute",
    "kind": "arrete",
    "date": "1897-04-14",
@@ -29934,6 +29964,16 @@
    "date": "2025-08-08",
    "title": "Décret du 08 août 2025 instaurant l’état d'urgence sur les départements de l’Ouest de l’Artibonite et du Centre pour trois (3) mois",
    "source": "https://faolex.fao.org/docs/pdf/hai239582.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "lois/1896/09-23-demeure-sanctionnee",
+   "kind": "loi",
+   "date": "1896-09-23",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 23 septembre 1896 : Est et demeure sanctionnée",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02321/1896092301.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
   },
