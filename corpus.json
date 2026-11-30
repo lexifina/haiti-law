@@ -4,6 +4,26 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1921/12-31-dix-janvier",
+   "kind": "arrete",
+   "date": "1921-12-31",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 31 décembre 1921 : — Le dix Janvier",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02948/1921123101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 7
+  },
+  {
+   "id": "arretes/1922/01-01-commuees-cinq-annees",
+   "kind": "arrete",
+   "date": "1922-01-01",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 1er janvier 1922 : — Sont commuées en cinq années",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02949/1922010101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 11
+  },
+  {
    "id": "arretes/1922/07-08-apres-approbation",
    "kind": "arrete",
    "date": "1922-07-08",
