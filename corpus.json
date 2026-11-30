@@ -4,6 +4,26 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1924/05-10-parents-maitres-ecole-eommercants-patrons",
+   "kind": "arrete",
+   "date": "1924-05-15",
+   "act_date": "1924-05-10",
+   "title": "Arrêté du 10 mai 1924 : Les parents et les maitres d Ecole, les eommerçants et· ]es patrons ou maitres de maisons, les Agents de Lig!fs de bateaux, les Directeurs",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/03051/05-15-1924-A.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "arretes/1925/02-23-present-arrete-sera-publie-execute",
+   "kind": "arrete",
+   "date": "1925-02-23",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 23 février 1925 : Le présent arrêté sera publié et exécuté",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03059/1925022301.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
    "id": "arretes/1925/03-07-present-arrete-sera-publie-execute-diligence",
    "kind": "arrete",
    "date": "1925-03-12",
@@ -28844,6 +28864,16 @@
    "date": "2025-08-08",
    "title": "Décret du 08 août 2025 instaurant l’état d'urgence sur les départements de l’Ouest de l’Artibonite et du Centre pour trois (3) mois",
    "source": "https://faolex.fao.org/docs/pdf/hai239582.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "lois/1924/06-05-partir-promulgation-presente-loi-delimitations",
+   "kind": "loi",
+   "date": "1924-06-05",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 5 juin 1924 : A partir de la promulgation de la présente loi, les délimitations des villes bourgs, quartiers et sections rurales seront fixées par arrêtés",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/03059/06-05-1924-A.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
   },
