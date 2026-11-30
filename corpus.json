@@ -4,6 +4,16 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1903/12-16-secretaire-etat-finances-torise-puiser-fonds",
+   "kind": "arrete",
+   "date": "1903-12-16",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 16 décembre 1903 : Le Secrétaire d’Etat des Finances est au­ torisé à puiser dans les fonds de la substitution la somme , de huit cent mille gourdes nécessaire",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01137/1903-12-16.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "arretes/1906/08-04-present-arrete-sera-execute-diligence",
    "kind": "arrete",
    "date": "1906-08-04",
