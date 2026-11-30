@@ -4,6 +4,16 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1920/09-18-proroges-exercice-loi-octobre",
+   "kind": "arrete",
+   "date": "1920-09-18",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 18 septembre 1920 : — Sont prorogés pour l’Exercice 1920 4921, la loi du 24 Octobre",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02822/1920091801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 4
+  },
+  {
    "id": "arretes/1921/03-19-credits-supplementaires-etg-traordinaires",
    "kind": "arrete",
    "date": "1921-03-19",
@@ -29216,6 +29226,26 @@
    "source": "https://faolex.fao.org/docs/pdf/hai239582.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
+  },
+  {
+   "id": "lois/1920/07-24-droit-conditionnel",
+   "kind": "loi",
+   "date": "1920-07-24",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 24 juillet 1920 : Le droit conditionnel",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02808/1920072401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 17
+  },
+  {
+   "id": "lois/1920/07-31-expression-voiture-aque-fois-elle",
+   "kind": "loi",
+   "date": "1920-07-31",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 31 juillet 1920 : L’expression < Voiture » ^aque fois qu’elle",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02810/1920073101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 20
   },
   {
    "id": "lois/1921/06-01-promulgation-presente-loi-toutes",
