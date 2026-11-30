@@ -4,6 +4,56 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1921/03-19-credits-supplementaires-etg-traordinaires",
+   "kind": "arrete",
+   "date": "1921-03-19",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 19 mars 1921 : —Des crédits supplémentaires etg^ traordinaires sont ouverts au",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02869/1921031901.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 4
+  },
+  {
+   "id": "arretes/1921/04-09-nouvelle-commission-composee-messieurs-josias",
+   "kind": "arrete",
+   "date": "1921-04-09",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 9 avril 1921 : —Une nouvelle Commission composée de Messieurs Josias",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02874/1921040901.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1921/06-22-presente-session-legislative",
+   "kind": "arrete",
+   "date": "1921-06-22",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 22 juin 1921 : •— La présente Session Législative",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02894/1921062201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1921/06-25-present-arrete-sera-imprime-publie",
+   "kind": "arrete",
+   "date": "1921-06-25",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 25 juin 1921 : Le présent Arrêté sera imprimé, publié",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02895/1921062501.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1921/07-02-programme-latin-cycle-lettres-lycees",
+   "kind": "arrete",
+   "date": "1921-07-02",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 2 juillet 1921 : A. Le programme de Latin du 2e cycle A lettres des lycées et",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02897/1921070201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 4
+  },
+  {
    "id": "arretes/1921/07-16-valeurs-monnaie",
    "kind": "arrete",
    "date": "1921-07-16",
@@ -16521,6 +16571,46 @@
    "articles": 15
   },
   {
+   "id": "decrets/1921/02-02-gouvernement-francais-subroge",
+   "kind": "decret",
+   "date": "1921-02-02",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 2 février 1921 : Le Gouvernement français est subrogé",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02857/1921020201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 0
+  },
+  {
+   "id": "decrets/1921/03-09-doivent-conformer-lois-reglements",
+   "kind": "decret",
+   "date": "1921-03-09",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 9 mars 1921 : —lls doivent se conformer aux lois et règlements",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02866/1921030901.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "decrets/1921/06-01-ressortissants-puissances-alliees-associees",
+   "kind": "decret",
+   "date": "1921-06-01",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 1er juin 1921 : Les ressortissants des Puissances alliées et associées",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02888/1921060101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 0
+  },
+  {
+   "id": "decrets/1921/06-11-seront-reglees-intermediaire-offices",
+   "kind": "decret",
+   "date": "1921-06-11",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 11 juin 1921 : Seront réglées par l’intermédiaire d’Offices de vérification et de compensation qui seront",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02891/1921061101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 0
+  },
+  {
    "id": "decrets/1922/10-09-credits-elevent-respectivement",
    "kind": "decret",
    "date": "1922-10-09",
@@ -29126,6 +29216,16 @@
    "source": "https://faolex.fao.org/docs/pdf/hai239582.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
+  },
+  {
+   "id": "lois/1921/06-01-promulgation-presente-loi-toutes",
+   "kind": "loi",
+   "date": "1921-06-01",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 1er juin 1921 : Dès la promulgation de la présente loi.toutes les valeursencaissées au compte ·' Fonds du Retrait, \" conformément à la. Convention du 12 Avr",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02738/06-01-1921.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
   },
   {
    "id": "lois/1921/10-26-emploi-timbres-mobiles-place-papier",
