@@ -4,6 +4,16 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1926/03-11-peine-mort-prononcee-contre",
+   "kind": "arrete",
+   "date": "1926-03-11",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 11 mars 1926 : La peine de mort prononcée contre le",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03161/1926031101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "arretes/1926/04-30-sur-la-foret-nationale-de-st-rapahel",
    "kind": "arrete",
    "date": "1926-04-30",
@@ -16189,6 +16199,16 @@
    "source": "https://faolex.fao.org/docs/pdf/hai2936.pdf",
    "text_layer": "publisher-ocr",
    "articles": 15
+  },
+  {
+   "id": "decrets/1926/02-15-place-jusqu-ici-denommee",
+   "kind": "decret",
+   "date": "1926-02-15",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 15 février 1926 : La Place jusqu’ici dénommée la",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03154/1926021501.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
   },
   {
    "id": "decrets/1926/06-28-exercice-declare",
