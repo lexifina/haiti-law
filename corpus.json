@@ -4,6 +4,106 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1922/09-14-droit-membres",
+   "kind": "arrete",
+   "date": "1922-09-14",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 14 septembre 1922 : Sont de droit membres",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03017/1922091401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "arretes/1922/10-16-banque-remettra-commission-billets-provisoires",
+   "kind": "arrete",
+   "date": "1922-10-16",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 16 octobre 1922 : La Banque remettra à la Commission des billets provisoires au fur et à mesure •-iu 'ils seront retirés",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02881/10-16-1922-A.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 8
+  },
+  {
+   "id": "arretes/1922/10-16-commission-composee-messieurs-emmanuel",
+   "kind": "arrete",
+   "date": "1922-10-16",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 16 octobre 1922 : Une Commission composée de Messieurs Emmanuel",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03026/1922101601.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 19
+  },
+  {
+   "id": "arretes/1922/10-16-seront-execntoire11-sauf-modifications-portees",
+   "kind": "arrete",
+   "date": "1922-10-16",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 16 octobre 1922 : Sont et seront exécntoire11, sauf les modifications portées en l'arrêté des conseils coD1munaux, en date du 6 juillet 18(4, tontes les dispo",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02882/10-16-1922-B.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1922/11-21-present-arrete-sera-publie-execute-diligen",
+   "kind": "arrete",
+   "date": "1922-12-04",
+   "act_date": "1922-11-21",
+   "title": "Arrêté du 21 novembre 1922 : Le présent Arrêté sera publié_ et exécuté à la diligen~e du Secrétaire d'Etat de la Justice",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02903/12-04-1922-A.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1922/12-06-institue-deux-brevets-nee-pr0bleme-comprenant",
+   "kind": "arrete",
+   "date": "1922-12-14",
+   "act_date": "1922-12-06",
+   "title": "Arrêté du 6 décembre 1922 : ll est institué deux brevets née d'un pr0blème comprenant l'applide capacité pour l'enseignement prication des quatres règles ( nombres mair",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02909/12-14-1922-A.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 11
+  },
+  {
+   "id": "arretes/1922/12-11-ruelle-dehoux-sera-prolongee-jusqu-rencontre",
+   "kind": "arrete",
+   "date": "1922-12-11",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 11 décembre 1922 : La ruelle Dr, Dehoux sera prolongée jusqu'à la rencontre de la ruePe La{leur-Duchène ; la rue Oswald Durand sera prolongée jusqu'à la",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02907/12-11-1922-A.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "arretes/1922/12-12-present-arrete-sera-publie-execute-diligence",
+   "kind": "arrete",
+   "date": "1922-12-21",
+   "act_date": "1922-12-12",
+   "title": "Arrêté du 12 décembre 1922 : Le présent arrêté sera publié 0t exécuté à la diligence du Secrétaire <l'Etat d3 la Justice",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02913/12-21-1922-A.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1922/12-14-institue-deux-brevets-capacite",
+   "kind": "arrete",
+   "date": "1922-12-14",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 14 décembre 1922 : Il est institué deux brevets de capacité pour",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03041/1922121401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 17
+  },
+  {
+   "id": "arretes/1922/12-25-tribunal-compose-ipwdent",
+   "kind": "arrete",
+   "date": "1922-12-25",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 25 décembre 1922 : Ce Tribunal se compose d’un iPWdent",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03044/1922122501.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 30
+  },
+  {
    "id": "arretes/1924/01-25-present-arr-sera-publie-execute-diligence",
    "kind": "arrete",
    "date": "1924-01-31",
@@ -16311,6 +16411,36 @@
    "articles": 15
   },
   {
+   "id": "decrets/1922/10-09-credits-elevent-respectivement",
+   "kind": "decret",
+   "date": "1922-10-09",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 9 octobre 1922 : Ces crédits qui s’élèvent respectivement à Or. S 134.737.02 et Or S 123.317.76",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03024/1922100901.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "decrets/1922/10-12-taxes-prevues",
+   "kind": "decret",
+   "date": "1922-10-12",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 12 octobre 1922 : “Les taxes prévues à",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03025/1922101201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "decrets/1922/12-18-credit-supplementaire-dix-mille-sept",
+   "kind": "decret",
+   "date": "1922-12-18",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 18 décembre 1922 : — Un crédit supplémentaire de or $ 10.770,00 (Dix mille sept",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03042/1922121801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 13
+  },
+  {
    "id": "decrets/1925/10-22-alineas-suivants-ajoutes",
    "kind": "decret",
    "date": "1925-10-22",
@@ -28886,6 +29016,16 @@
    "source": "https://faolex.fao.org/docs/pdf/hai239582.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
+  },
+  {
+   "id": "lois/1922/10-05-titres",
+   "kind": "loi",
+   "date": "1922-10-05",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 5 octobre 1922 : Ces titres de la",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03023/1922100501.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
   },
   {
    "id": "lois/1922/11-29-tribunal-compose-article-prei-iere-ction",
