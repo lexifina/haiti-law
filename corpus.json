@@ -4,6 +4,46 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1919/12-24-but",
+   "kind": "arrete",
+   "date": "1919-12-24",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 24 décembre 1919 : — Le but de cette",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02750/1919122401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 6
+  },
+  {
+   "id": "arretes/1919/12-27-but",
+   "kind": "arrete",
+   "date": "1919-12-27",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 27 décembre 1919 : Le but de cette",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02751/1919122701.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 5
+  },
+  {
+   "id": "arretes/1920/01-01-contestations-relatives",
+   "kind": "arrete",
+   "date": "1920-01-01",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 1er janvier 1920 : — Les contestations relatives à",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02753/1920010101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1920/02-04-demandes-autorisation-construire-doivent",
+   "kind": "arrete",
+   "date": "1920-02-04",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 4 février 1920 : — Les demandes d’autorisation de construire doivent",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02760/1920020401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 10
+  },
+  {
    "id": "arretes/1920/02-07-tics-depenses-portees-art",
    "kind": "arrete",
    "date": "1920-02-07",
@@ -16631,6 +16671,26 @@
    "articles": 15
   },
   {
+   "id": "decrets/1919/09-10-credits-ouverts-divers",
+   "kind": "decret",
+   "date": "1919-09-10",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 10 septembre 1919 : Des crédits sont ouverts aux divers",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02721/1919091001.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 26
+  },
+  {
+   "id": "decrets/1919/12-31-organise",
+   "kind": "decret",
+   "date": "1919-12-31",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 31 décembre 1919 : — Il est organisé à l’E",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02752/1919123101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "decrets/1920/05-22-tribunal-cassation-constitue-conseil",
    "kind": "decret",
    "date": "1920-05-22",
@@ -29296,6 +29356,26 @@
    "source": "https://faolex.fao.org/docs/pdf/hai239582.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
+  },
+  {
+   "id": "lois/1919/09-10-droits-douane",
+   "kind": "loi",
+   "date": "1919-09-10",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 10 septembre 1919 : Les droits de douane",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02721/1919091001.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 10
+  },
+  {
+   "id": "lois/1919/09-24-quiconque-particulier-raison-sociale",
+   "kind": "loi",
+   "date": "1919-09-24",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 24 septembre 1919 : Quiconque,particulier ou raison sociale, corporation, associations",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02725/1919092401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 55
   },
   {
    "id": "lois/1920/05-29-articles-loi-code-civil",
