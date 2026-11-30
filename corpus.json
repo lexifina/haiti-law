@@ -4,6 +4,56 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1898/02-16-rat",
+   "kind": "arrete",
+   "date": "1898-02-16",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 16 février 1898 : Nu’. “.‘AG rat” lé el",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02465/1898021601.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1898/04-20-insertion-chaque-decision-comprendra",
+   "kind": "arrete",
+   "date": "1898-04-20",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 20 avril 1898 : L’insertion pour chaque décision comprendra",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02482/1898042001.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1898/05-07-somme-credits-repartir-entre-differents",
+   "kind": "arrete",
+   "date": "1898-05-07",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 7 mai 1898 : La somme des crédits à répartir entre les différents départements",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02487/1898050701.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1898/05-18-partir-ler",
+   "kind": "arrete",
+   "date": "1898-05-18",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 18 mai 1898 : A partir du ler",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02490/1898051801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1898/05-25-somme-credits-repartir-entre-differents",
+   "kind": "arrete",
+   "date": "1898-05-25",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 25 mai 1898 : La somme des crédits à répartir entre les différents départements",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02492/1898052501.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "arretes/1898/09-03-rente-viagere-cinquante-gourdes",
    "kind": "arrete",
    "date": "1898-09-03",
@@ -17009,6 +17059,16 @@
    "source": "https://faolex.fao.org/docs/pdf/hai2936.pdf",
    "text_layer": "publisher-ocr",
    "articles": 15
+  },
+  {
+   "id": "decrets/1897/09-08-arpenteurs-avant-entrer-fonctions-pretent",
+   "kind": "decret",
+   "date": "1898-07-02",
+   "act_date": "1897-09-08",
+   "title": "Décret du 8 septembre 1897 : Les Arpenteurs, avant d’entrer en fonctions, prêtent serment",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02503/1898070201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 21
   },
   {
    "id": "decrets/1898/09-14-presen-loi-sera",
