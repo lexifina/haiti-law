@@ -4,6 +4,26 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1897/04-05-present-arrete-sera-execute",
+   "kind": "arrete",
+   "date": "1897-04-14",
+   "act_date": "1897-04-05",
+   "title": "Arrêté du 5 avril 1897 : Le présent arrêté sera exécuté",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02379/1897041401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 0
+  },
+  {
+   "id": "arretes/1897/06-23-promulgation-presente-loi",
+   "kind": "arrete",
+   "date": "1897-06-23",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 23 juin 1897 : Dés la promulgation de la présente loi",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02399/1897062301.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "arretes/1897/08-11-presente-loi-abroge-toutes",
    "kind": "arrete",
    "date": "1897-08-11",
@@ -17089,6 +17109,36 @@
    "source": "https://faolex.fao.org/docs/pdf/hai2936.pdf",
    "text_layer": "publisher-ocr",
    "articles": 15
+  },
+  {
+   "id": "decrets/1897/01-23-comite",
+   "kind": "decret",
+   "date": "1897-01-23",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 23 janvier 1897 : Le comité sur",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02356/1897012301.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "decrets/1897/02-24-present-arrete-sera-execute",
+   "kind": "decret",
+   "date": "1897-02-24",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 24 février 1897 : Le présent arrêté sera exécuté",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02365/1897022401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "decrets/1897/03-06-docteur-leon-audain-ancien",
+   "kind": "decret",
+   "date": "1897-03-06",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 6 mars 1897 : Le docteur Léon Audain ancien",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02368/1897030601.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 9
   },
   {
    "id": "decrets/1897/09-08-arpenteurs-avant-entrer-fonctions-pretent",
