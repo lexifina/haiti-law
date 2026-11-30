@@ -4,6 +4,66 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1910/09-17-acte-confirmation-enquete-suppletive-deliv1e",
+   "kind": "arrete",
+   "date": "1910-09-17",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 17 septembre 1910 : 4 -- L'acte de confirmation d'enquête supplétive déliv1·é aux consorts Destra le 8Août19013, est annulé",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01793/09-17-1910.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1910/11-16-present-arrete-sera-imprime-publie-execute",
+   "kind": "arrete",
+   "date": "1910-11-16",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 16 novembre 1910 : Le présent arrêté sera imprimé, publié et exécuté à la diligen ce du Secrétaire d'Etat de la Justice",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01806/11-16-1910.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1911/03-08-credit-extraordinaire-ouvert-departement",
+   "kind": "arrete",
+   "date": "1911-03-08",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 8 mars 1911 : Un crédit extraordinaire de G. 200.000 est ouvert au Département de !'Intérieur· et de la Police gén<-rale en vue de lui permettre de s.ecou",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01833/03-08-1911.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "arretes/1911/11-21-credit-extraordinaire-cent-cu1-quante-mille",
+   "kind": "arrete",
+   "date": "1911-11-22",
+   "act_date": "1911-11-21",
+   "title": "Arrêté du 21 novembre 1911 : Un crédit extraordinaire de Cent cù1.quante mille gou1'Cles et de Oinquante mille dollm·.s est ouvert au Département de la Guerre aux fins c",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01892/11-22-1911.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1911/11-21-ttemiant-qu1il-soit-rendu-compte-creclit-corps",
+   "kind": "arrete",
+   "date": "1911-12-13",
+   "act_date": "1911-11-21",
+   "title": "Arrêté du 21 novembre 1911 : En a.ttemiant qu1il soit rendu compte de ce \"créclit.,au Corps Législatif, le détail des dépenses sera mensuellemeht publ~é au '' J\\·foniteu",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01898/12-13-1911.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1913/04-02-enseignement-primaire",
+   "kind": "arrete",
+   "date": "1913-04-02",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 2 avril 1913 : L'enseignement primaire",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02024/04-02-1913.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 5
+  },
+  {
    "id": "arretes/1914/01-21-nouveaux-credits-traordinaires-ouverts",
    "kind": "arrete",
    "date": "1914-01-24",
@@ -29436,6 +29496,26 @@
    "source": "https://faolex.fao.org/docs/pdf/hai239582.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
+  },
+  {
+   "id": "lois/1912/05-13-credit-supplementaire-arrete-novembre-a11",
+   "kind": "loi",
+   "date": "1912-09-18",
+   "act_date": "1912-05-13",
+   "title": "Loi du 13 mai 1912 : ·-- Un crédit supplémentaire à !'Arrêté du 21 Novembre 1911 de a11.t trois mille go1trde\"' est ouvert au Département de la Guerre (G.103.000",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01971/09-18-1912.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "lois/1913/03-05-rente-via-gere-cinquante",
+   "kind": "loi",
+   "date": "1913-03-05",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 5 mars 1913 : Une rente via.gère de cinquante",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02016/03-05-1913.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
   },
   {
    "id": "lois/1913/08-26-ils-seront-batis-conformement-loi-travaux",
