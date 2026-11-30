@@ -4,6 +4,26 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1909/08-28-commune-port-marius-fargot-dependant-del",
+   "kind": "arrete",
+   "date": "1909-09-22",
+   "act_date": "1909-08-28",
+   "title": "Arrêté du 28 août 1909 : La Commune de Port- S. :MARIUS. 1\\fargot~dépendant del' Arrondissement",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01703/09-22-1909.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1910/06-09-lame-regnr-recouvre-jour-qualite-haitienne",
+   "kind": "arrete",
+   "date": "1910-06-15",
+   "act_date": "1910-06-09",
+   "title": "Arrêté du 9 juin 1910 : La <lame Ar_,IC~ RÉGNŒR recouvre, <lès ce jour, la qualité cl'Haïtienne pour qu'elle fouisse des droits qui y sont attachés et qu'elle en su",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01769/06-15-1910.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "arretes/1910/09-17-acte-confirmation-enquete-suppletive-deliv1e",
    "kind": "arrete",
    "date": "1910-09-17",
@@ -29494,6 +29514,86 @@
    "date": "2025-08-08",
    "title": "Décret du 08 août 2025 instaurant l’état d'urgence sur les départements de l’Ouest de l’Artibonite et du Centre pour trois (3) mois",
    "source": "https://faolex.fao.org/docs/pdf/hai239582.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "lois/1906/07-10-embarca-lere-lzabelle-section-rurale-erige",
+   "kind": "loi",
+   "date": "1908-03-11",
+   "act_date": "1906-07-10",
+   "title": "Loi du 10 juillet 1906 : L'Embarca<lère lzabelle de la 7e. section rurale est érigé en poste militaire",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01556/1908-03-11.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "lois/1907/06-12-partir-1er-octobre-annee-traitements",
+   "kind": "loi",
+   "date": "1908-02-05",
+   "act_date": "1907-06-12",
+   "title": "Loi du 12 juin 1907 : A partir du 1er. Octobre de cette année les traitements des fonctionn1ires et employés de l'ordre judiciaire seront augmentés de cinq1tantc",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01547/1908-02-05.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "lois/1908/02-05-cadre-police-adm-inistra-seance-mardi-juin-pre",
+   "kind": "loi",
+   "date": "1908-02-05",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 5 février 1908 : Le cadre de la police adm.inistra-- Séance du Mardi 5 Juin \"'I 907. Pré.-sidence de l!l. le député S. Aac1mR. (Suite et fin.)",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01547/1908-02-05.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "lois/1908/02-26-article-clu-dit-contrat-demeure-supprime",
+   "kind": "loi",
+   "date": "1908-02-26",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 26 février 1908 : L'article II clu dit contrat est et: demeure supprimé",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01553/1908-02-26.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "lois/1908/02-26-sera",
+   "kind": "loi",
+   "date": "1908-02-26",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 26 février 1908 : Il sera",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01553/1908-02-26.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "lois/1909/08-19-loi-octobre-articles-loi-aout-partie-tarif-celle",
+   "kind": "loi",
+   "date": "1909-10-02",
+   "act_date": "1909-08-19",
+   "title": "Loi du 19 août 1909 : La loi du 24 Octobre 1876, le~ articles 17, 18, 19, 20, 21, 22, 23, 24, 52 et 53 de la loi _du 3 Août 1900 et la partie du tarif de celle-ci",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01706/10-02-1909.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "lois/1909/11-17-loi-juillet-vertu-laquelle-ete-remise-vigueur",
+   "kind": "loi",
+   "date": "1909-11-17",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 17 novembre 1909 : La loi du 26 juillet 1907 en vertu de laquelle a été remise en vigueur la loi No. 3 du Code de Commerce sur la Faillite est et demew·e abrog",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01718/11-17-1909.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 5
+  },
+  {
+   "id": "lois/1910/08-24-commune-dame-marie-pendant-arrondissemen",
+   "kind": "loi",
+   "date": "1910-08-24",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 24 août 1910 : La Commune, de Dame-Marie, d~pendant de l'arrondissemen't; de Tiburon, Dé- · partement du Sud, est érigée en commune de 4.e. classe",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01787/08-24-1910.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
   },
