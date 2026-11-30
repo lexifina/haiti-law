@@ -4,6 +4,16 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1906/08-04-present-arrete-sera-execute-diligence",
+   "kind": "arrete",
+   "date": "1906-08-04",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 4 août 1906 : Le présent Arrêté sera exécuté à la diligence du Secrétaire d'Elal de la Justice",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01396/1906-08-04.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
    "id": "arretes/1909/08-28-commune-port-marius-fargot-dependant-del",
    "kind": "arrete",
    "date": "1909-09-22",
