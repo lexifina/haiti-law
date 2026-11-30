@@ -4,6 +4,66 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1914/01-21-nouveaux-credits-traordinaires-ouverts",
+   "kind": "arrete",
+   "date": "1914-01-24",
+   "act_date": "1914-01-21",
+   "title": "Arrêté du 21 janvier 1914 : De nouveaux crédits ex- -traordinaires sont ouverts au Département de la Guerre et de la Marine et à celui de l'Intériew·, n répartir comme",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02108/01-24-1914.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "arretes/1914/03-25-secretaire-etat-finances-autorise-vue-ejui",
+   "kind": "arrete",
+   "date": "1914-03-25",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 25 mars 1914 : Le Secrétaire d'Etat des .Finances est autorisé, en vue de l'ac- -éjui~tewcnt ile ce créùit, à employer",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02119/03-25-1914.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1915/02-10-approl-lvee-liquidation-pellsions-civiles",
+   "kind": "arrete",
+   "date": "1915-02-10",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 10 février 1915 : Est approl:lvée la liquidation de;,; pellsions civiles ci après s'élevant à la SOlllme de deux cent qua",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02185/02-10-1915.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "arretes/1915/03-06-lecitoyenparlus-rand-traverse-pays-seul",
+   "kind": "arrete",
+   "date": "1915-03-06",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 6 mars 1915 : LeCItoyenparlUs Bo~rand traverse le pays, seul le sentiment pa. est chargé du portef~UIlle des Fmantriotique m'a obligé à accepter ce poste",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02186/03-06-1915.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1915/09-29-conseil-communal-anse-veau-suspe-commission",
+   "kind": "arrete",
+   "date": "1915-10-02",
+   "act_date": "1915-09-29",
+   "title": "Arrêté du 29 septembre 1915 : el'. - Le Conseil communal de l'Anse à-Veau est suspe~du. une commission composée de LOUIS ANGLADE, president, ANACRÉON OHARLES et LA.MO- RI",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02238/10-02-1915.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1915/10-29-emplacement-cupait-lycee-philippe-guerrier",
+   "kind": "arrete",
+   "date": "1915-11-10",
+   "act_date": "1915-10-29",
+   "title": "Arrêté du 29 octobre 1915 : L'emplacement qu'oc· -cupait le Lycée Philippe Guerrier, des Cayes, est désaffecté pour être appro·",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02248/11-10-1915.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "arretes/1919/12-24-but",
    "kind": "arrete",
    "date": "1919-12-24",
@@ -16671,6 +16731,26 @@
    "articles": 15
   },
   {
+   "id": "decrets/1915/09-04-senateur-philippe-sudre-dartiguenave-president",
+   "kind": "decret",
+   "date": "1915-09-04",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 4 septembre 1915 : Le Sénateur PHILIPPE SUDRE DARTIGUENAVE est p.lu Président de la République pour une période de sept années",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02232/09-04-1915.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "decrets/1915/09-22-credit-extraordinaire-decent-mille-gourdes-jou",
+   "kind": "decret",
+   "date": "1915-09-22",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 22 septembre 1915 : ·Un crédit extraordinaire decent mille gourdes (1 (Jt) (JOU (;.) est ouvert au Département de l'Intérieur pour être versées aux insurgés d6n",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02236/09-22-1915.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 4
+  },
+  {
    "id": "decrets/1919/09-10-credits-ouverts-divers",
    "kind": "decret",
    "date": "1919-09-10",
@@ -29358,6 +29438,46 @@
    "articles": 2
   },
   {
+   "id": "lois/1913/08-26-ils-seront-batis-conformement-loi-travaux",
+   "kind": "loi",
+   "date": "1915-09-04",
+   "act_date": "1913-08-26",
+   "title": "Loi du 26 août 1913 : Ils seront bâtis conformément à la loi sur les travaux publics",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02232/09-04-1915.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "lois/1915/05-02-pourlss-livres-iecns-quantite-entraut-douane",
+   "kind": "loi",
+   "date": "1915-05-29",
+   "act_date": "1915-05-02",
+   "title": "Loi du 2 mai 1915 : 'Pourlss livres Ieçns en quantité, et entraüt par la Douane, la cléclaration.se fera confOlUllément aux lois existantes",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02210/05-29-1915.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "lois/1915/05-15-cree-surta-americain-sni-droits-importation",
+   "kind": "loi",
+   "date": "1915-05-15",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 15 mai 1915 : Il est crée une surta:-~e dé 5' 010 . or américain snI' les droits d'Importation",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02206/05-15-1915.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "lois/1915/05-29-ecole-nationale-peinture-dessin-erigee-ecole",
+   "kind": "loi",
+   "date": "1915-05-29",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 29 mai 1915 : L'Ecole Nationale de Peinture et de Dessin est érigée en Ecole Nationale des Beaux-Arts",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02210/05-29-1915.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 7
+  },
+  {
    "id": "lois/1915/06-11-ajoute-alinea-suivant-heu-art",
    "kind": "loi",
    "date": "1916-05-06",
@@ -29366,6 +29486,36 @@
    "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02290/05-06-1916.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
+  },
+  {
+   "id": "lois/1915/08-25-credit-exiraordinaire-cin-quante-neuf-mille",
+   "kind": "loi",
+   "date": "1915-08-25",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 25 août 1915 : Un crédit exiraordinaire de Cin~ quante neuf mille deux cents dollars (or américain) est accordé au Département de l'Inté, rieur pour le pai",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02229/08-25-1915.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "lois/1915/12-04-sera-pourvu-credits-dessus-mentionnes-recettes",
+   "kind": "loi",
+   "date": "1915-12-04",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 4 décembre 1915 : Il sera pourvu aux crédits ci-dessus mentionnés par les recettes indiquées sous la rubrique « Im1)ots Divers » et déterminées au projet de B",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02255/12-04-1915.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "lois/1915/12-04-voic-moyens-exercice-evalues-conformement",
+   "kind": "loi",
+   "date": "1915-12-04",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 4 décembre 1915 : Les Voic;s et Moyens de l'Exercice 1915-1916 sont évalués conformément au tableau annexé à la présente loi à Or P. ~U)9!J.732,~~5 et G. 3.47",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02255/12-04-1915.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 18
   },
   {
    "id": "lois/1919/09-10-droits-douane",
