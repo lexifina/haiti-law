@@ -4,6 +4,16 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1925/10-22-partir-mois-octobre-cours-normal",
+   "kind": "arrete",
+   "date": "1925-10-22",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 22 octobre 1925 : A partir du mois d’Octobre 1925, un cours normal",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03124/1925102201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 6
+  },
+  {
    "id": "arretes/1926/03-11-peine-mort-prononcee-contre",
    "kind": "arrete",
    "date": "1926-03-11",
@@ -16201,6 +16211,16 @@
    "articles": 15
   },
   {
+   "id": "decrets/1925/10-22-alineas-suivants-ajoutes",
+   "kind": "decret",
+   "date": "1925-10-22",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 22 octobre 1925 : Les alinéas suivants sont ajoutés",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03124/1925102201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 9
+  },
+  {
    "id": "decrets/1926/02-15-place-jusqu-ici-denommee",
    "kind": "decret",
    "date": "1926-02-15",
@@ -28768,6 +28788,26 @@
    "articles": 2
   },
   {
+   "id": "lois/1925/08-25-presente-loi-sera",
+   "kind": "loi",
+   "date": "1925-10-08",
+   "act_date": "1925-08-25",
+   "title": "Loi du 25 août 1925 : La présente loi sera",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03120/1925100801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 5
+  },
+  {
+   "id": "lois/1926/01-04-place-jusqu-ici-denommee-place-petion-appellera",
+   "kind": "loi",
+   "date": "1926-01-04",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 4 janvier 1926 : La Place jusqu’ici dénommée « PLACE PETION «s’appellera",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03143/1926010401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "lois/1926/02-03-sur-les-forets-nationales-reservees",
    "kind": "loi",
    "date": "1926-02-03",
@@ -28775,6 +28815,16 @@
    "source": "https://faolex.fao.org/docs/pdf/hai2943.pdf",
    "text_layer": "publisher-ocr",
    "articles": 7
+  },
+  {
+   "id": "lois/1926/02-04-lorsque",
+   "kind": "loi",
+   "date": "1926-02-04",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 4 février 1926 : Lorsque, pour l’une",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03151/1926020401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 5
   },
   {
    "id": "lois/1926/05-31-ouvert-departement-travaux-publiee",
