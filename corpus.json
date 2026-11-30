@@ -13,6 +13,56 @@
    "articles": 1
   },
   {
+   "id": "arretes/1928/09-13-effectif-lere-annee-ecole-normale",
+   "kind": "arrete",
+   "date": "1928-09-13",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 13 septembre 1928 : L’effectif de la lère. année de l’Ecole Normale",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03392/1928091301.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 5
+  },
+  {
+   "id": "arretes/1928/09-20-concours-dadmission",
+   "kind": "arrete",
+   "date": "1928-09-20",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 20 septembre 1928 : Le concours d‘admission à",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03394/1928092001.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 4
+  },
+  {
+   "id": "arretes/1928/10-11-conseil-etat-exercant-date-juin-attributions",
+   "kind": "arrete",
+   "date": "1928-10-15",
+   "act_date": "1928-10-11",
+   "title": "Arrêté du 11 octobre 1928 : Le Conseil d'Etat exerçant I date du 11 Juin 1928. ! les attributions législatives est con vo- 1 Article 2.- Le prései;it arrêté sera publié",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/03403/10-15-1928.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1928/11-08-present-arrete-sera-publie-execute",
+   "kind": "arrete",
+   "date": "1928-11-08",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 8 novembre 1928 : Le présent arrêté sera publié et exécuté",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03407/1928110801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 8
+  },
+  {
+   "id": "arretes/1928/11-29-present-arrete-sera-publie-execute",
+   "kind": "arrete",
+   "date": "1928-11-29",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 29 novembre 1928 : Le présent Arrêté sera publié et exécuté",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03413/1928112901.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "arretes/1931/07-16-somme-credits-acheminee-commission-loi-sera",
    "kind": "arrete",
    "date": "1933-07-06",
@@ -28335,6 +28385,16 @@
    "source": "https://faolex.fao.org/docs/pdf/hai2943.pdf",
    "text_layer": "publisher-ocr",
    "articles": 7
+  },
+  {
+   "id": "lois/1928/09-10-perception-impots-exercice",
+   "kind": "loi",
+   "date": "1928-09-10",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 10 septembre 1928 : La perception des impôts pour l’exercice",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03391/1928091001.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 25
   },
   {
    "id": "lois/1928/12-20-ouvert-departei-ment-travaux",
