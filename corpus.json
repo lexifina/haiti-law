@@ -13,6 +13,16 @@
    "articles": 1
   },
   {
+   "id": "arretes/1926/05-27-secretaire-detat-lnterieur",
+   "kind": "arrete",
+   "date": "1926-05-27",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 27 mai 1926 : — Le Secrétaire d‘Etat de l’lntérieur est",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03179/1926052701.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "arretes/1926/08-10-ilest-ouvert-departement-travail",
    "kind": "arrete",
    "date": "1926-09-27",
@@ -16181,6 +16191,26 @@
    "articles": 15
   },
   {
+   "id": "decrets/1926/06-28-exercice-declare",
+   "kind": "decret",
+   "date": "1926-06-28",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 28 juin 1926 : L'Exercice 1924-1925 est déclaré",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03187/1926062801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "decrets/1926/08-16-present-decret-auquel-annexees-copies",
+   "kind": "decret",
+   "date": "1926-08-16",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 16 août 1926 : Le présent Décret auquel sont annexées copies",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03201/1926081601.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
    "id": "decrets/1926/09-27-imprimes-conditionnement-envois",
    "kind": "decret",
    "date": "1926-09-27",
@@ -28725,6 +28755,16 @@
    "source": "https://faolex.fao.org/docs/pdf/hai2943.pdf",
    "text_layer": "publisher-ocr",
    "articles": 7
+  },
+  {
+   "id": "lois/1926/05-31-ouvert-departement-travaux-publiee",
+   "kind": "loi",
+   "date": "1926-05-31",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 31 mai 1926 : Il sst ouvert au Département des Travaux Publiée",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03180/1926053101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
   },
   {
    "id": "lois/1926/11-29-demeure-sanctionnee-sortir-sou-plein-entier",
