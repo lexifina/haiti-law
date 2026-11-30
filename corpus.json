@@ -4,6 +4,66 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1898/09-03-rente-viagere-cinquante-gourdes",
+   "kind": "arrete",
+   "date": "1898-09-03",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 3 septembre 1898 : Une rente viagère de cinquante gourdes par",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02521/1898090301.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1898/10-22-gouvernement-publique-haiti-accorde",
+   "kind": "arrete",
+   "date": "1898-10-22",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 22 octobre 1898 : Le Gouvernement de la Ré-» publique d’Haïti accorde",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02535/1898102201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1899/01-11-commuees-peines",
+   "kind": "arrete",
+   "date": "1899-01-11",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 11 janvier 1899 : Sont commuées les peines",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02558/1899011101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1899/02-08-nouveau-delai",
+   "kind": "arrete",
+   "date": "1899-02-08",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 8 février 1899 : Un nouveau délai de",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02566/1899020801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1899/02-15-droit-ace-marches-autre",
+   "kind": "arrete",
+   "date": "1899-02-15",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 15 février 1899 : Le droit de p’ace, dans les marchés autre",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02568/1899021501.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1899/02-15-prix-echoppes-places",
+   "kind": "arrete",
+   "date": "1899-02-15",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 15 février 1899 : — Le prix des échoppes et des | places",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02568/1899021501.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
    "id": "arretes/1899/02-18-cochers",
    "kind": "arrete",
    "date": "1899-02-18",
@@ -16949,6 +17009,36 @@
    "source": "https://faolex.fao.org/docs/pdf/hai2936.pdf",
    "text_layer": "publisher-ocr",
    "articles": 15
+  },
+  {
+   "id": "decrets/1898/09-14-presen-loi-sera",
+   "kind": "decret",
+   "date": "1898-09-14",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 14 septembre 1898 : — La présen te loi sera",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02524/1898091401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "decrets/1898/10-01-promulgation",
+   "kind": "decret",
+   "date": "1898-10-01",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 1er octobre 1898 : Dès la promulgation de",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02529/1898100101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "decrets/1899/01-28-credits-supplementaires-jusqu-concurrence",
+   "kind": "decret",
+   "date": "1899-01-28",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 28 janvier 1899 : Des crédits supplémentaires jusqu’à concurrence de g. 654,256,11 monnaie",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02563/1899012801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
   },
   {
    "id": "decrets/1899/02-18-droit-ace",
