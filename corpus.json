@@ -4,6 +4,26 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1924/01-25-present-arr-sera-publie-execute-diligence",
+   "kind": "arrete",
+   "date": "1924-01-31",
+   "act_date": "1924-01-25",
+   "title": "Arrêté du 25 janvier 1924 : Le present arr~te sera publie et execute a la diligence du Secretaire d'Etat de l'interieur",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/03016/01-31-1924.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1924/03-06-presente-session-extraordinaire-conseil-etat",
+   "kind": "arrete",
+   "date": "1924-03-06",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 6 mars 1924 : La presente session extraordinaire du Conseil d'Etat exerca.nt la. puissance legislative ouverte ]e 12 novembre 1923, est fermee aujourd hui",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/03023/03-06-1924.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 4
+  },
+  {
    "id": "arretes/1924/05-10-parents-maitres-ecole-eommercants-patrons",
    "kind": "arrete",
    "date": "1924-05-15",
