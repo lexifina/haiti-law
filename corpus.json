@@ -4,6 +4,16 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1899/02-18-cochers",
+   "kind": "arrete",
+   "date": "1899-02-18",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 18 février 1899 : Les cochers sont",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02569/1899021801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
    "id": "arretes/1903/02-28-present-arrete-sera-blie-xecule-diligence",
    "kind": "arrete",
    "date": "1903-02-28",
@@ -16939,6 +16949,16 @@
    "source": "https://faolex.fao.org/docs/pdf/hai2936.pdf",
    "text_layer": "publisher-ocr",
    "articles": 15
+  },
+  {
+   "id": "decrets/1899/02-18-droit-ace",
+   "kind": "decret",
+   "date": "1899-02-18",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 18 février 1899 : Le droit de p ace",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02569/1899021801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
   },
   {
    "id": "decrets/1903/07-03-lere-session-ordinaire-24e-legislature-ouverte",
