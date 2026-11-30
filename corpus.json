@@ -4,6 +4,116 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1903/02-28-present-arrete-sera-blie-xecule-diligence",
+   "kind": "arrete",
+   "date": "1903-02-28",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 28 février 1903 : Le présent arrêté sera pu­ blié et i xéculé à la diligence du Secré­ taire d’Elal di la Justice",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01057/1903-02-28.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1903/03-14-present-arrete-sera-execu-dili-secretaire-elat",
+   "kind": "arrete",
+   "date": "1903-03-14",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 14 mars 1903 : Le présent Arrêté sera exécu­ té à la dili ..'ncc du Secrétaire d’Elat île l’intérieur",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01061/1903-03-14.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1903/03-21-commission-enquete-administrative-verification",
+   "kind": "arrete",
+   "date": "1903-03-28",
+   "act_date": "1903-03-21",
+   "title": "Arrêté du 21 mars 1903 : Une Commission d’enquête administrative et de vérification est instituée tant pour l’examen des dif­ férentes opérations de consolidation",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01065/1903-03-28.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "arretes/1903/04-21-grandes-vacances-ont-lieu-chaque-annee",
+   "kind": "arrete",
+   "date": "1903-04-25",
+   "act_date": "1903-04-21",
+   "title": "Arrêté du 21 avril 1903 : Les grandes vacances ont lieu chaque année pour le Tribunal de Cassation, les tribunaux civils et de com­ merce de la République du dernier",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01073/1903-04-25.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "arretes/1903/04-25-conseil-communal-fort-liberte-suspendu",
+   "kind": "arrete",
+   "date": "1903-04-25",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 25 avril 1903 : Le Conseil communal de Fort-Liberté est suspendu",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01073/1903-04-25.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "arretes/1903/04-27-aucun-eleve-peut-passer-classe-autre-sans",
+   "kind": "arrete",
+   "date": "1903-05-02",
+   "act_date": "1903-04-27",
+   "title": "Arrêté du 27 avril 1903 : Aucun élève ne peut passer d’une classe dans une autre sans avoir justilié de son aptitude à suivre les cours de la classe dans laquelle il",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01075/1903-05-02.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 8
+  },
+  {
+   "id": "arretes/1903/05-02-preseo-arrele-sera-execute-diligence",
+   "kind": "arrete",
+   "date": "1903-05-02",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 2 mai 1903 : Le préseo î: Arrèlé sera exécuté à la diligence <les Inspecteurs, dès la présente nouée scolaire",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01075/1903-05-02.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1903/05-16-remise-faite-arrete-nord-alexis-president",
+   "kind": "arrete",
+   "date": "1903-05-16",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 16 mai 1903 : Remise est faite de sa ARRÊTÉ NORD ALEXIS Président de la République",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01079/1903-05-16.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1903/05-19-eldeme-nctionale-convention-annexee-presente",
+   "kind": "arrete",
+   "date": "1903-05-23",
+   "act_date": "1903-05-19",
+   "title": "Arrêté du 19 mai 1903 : 1st eldeme.tr» se nctionale la Convention annexée à la présente lai, dont, les termes ont été arrêtés ie 18 Avril 1903^entre le Secrétaire d",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01081/1903-05-23.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 5
+  },
+  {
+   "id": "arretes/1903/07-20-examens-ecole-decine-pharmacie-seront-faits",
+   "kind": "arrete",
+   "date": "1903-07-22",
+   "act_date": "1903-07-20",
+   "title": "Arrêté du 20 juillet 1903 : Les examens à l’Ecole de Mé­ decine et de Pharmacie seront faits, à partir de la date du présent Arrêté, par ic Directeur et les professeurs",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01097/1903-07-22.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 5
+  },
+  {
+   "id": "arretes/1903/09-24-conseil-commuual-mari-got-suspendu",
+   "kind": "arrete",
+   "date": "1903-09-30",
+   "act_date": "1903-09-24",
+   "title": "Arrêté du 24 septembre 1903 : Le Conseil commuual de Mari­ got est suspendu",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01117/1903-09-30.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
    "id": "arretes/1903/12-16-secretaire-etat-finances-torise-puiser-fonds",
    "kind": "arrete",
    "date": "1903-12-16",
@@ -16831,6 +16941,16 @@
    "articles": 15
   },
   {
+   "id": "decrets/1903/07-03-lere-session-ordinaire-24e-legislature-ouverte",
+   "kind": "decret",
+   "date": "1903-07-08",
+   "act_date": "1903-07-03",
+   "title": "Décret du 3 juillet 1903 : La lère. Session ordinaire de la 24e Législature,-ouverte le 13 Avril der' nier est prolongée d’un mois",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01093/1903-07-08.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "decrets/1915/09-04-senateur-philippe-sudre-dartiguenave-president",
    "kind": "decret",
    "date": "1915-09-04",
@@ -29536,6 +29656,56 @@
    "source": "https://faolex.fao.org/docs/pdf/hai239582.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
+  },
+  {
+   "id": "lois/1903/02-07-partir-fevrier-tous-droits-lixes-importation",
+   "kind": "loi",
+   "date": "1903-02-07",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 7 février 1903 : A partir du 15 Février 1903. tous lés droits lixes d’importation de i :>iarcliandisesde toutes origines prévusai luif et perçus monnaie nati",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01051/1903-02-07.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 6
+  },
+  {
+   "id": "lois/1903/08-13-accorde-secretaires-etat-titre-budget-general",
+   "kind": "loi",
+   "date": "1903-08-26",
+   "act_date": "1903-08-13",
+   "title": "Loi du 13 août 1903 : H est accordé aux Secrétaires d’Etat, au titre du Budget général de. l’Exercicc 1903-1901-, des crédits provisoires montant mensuellement à",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01107/1903-08-26.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 7
+  },
+  {
+   "id": "lois/1903/08-19-tout-etranger-arrivant-ute-commune-exercer",
+   "kind": "loi",
+   "date": "1903-08-19",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 19 août 1903 : Tout étranger arrivant dans ute commune p ur y exercer une profes­ sion, un commerce ou une industrie devra faire à l’Hôtel communal une déc",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01105/1903-08-19.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 5
+  },
+  {
+   "id": "lois/1903/09-09-elal-siege-peut-etre-clare-cas-troubles-civils",
+   "kind": "loi",
+   "date": "1903-09-09",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 9 septembre 1903 : L’élal de siège ne peut être dé­ claré que dans les cas de troubles civils ou d’invasion imminente de la part d'une force étrangère, ainsi q",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01111/1903-09-09.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 15
+  },
+  {
+   "id": "lois/1903/12-02-secretaire-elal",
+   "kind": "loi",
+   "date": "1903-12-02",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 2 décembre 1903 : Le Secrétaire d'Elal",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/01135/1903-12-02.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
   },
   {
    "id": "lois/1906/07-10-embarca-lere-lzabelle-section-rurale-erige",
