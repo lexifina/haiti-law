@@ -13,6 +13,46 @@
    "articles": 1
   },
   {
+   "id": "arretes/1927/01-06-present-arrete-sera",
+   "kind": "arrete",
+   "date": "1927-01-06",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 6 janvier 1927 : Le présent arrêté sera",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03239/1927010601.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1927/02-03-present-arrete-sera-publie-execute",
+   "kind": "arrete",
+   "date": "1927-02-03",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 3 février 1927 : Le présent Arrêté sera publié et et exécuté",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03246/1927020301.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1927/02-17-arretecommunal-mai-reglementant-vente",
+   "kind": "arrete",
+   "date": "1927-02-17",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 17 février 1927 : L’arrêtéCommunal du 20 Mai 1926 réglementant la vente du",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03250/1927021701.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1927/03-17-secretaire-etat",
+   "kind": "arrete",
+   "date": "1927-03-17",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 17 mars 1927 : Le Secrétaire d’Etat de",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03255/1927031701.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "arretes/1927/07-06-autorisee",
    "kind": "arrete",
    "date": "1927-11-10",
@@ -16111,6 +16151,46 @@
    "articles": 15
   },
   {
+   "id": "decrets/1927/01-31-demeure",
+   "kind": "decret",
+   "date": "1927-01-31",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 31 janvier 1927 : Est et demeure",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03245/1927013101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "decrets/1927/02-17-article-loi",
+   "kind": "decret",
+   "date": "1927-02-17",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 17 février 1927 : L’article 47 de la loi du",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03250/1927021701.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "decrets/1927/04-11-propriete-particuliere-laquelle",
+   "kind": "decret",
+   "date": "1927-04-11",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 11 avril 1927 : La propriété particulière à laquelle",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03262/1927041101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "decrets/1927/05-12-cas",
+   "kind": "decret",
+   "date": "1927-05-12",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 12 mai 1927 : Dans les cas",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03268/1927051201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
    "id": "decrets/1927/05-13-demeure-sanctionne",
    "kind": "decret",
    "date": "1927-08-04",
@@ -16119,6 +16199,16 @@
    "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03287/1927080401.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
+  },
+  {
+   "id": "decrets/1927/05-19-demeure-sanctionne",
+   "kind": "decret",
+   "date": "1927-05-19",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 19 mai 1927 : Est et demeure sanctionné, £ ‘pour",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03270/1927051901.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
   },
   {
    "id": "decrets/1927/07-26-domaine-national",
