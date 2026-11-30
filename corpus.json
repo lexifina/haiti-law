@@ -4,6 +4,76 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1921/07-16-valeurs-monnaie",
+   "kind": "arrete",
+   "date": "1921-07-16",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 16 juillet 1921 : Les valeurs en monnaie",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02901/1921071601.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1921/08-20-gouvernement",
+   "kind": "arrete",
+   "date": "1921-08-20",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 20 août 1921 : — Le Gouvernement est",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02911/1921082001.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 5
+  },
+  {
+   "id": "arretes/1921/08-27-distributions-womieiii-journal-officiel",
+   "kind": "arrete",
+   "date": "1921-08-27",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 27 août 1921 : Les distributions dé- 11? WOMÎËIii JOURNAL OFFICIEL",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02913/1921082701.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 9
+  },
+  {
+   "id": "arretes/1921/09-03-prevu",
+   "kind": "arrete",
+   "date": "1921-09-03",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 3 septembre 1921 : — Il est prévu : A",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02915/1921090301.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1921/10-12-liste-generale-inscriptions",
+   "kind": "arrete",
+   "date": "1921-10-12",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 12 octobre 1921 : La liste générale d’inscriptions des",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02926/1921101201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1921/10-12-partir-ler",
+   "kind": "arrete",
+   "date": "1921-10-12",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 12 octobre 1921 : A partir du ler",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02926/1921101201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "arretes/1921/11-09-partir-jour-rues-precedemment-appellees-rue",
+   "kind": "arrete",
+   "date": "1921-11-09",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 9 novembre 1921 : A partir de ce jour que les rues précédemment appellées rue",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02933/1921110901.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "arretes/1921/12-31-dix-janvier",
    "kind": "arrete",
    "date": "1921-12-31",
@@ -29056,6 +29126,16 @@
    "source": "https://faolex.fao.org/docs/pdf/hai239582.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
+  },
+  {
+   "id": "lois/1921/10-26-emploi-timbres-mobiles-place-papier",
+   "kind": "loi",
+   "date": "1921-10-26",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 26 octobre 1921 : L’emploi des timbres mobiles à la place du papier",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02930/1921102601.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
   },
   {
    "id": "lois/1922/07-29-credits-elevent-respectivement-ala-somme",
