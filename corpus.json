@@ -4,6 +4,66 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1925/03-07-present-arrete-sera-publie-execute-diligence",
+   "kind": "arrete",
+   "date": "1925-03-12",
+   "act_date": "1925-03-07",
+   "title": "Arrêté du 7 mars 1925 : Le présent arrête sera publié et exécuté à la diligence du Secrél;iire d'Etat de la Justice",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/03158/03-12-1925.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1925/04-02-limites-ville-cinel-desormais",
+   "kind": "arrete",
+   "date": "1925-04-02",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 2 avril 1925 : Les limites de la ville de ¦cinel sont désormais",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03070/1925040201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1925/04-23-commuee",
+   "kind": "arrete",
+   "date": "1925-04-23",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 23 avril 1925 : Est commuée en",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03075/1925042301.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1925/04-23-con1111nee-celle-cle-oninzc-ans-travaux-forces",
+   "kind": "arrete",
+   "date": "1925-04-23",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 23 avril 1925 : · Est con1111née en celle '.Cle Oninzc ans de travaux forcés la I ~",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/03169/04-23-1925.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1925/05-29-articles-et4b4-code-procedure",
+   "kind": "arrete",
+   "date": "1925-06-04",
+   "act_date": "1925-05-29",
+   "title": "Arrêté du 29 mai 1925 : Les articles 479 et4B4 du Code de Procédure",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03086/1925060401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1925/06-04-recevant-sacs-postaux-delivrera",
+   "kind": "arrete",
+   "date": "1925-06-04",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 4 juin 1925 : En recevant les sacs postaux, il délivrera",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03086/1925060401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 5
+  },
+  {
    "id": "arretes/1925/10-22-partir-mois-octobre-cours-normal",
    "kind": "arrete",
    "date": "1925-10-22",
@@ -28786,6 +28846,36 @@
    "source": "https://faolex.fao.org/docs/pdf/hai239582.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
+  },
+  {
+   "id": "lois/1925/05-04-credit-extraordinaire-douze",
+   "kind": "loi",
+   "date": "1925-05-04",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 4 mai 1925 : Un Crédit Extraordinaire de DOUZE",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03078/1925050401.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "lois/1925/05-25-credit-extraordinaire-decinq-millions-gourdes",
+   "kind": "loi",
+   "date": "1925-05-25",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 25 mai 1925 : Un crédit extraordinaire decinq millions de gourdes",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03083/1925052501.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 4
+  },
+  {
+   "id": "lois/1925/07-20-presente-loi-laquelle-annexee-copie-dit",
+   "kind": "loi",
+   "date": "1925-07-20",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 20 juillet 1925 : La présente loi à’ laquelle est annexée copie du dit",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03098/1925072001.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
   },
   {
    "id": "lois/1925/08-25-presente-loi-sera",
