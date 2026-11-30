@@ -4,6 +4,26 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1922/07-08-apres-approbation",
+   "kind": "arrete",
+   "date": "1922-07-08",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 8 juillet 1922 : Après l’approbation du »",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02998/1922070801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "arretes/1922/08-26-conseil-etat-exe-cant-puissance-legislative",
+   "kind": "arrete",
+   "date": "1922-08-26",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 26 août 1922 : Le Conseil d'Etat exe~cant la Puissance Législative,. est eonvoquP• à. l'extraordinaire 'pour le Lundi, 4 Septembre prochain",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02860/08-26-1922.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "arretes/1922/09-14-droit-membres",
    "kind": "arrete",
    "date": "1922-09-14",
@@ -29014,6 +29034,56 @@
    "date": "2025-08-08",
    "title": "Décret du 08 août 2025 instaurant l’état d'urgence sur les départements de l’Ouest de l’Artibonite et du Centre pour trois (3) mois",
    "source": "https://faolex.fao.org/docs/pdf/hai239582.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "lois/1922/07-29-credits-elevent-respectivement-ala-somme",
+   "kind": "loi",
+   "date": "1922-07-29",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 29 juillet 1922 : Ces crédits,qui s’élèvent respectivement àla somme de",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03004/1922072901.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "lois/1922/07-29-taxes-prevues-article-loi-juin-droits-phares",
+   "kind": "loi",
+   "date": "1922-07-29",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 29 juillet 1922 : Les taxes prévues à l'article :1 de là loi dn 25 .Juin 1920 pour les droits dè Phares sont également applicables à tous les ports et côtes d",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02852/07-29-1922.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "lois/1922/07-31-demeure-sanctionne",
+   "kind": "loi",
+   "date": "1922-08-19",
+   "act_date": "1922-07-31",
+   "title": "Loi du 31 juillet 1922 : Est et demeure sanctionné le",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03010/1922081901.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "lois/1922/08-12-presente-loi-abroge",
+   "kind": "loi",
+   "date": "1922-08-12",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 12 août 1922 : La présente loi abroge",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/03008/1922081201.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "lois/1922/08-19-demeure-sanctionne-contrat-passe-juillet-entre",
+   "kind": "loi",
+   "date": "1922-08-19",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 19 août 1922 : Est et demeure sanctionné°'le Contrat passé le 18 juillet HJ2:!, entre le Se crétaire d'Etat des Finances el du Commerce et l\\fonsiEur Walte",
+   "source": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/02858/08-19-1922.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
   },
