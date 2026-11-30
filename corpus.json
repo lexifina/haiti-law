@@ -4,6 +4,36 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1897/08-11-presente-loi-abroge-toutes",
+   "kind": "arrete",
+   "date": "1897-08-11",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 11 août 1897 : La présente loi abroge toutes",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02411/1897081101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1897/09-18-corps-legislatif-convoque",
+   "kind": "arrete",
+   "date": "1897-09-18",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 18 septembre 1897 : Le Corps Législatif est convoqué",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02422/1897091801.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "arretes/1897/10-27-lue-commission-composee",
+   "kind": "arrete",
+   "date": "1897-10-27",
+   "act_date": null,
+   "title": "Arrêté publié au Moniteur du 27 octobre 1897 : Lue commission composée des",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02433/1897102701.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
    "id": "arretes/1898/02-16-rat",
    "kind": "arrete",
    "date": "1898-02-16",
@@ -17071,6 +17101,36 @@
    "articles": 21
   },
   {
+   "id": "decrets/1897/09-15-etat-siege-peut-etre-declare",
+   "kind": "decret",
+   "date": "1897-09-15",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 15 septembre 1897 : L’état de siège ne peut être déclaré",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02421/1897091501.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 5
+  },
+  {
+   "id": "decrets/1897/10-09-imprimeries-nationales",
+   "kind": "decret",
+   "date": "1897-10-09",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 9 octobre 1897 : L s imprimeries Nationales du",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02428/1897100901.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
+   "id": "decrets/1897/10-16-declare-perime-exercice-bulgetaire",
+   "kind": "decret",
+   "date": "1897-10-16",
+   "act_date": null,
+   "title": "Décret publié au Moniteur du 16 octobre 1897 : Est déclaré périmé l’exercice bulgétaire",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02430/1897101601.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
    "id": "decrets/1898/09-14-presen-loi-sera",
    "kind": "decret",
    "date": "1898-09-14",
@@ -29826,6 +29886,16 @@
    "source": "https://faolex.fao.org/docs/pdf/hai239582.pdf",
    "text_layer": "publisher-ocr",
    "articles": 2
+  },
+  {
+   "id": "lois/1897/07-31-partir-promulgation",
+   "kind": "loi",
+   "date": "1897-07-31",
+   "act_date": null,
+   "title": "Loi publiée au Moniteur du 31 juillet 1897 : A partir de la promulgation",
+   "source": "https://ufdcimages.uflib.ufl.edu/AA/00/09/82/15/02409/1897073101.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 4
   },
   {
    "id": "lois/1903/02-07-partir-fevrier-tous-droits-lixes-importation",
