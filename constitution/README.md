@@ -22,7 +22,6 @@ CONST · 2 versions, from 1987-03-29 (latest in force: 2012-06-19) · <https://m
 | Art. 11 | [art-011.md](art-011.md) | 0 |  |
 | Art. 11.1 | [art-011-01.md](art-011-01.md) | 1 | 2012-06-19 |
 | Art. 12 | [art-012.md](art-012.md) | 1 | 2012-06-19 |
-| Art. 15 | [art-015.md](art-015.md) | 1 | 2012-06-19 |
 | Art. 16 | [art-016.md](art-016.md) | 1 | 2012-06-19 |
 | Art. 16.2 | [art-016-02.md](art-016-02.md) | 0 |  |
 | Art. 17 | [art-017.md](art-017.md) | 0 |  |
